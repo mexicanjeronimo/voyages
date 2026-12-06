@@ -6,7 +6,7 @@
     <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
     <time>{{ .Date.Format "02/01/2006" }}</time>
     {{ with .Params.cover }}
-      <a href="{{ .RelPermalink }}"><img class="cover" src="{{ . }}" alt=""></a>
+      <a href="{{ $.RelPermalink }}"><img class="cover" src="{{ . }}" alt=""></a>
     {{ end }}
     <p>{{ .Summary | plainify }}</p>
     <p><a class="more" href="{{ .RelPermalink }}">Lire la suite…</a></p>
