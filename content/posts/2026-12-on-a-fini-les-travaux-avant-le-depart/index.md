@@ -4,7 +4,7 @@ date: 2026-12-06
 cover: photo-1.jpg
 ---
 
-Pff après 8 mois de travaux on arrive au bout (sauf quelques finitions qu'on fera en janvier). A 6 jours de partir ai Mexique nous pouvons enfin réinvestir le salon.
+Pff après 8 mois de travaux on arrive au bout (sauf quelques finitions qu'on fera en janvier). A 6 jours de partir au Mexique nous pouvons enfin réinvestir le salon.
 Cela en valais la peine...
 
 ![](photo-2.jpg)
