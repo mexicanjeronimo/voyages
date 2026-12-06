@@ -144,19 +144,31 @@ $("files").addEventListener("change", function(){
 var coverIdx = 0;
 function setCover(i){ coverIdx = i; }
 
-/* Envoi d'un fichier via l'API GitHub (base64) */
+/* Envoi d'un fichier via l'API GitHub (base64) ;
+   si le fichier existe déjà, on récupère son "sha" pour le remplacer */
 function put(path, content, msg, isBase64){
   var s = JSON.parse(localStorage.getItem("blog-settings"));
   return fetch("https://api.github.com/repos/" + s.user + "/" + s.repo + "/contents/" + path, {
-    method: "PUT",
     headers: {
       "Authorization": "Bearer " + s.token,
       "Accept": "application/vnd.github+json"
-    },
-    body: JSON.stringify({
+    }
+  }).then(function(r){
+    return r.status === 200 ? r.json().then(function(j){ return j.sha; }) : null;
+  }).then(function(sha){
+    var body = {
       message: msg,
       content: isBase64 ? content : btoa(unescape(encodeURIComponent(content)))
-    })
+    };
+    if (sha) body.sha = sha;   /* remplace le fichier existant */
+    return fetch("https://api.github.com/repos/" + s.user + "/" + s.repo + "/contents/" + path, {
+      method: "PUT",
+      headers: {
+        "Authorization": "Bearer " + s.token,
+        "Accept": "application/vnd.github+json"
+      },
+      body: JSON.stringify(body)
+    });
   }).then(function(r){
     if (r.status === 201 || r.status === 200) return r.json();
     return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
