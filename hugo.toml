@@ -1,0 +1,13 @@
+# ⚠️ UNE SEULE CHOSE À MODIFIER APRÈS LA CRÉATION DU DÉPÔT :
+# remplacez la valeur de baseURL par l'adresse de votre site, par exemple :
+#   baseURL = "https://monpseudo.github.io/voyages/"
+baseURL = "https://VOTRE-PSEUDO.github.io/NOM-DU-DEPOT/"
+languageCode = "fr-fr"
+title = "Nos voyages"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[params]
+  description = "Carnet de voyage — nouvelles et photos depuis la route."

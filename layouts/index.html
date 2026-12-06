@@ -1,0 +1,18 @@
+{{ define "main" }}
+<main>
+{{ $pages := where site.RegularPages "Type" "posts" }}
+{{ range $pages.ByDate.Reverse }}
+  <article class="preview">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <time>{{ .Date.Format "02/01/2006" }}</time>
+    {{ with .Params.cover }}
+      <a href="{{ .RelPermalink }}"><img class="cover" src="{{ . }}" alt=""></a>
+    {{ end }}
+    <p>{{ .Summary | plainify }}</p>
+    <p><a class="more" href="{{ .RelPermalink }}">Lire la suite…</a></p>
+  </article>
+{{ else }}
+  <p>Aucun voyage publié pour l'instant.</p>
+{{ end }}
+</main>
+{{ end }}

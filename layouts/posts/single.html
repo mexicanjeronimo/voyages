@@ -1,0 +1,10 @@
+{{ define "main" }}
+<main>
+<article>
+  <h1>{{ .Title }}</h1>
+  <time>{{ .Date.Format "02/01/2006" }}</time>
+  {{ .Content }}
+  <p><a class="more" href="/">← Tous les voyages</a></p>
+</article>
+</main>
+{{ end }}

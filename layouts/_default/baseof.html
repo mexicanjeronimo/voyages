@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
+<style>
+  :root { --accent:#c2571a; --ink:#222; --muted:#888; }
+  * { box-sizing:border-box; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink);
+         max-width:44rem; margin:0 auto; padding:1.2rem; line-height:1.65; }
+  header.site { border-bottom:2px solid var(--accent); margin-bottom:2rem; padding-bottom:.8rem; }
+  header.site h1 { margin:0; font-size:1.5rem; }
+  header.site h1 a { color:var(--ink); text-decoration:none; }
+  header.site p { margin:.2rem 0 0; color:var(--muted); }
+  article.preview { margin-bottom:2.5rem; }
+  article.preview h2 { margin:0 0 .2rem; }
+  article.preview h2 a { color:var(--accent); text-decoration:none; }
+  time { color:var(--muted); font-size:.9rem; display:block; margin-bottom:.6rem; }
+  img { max-width:100%; height:auto; border-radius:8px; }
+  .cover { display:block; margin:.8rem 0; }
+  .more { color:var(--accent); }
+  figcaption { color:var(--muted); font-size:.85rem; margin-top:.3rem; }
+  footer.site { border-top:1px solid #ddd; margin-top:3rem; padding-top:.8rem;
+                color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header class="site">
+  <h1><a href="/">{{ site.Title }}</a></h1>
+  <p>{{ site.Params.description }}</p>
+</header>
+
+{{ block "main" . }}{{ end }}
+
+<footer class="site">Carnet de voyage — publié depuis la route.</footer>
+</body>
+</html>
