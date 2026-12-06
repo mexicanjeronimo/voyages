@@ -1,4 +1,7 @@
 name: Publication du blog
+concurrency:
+  group: pages
+  cancel-in-progress: true
 on:
   push:
     branches: [main]
