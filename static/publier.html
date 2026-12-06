@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publier un billet</title>
+<style>
+  :root { --accent:#c2571a; --ink:#222; --muted:#888; --ok:#2e7d32; --err:#b3261e; }
+  * { box-sizing:border-box; }
+  body { font-family:system-ui,-apple-system,sans-serif; color:var(--ink);
+         max-width:30rem; margin:0 auto; padding:1rem; line-height:1.5; background:#faf7f2; }
+  h1 { font-size:1.3rem; margin:.2rem 0 1rem; }
+  h1 span { color:var(--accent); }
+  label { display:block; font-size:.85rem; color:var(--muted); margin:.9rem 0 .25rem; }
+  input[type=text], input[type=date], textarea {
+    width:100%; padding:.6rem; border:1px solid #ccc; border-radius:8px;
+    font-size:1rem; font-family:inherit; background:#fff; }
+  textarea { min-height:9rem; resize:vertical; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:10px;
+           padding:.75rem 1.2rem; font-size:1rem; margin-top:1rem; cursor:pointer; }
+  button.secondary { background:#fff; color:var(--accent); border:2px solid var(--accent); padding:.6rem 1rem; }
+  button:disabled { background:#bbb; cursor:default; }
+  .photos { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:.5rem; }
+  .ph { position:relative; }
+  .ph img { width:5rem; height:5rem; object-fit:cover; border-radius:8px; display:block; }
+  .ph input { position:absolute; left:2rem; top:2rem; transform:scale(1.6); }
+  .hint { font-size:.8rem; color:var(--muted); margin-top:.3rem; }
+  #log { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; }
+  #log .ok { color:var(--ok); } #log .err { color:var(--err); }
+  details { margin-top:1.2rem; background:#fff; border:1px solid #eee; border-radius:8px; padding:.6rem .9rem; }
+  summary { cursor:pointer; font-weight:600; }
+  #settings input { width:100%; padding:.5rem; margin:.3rem 0; border:1px solid #ccc; border-radius:8px; }
+  .done { background:#e8f5e9; border:1px solid var(--ok); padding:.8rem; border-radius:10px; margin-top:1rem; }
+  .done a { color:var(--ok); font-weight:600; }
+</style>
+</head>
+<body>
+<h1>Carnet de voyage <span>· publier</span></h1>
+
+<div id="settings-box">
+  <details open id="settings">
+    <summary>Réglages (une seule fois)</summary>
+    <label>Pseudo GitHub</label>
+    <input type="text" id="user" placeholder="mexicanjeronimo">
+    <label>Dépôt</label>
+    <input type="text" id="repo" placeholder="voyages">
+    <label>Jeton GitHub (portée : Contents, lecture+écriture, CE dépôt seulement)</label>
+    <input type="text" id="token" placeholder="github_pat_…">
+    <button class="secondary" onclick="saveSettings()">Enregistrer</button>
+    <p class="hint">Le jeton reste stocké uniquement dans ce navigateur (stockage local).</p>
+  </details>
+</div>
+
+<label>Titre du billet</label>
+<input type="text" id="title" placeholder="Oaxaca, première semaine">
+<label>Date</label>
+<input type="date" id="date">
+<label>Texte (facultatif, vous pouvez juste envoyer des photos)</label>
+<textarea id="body" placeholder="Aujourd'hui, marché de Tlacolula…"></textarea>
+<label>Photos (choisies dans votre galerie)</label>
+<input type="file" id="files" accept="image/*" multiple capture="environment">
+<p class="hint">Redimensionnées automatiquement à 1920 px (~400 Ko) avant l'envoi.
+La 1ère photo cochée sert d'image de couverture.</p>
+<div class="photos" id="thumbs"></div>
+
+<button id="publish" onclick="publish()">Publier</button>
+<div id="log"></div>
+<div id="result"></div>
+
+<script>
+"use strict";
+var $ = function(id){ return document.getElementById(id); };
+var PHOTOS = [];
+
+function log(msg, cls){
+  var d = document.createElement("div");
+  d.textContent = msg;
+  if (cls) d.className = cls;
+  $("log").appendChild(d);
+}
+
+function loadSettings(){
+  var s = localStorage.getItem("blog-settings");
+  if (s) { s = JSON.parse(s); $("user").value = s.user || ""; $("repo").value = s.repo || ""; $("token").value = s.token || ""; }
+  $("date").value = new Date().toISOString().slice(0,10);
+}
+function saveSettings(){
+  localStorage.setItem("blog-settings", JSON.stringify({
+    user: $("user").value.trim(), repo: $("repo").value.trim(), token: $("token").value.trim()
+  }));
+  $("settings").open = false;
+  log("Réglages enregistrés sur ce téléphone.", "ok");
+}
+
+/* Dossier : AAAA-MM-titre-simplifié */
+function slug(){
+  var t = $("title").value.trim();
+  t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+         .replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase();
+  if (!t) t = "billet";
+  return $("date").value.slice(0,7) + "-" + t;
+}
+
+/* Redimensionne une photo du téléphone → JPEG ~1920 px */
+function resize(file){
+  return new Promise(function(resolve, reject){
+    var img = new Image();
+    var url = URL.createObjectURL(file);
+    img.onload = function(){
+      URL.revokeObjectURL(url);
+      var MAX = 1920, w = img.width, h = img.height;
+      if (w > MAX) { h = Math.round(h * MAX / w); w = MAX; }
+      var c = document.createElement("canvas");
+      c.width = w; c.height = h;
+      c.getContext("2d").drawImage(img, 0, 0, w, h);
+      var d = c.toDataURL("image/jpeg", 0.85);
+      resolve(d);
+    };
+    img.onerror = reject;
+    img.src = url;
+  });
+}
+
+$("files").addEventListener("change", function(){
+  var list = Array.prototype.slice.call(this.files);
+  PHOTOS = [];
+  $("thumbs").innerHTML = "";
+  var chain = Promise.resolve();
+  list.forEach(function(f, i){
+    chain = chain.then(function(){
+      return resize(f).then(function(d){
+        PHOTOS.push({ data: d, name: "photo-" + (i+1) + ".jpg" });
+        var div = document.createElement("div");
+        div.className = "ph";
+        div.innerHTML = '<img src="' + d + '"><input type="radio" name="cover"' +
+          (PHOTOS.length === 1 ? " checked" : "") + ' onchange="setCover(' + (PHOTOS.length-1) + ')">';
+        $("thumbs").appendChild(div);
+      });
+    });
+  });
+  chain.then(function(){ log(list.length + " photo(s) prête(s).", "ok"); });
+});
+
+var coverIdx = 0;
+function setCover(i){ coverIdx = i; }
+
+/* Envoi d'un fichier via l'API GitHub (base64) */
+function put(path, content, msg, isBase64){
+  var s = JSON.parse(localStorage.getItem("blog-settings"));
+  return fetch("https://api.github.com/repos/" + s.user + "/" + s.repo + "/contents/" + path, {
+    method: "PUT",
+    headers: {
+      "Authorization": "Bearer " + s.token,
+      "Accept": "application/vnd.github+json"
+    },
+    body: JSON.stringify({
+      message: msg,
+      content: isBase64 ? content : btoa(unescape(encodeURIComponent(content)))
+    })
+  }).then(function(r){
+    if (r.status === 201 || r.status === 200) return r.json();
+    return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
+  });
+}
+
+function dataUrlToBase64(d){ return d.split(",")[1]; }
+
+function publish(){
+  $("log").innerHTML = ""; $("result").innerHTML = ""; $("publish").disabled = true;
+  var s = JSON.parse(localStorage.getItem("blog-settings"));
+  if (!s || !s.user || !s.repo || !s.token){ log("Complétez les réglages d'abord.", "err"); $("publish").disabled = false; return; }
+  if (!$("title").value.trim()){ log("Donnez un titre à votre billet.", "err"); $("publish").disabled = false; return; }
+
+  var folder = "content/posts/" + slug();
+  var done = 0;
+
+  var chain = Promise.resolve();
+  PHOTOS.forEach(function(p){
+    chain = chain.then(function(){
+      return put(folder + "/" + p.name, dataUrlToBase64(p.data), "Photo " + p.name, true)
+        .then(function(){ done++; log("Photo " + done + "/" + PHOTOS.length + " envoyée.", "ok"); });
+    });
+  });
+
+  chain.then(function(){
+    var cover = PHOTOS.length ? PHOTOS[coverIdx].name : null;
+    var md = "---\ntitle: \"" + $("title").value.trim().replace(/"/g, '\\"') + "\"\n" +
+             "date: " + $("date").value + "\n" +
+             (cover ? "cover: " + cover + "\n" : "") +
+             "---\n\n" + ($("body").value.trim() || "") + "\n";
+    PHOTOS.forEach(function(p){
+      if (p.name !== cover) md += "\n![](" + p.name + ")\n";
+    });
+    return put(folder + "/index.md", md, "Billet : " + $("title").value.trim())
+      .then(function(){
+        log("Billet publié ! Le site se met à jour dans 1-2 minutes.", "ok");
+        var url = "https://" + s.user + ".github.io/" + s.repo + "/";
+        $("result").innerHTML = '<div class="done">Publié ✔<br><a href="' + url + '">Voir le blog</a></div>';
+        $("title").value = ""; $("body").value = ""; $("files").value = "";
+        PHOTOS = []; $("thumbs").innerHTML = "";
+      });
+  }).catch(function(e){
+    log("ÉCHEC : " + e.message, "err");
+  }).finally(function(){
+    $("publish").disabled = false;
+  });
+}
+
+loadSettings();
+</script>
+</body>
+</html>
