@@ -1,10 +1,10 @@
 baseURL = "https://mexicanjeronimo.github.io/voyages/"
 languageCode = "fr-fr"
-title = "Nos voyages"
+title = "Nuestros viajes"
 disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
 
 [markup.goldmark.renderer]
   unsafe = true
 
 [params]
-  description = "Carnet de voyage — nouvelles et photos depuis la route."
+  description = "Carnet de voyage — nouvelles et photos depuis la route par Jero, Wen & Itza"
