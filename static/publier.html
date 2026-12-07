@@ -24,6 +24,8 @@
   .ph { position:relative; }
   .ph img { width:5rem; height:5rem; object-fit:cover; border-radius:8px; display:block; }
   .ph input { position:absolute; left:2rem; top:2rem; transform:scale(1.6); }
+  .ph .cap { position:static; transform:none; width:100%; margin-top:.3rem; font-size:.7rem;
+             padding:.3rem; border:1px solid #ccc; border-radius:6px; }
   .hint { font-size:.8rem; color:var(--muted); margin-top:.3rem; }
   #log { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; }
   #log .ok { color:var(--ok); } #log .err { color:var(--err); }
@@ -129,11 +131,12 @@ $("files").addEventListener("change", function(){
   list.forEach(function(f, i){
     chain = chain.then(function(){
       return resize(f).then(function(d){
-        PHOTOS.push({ data: d, name: "photo-" + (i+1) + ".jpg" });
+        PHOTOS.push({ data: d, name: "photo-" + (i+1) + ".jpg", caption: "" });
         var div = document.createElement("div");
         div.className = "ph";
         div.innerHTML = '<img src="' + d + '"><input type="radio" name="cover"' +
-          (PHOTOS.length === 1 ? " checked" : "") + ' onchange="setCover(' + (PHOTOS.length-1) + ')">';
+          (PHOTOS.length === 1 ? " checked" : "") + ' onchange="setCover(' + (PHOTOS.length-1) + ')">' +
+          '<input type="text" class="cap" placeholder="Légende…" oninput="setCaption(' + (PHOTOS.length-1) + ', this.value)">';
         $("thumbs").appendChild(div);
       });
     });
@@ -143,6 +146,17 @@ $("files").addEventListener("change", function(){
 
 var coverIdx = 0;
 function setCover(i){ coverIdx = i; }
+function setCaption(i, v){ PHOTOS[i].caption = v; }
+
+/* Légende → <figure> stylée par le blog ; sinon image simple */
+function photoMd(p){
+  if (p.caption && p.caption.trim()){
+    var cap = p.caption.trim()
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    return '\n<figure><img src="' + p.name + '" alt="' + cap + '"><figcaption>' + cap + '</figcaption></figure>\n';
+  }
+  return "\n![](" + p.name + ")\n";
+}
 
 /* Envoi d'un fichier via l'API GitHub (base64) ;
    si le fichier existe déjà, on récupère son "sha" pour le remplacer */
@@ -201,7 +215,7 @@ function publish(){
              (cover ? "cover: " + cover + "\n" : "") +
              "---\n\n" + ($("body").value.trim() || "") + "\n";
     PHOTOS.forEach(function(p){
-      if (p.name !== cover) md += "\n![](" + p.name + ")\n";
+      if (p.name !== cover) md += photoMd(p);
     });
     return put(folder + "/index.md", md, "Billet : " + $("title").value.trim())
       .then(function(){
