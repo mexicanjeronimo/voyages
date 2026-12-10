@@ -11,22 +11,22 @@ Ce musé est vraiment incroyable, cela donne un aperçu global de la diversité 
 
 Cabeza Olmeca (une des plus vieille civilisation mexicaine, -1500 à -500 avant JC )
 
-<img class="alignnone size-full wp-image-1269" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171015_142213662.jpg" alt="IMG_20171015_142213662" width="3120" height="4160" />
+<img class="alignnone size-full wp-image-1269" src="img_20171015_142213662.jpg" alt="IMG_20171015_142213662" width="3120" height="4160" />
 
 Sculpture Olmèque
 
-<img class="alignnone size-full wp-image-1270" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171015_142617114.jpg" alt="IMG_20171015_142617114" width="3120" height="4160" />
+<img class="alignnone size-full wp-image-1270" src="img_20171015_142617114.jpg" alt="IMG_20171015_142617114" width="3120" height="4160" />
 
-<img class="alignnone size-full wp-image-1271" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171015_143325887.jpg" alt="IMG_20171015_143325887" width="3120" height="4160" />
+<img class="alignnone size-full wp-image-1271" src="img_20171015_143325887.jpg" alt="IMG_20171015_143325887" width="3120" height="4160" />
 
 Calendrier agricole contemporain
 
-<img class="alignnone size-full wp-image-1272" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171015_151942641.jpg" alt="IMG_20171015_151942641" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1272" src="img_20171015_151942641.jpg" alt="IMG_20171015_151942641" width="4160" height="3120" />
 
 Art Huichol contemporain
 
-<img class="alignnone size-full wp-image-1273" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171015_152516317.jpg" alt="IMG_20171015_152516317" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1273" src="img_20171015_152516317.jpg" alt="IMG_20171015_152516317" width="4160" height="3120" />
 
 Nous finirons la visite avec toute la famille dans une petit restaurant de la zona rosa de la ville.
 
-<img class="alignnone size-full wp-image-1274" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171015_171655526.jpg" alt="IMG_20171015_171655526" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1274" src="img_20171015_171655526.jpg" alt="IMG_20171015_171655526" width="4160" height="3120" />
