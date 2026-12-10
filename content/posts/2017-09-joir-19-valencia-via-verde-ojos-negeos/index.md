@@ -43,7 +43,7 @@ Là, je réalise qu'il me reste encore 44 km pour arriver à Valence. 25 dans le
 
 <a href="wp-image-1146527713.jpg"><img src="wp-image-1146527713.jpg" alt="" class="wp-image-700 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1797903662.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1797903662.jpg" alt="" class="wp-image-699 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1797903662.jpg"><img src="wp-image-1797903662.jpg" alt="" class="wp-image-699 alignnone size-full" width="2000" height="1500"></a>
 
 <a href="wp-image-2004307283.jpg"><img src="wp-image-2004307283.jpg" alt="" class="wp-image-701 alignnone size-full" width="2000" height="1500"></a>
 
