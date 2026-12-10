@@ -15,11 +15,11 @@ Encore une fois en Colombie, un guide très professionnel, humoriste et qui nous
 
 On peut visiter à quelques kilomètres de là, une autre mine de sel, celle de Zipaquira.
 
-[caption id="attachment_2154" align="alignnone" width="1963"]<img class="alignnone size-full wp-image-2154" src="https://wejeros.wordpress.com/wp-content/uploads/2018/04/villaleyva_remocon-1.jpg" alt="VillaLeyva_Remocon (1)" width="1963" height="1300" /> Les deux plus belles minières[/caption]
+[caption id="attachment_2154" align="alignnone" width="1963"]<img class="alignnone size-full wp-image-2154" src="villaleyva_remocon-1.jpg" alt="VillaLeyva_Remocon (1)" width="1963" height="1300" /> Les deux plus belles minières[/caption]
 
-[caption id="attachment_2155" align="alignnone" width="1800"]<img class="alignnone size-full wp-image-2155" src="https://wejeros.wordpress.com/wp-content/uploads/2018/04/villaleyva_remocon-2.jpg" alt="VillaLeyva_Remocon (2)" width="1800" height="2718" /> Le reflet de l'eau salée[/caption]
+[caption id="attachment_2155" align="alignnone" width="1800"]<img class="alignnone size-full wp-image-2155" src="villaleyva_remocon-2.jpg" alt="VillaLeyva_Remocon (2)" width="1800" height="2718" /> Le reflet de l'eau salée[/caption]
 
-[caption id="attachment_2156" align="alignnone" width="1800"]<img class="alignnone size-full wp-image-2156" src="https://wejeros.wordpress.com/wp-content/uploads/2018/04/villaleyva_remocon-3.jpg" alt="VillaLeyva_Remocon (3)" width="1800" height="2718" /> Papa et sa fille[/caption]
+[caption id="attachment_2156" align="alignnone" width="1800"]<img class="alignnone size-full wp-image-2156" src="villaleyva_remocon-3.jpg" alt="VillaLeyva_Remocon (3)" width="1800" height="2718" /> Papa et sa fille[/caption]
 
 &nbsp;
 
