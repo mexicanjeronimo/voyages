@@ -11,38 +11,38 @@ J'ai fait ma première chute dans une flaque d'eau beaucoup plus profonde qu'ell
 
 Sur la droite j'avais le magnifique paysage des Baldenas, avec ses collines ocres dénudées par l'érosion.
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-263724943.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-263724943.jpg" alt="" class="wp-image-518 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-263724943.jpg"><img src="wp-image-263724943.jpg" alt="" class="wp-image-518 alignnone size-full" width="2000" height="1500"></a>
 
 Le départ depuis Baldebas
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-145375972.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-145375972.jpg" alt="" class="wp-image-522 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-145375972.jpg"><img src="wp-image-145375972.jpg" alt="" class="wp-image-522 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1178852196.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1178852196.jpg" alt="" class="wp-image-517 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1178852196.jpg"><img src="wp-image-1178852196.jpg" alt="" class="wp-image-517 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1860278879.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1860278879.jpg" alt="" class="wp-image-519 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1860278879.jpg"><img src="wp-image-1860278879.jpg" alt="" class="wp-image-519 alignnone size-full" width="2000" height="1500"></a>
 
 En avons nous vraiment besoin ?
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-756717487.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-756717487.jpg" alt="" class="wp-image-521 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-756717487.jpg"><img src="wp-image-756717487.jpg" alt="" class="wp-image-521 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1074014462.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1074014462.jpg" alt="" class="wp-image-523 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1074014462.jpg"><img src="wp-image-1074014462.jpg" alt="" class="wp-image-523 alignnone size-full" width="2000" height="1500"></a>
 
 Itinéraire le long du canal Impérial, sur le chemin Impérial attention
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1905328278.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1905328278.jpg" alt="" class="wp-image-525 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1905328278.jpg"><img src="wp-image-1905328278.jpg" alt="" class="wp-image-525 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-431274304.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-431274304.jpg" alt="" class="wp-image-527 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-431274304.jpg"><img src="wp-image-431274304.jpg" alt="" class="wp-image-527 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1818741372.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1818741372.jpg" alt="" class="wp-image-524 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1818741372.jpg"><img src="wp-image-1818741372.jpg" alt="" class="wp-image-524 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1635733485.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1635733485.jpg" alt="" class="wp-image-526 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1635733485.jpg"><img src="wp-image-1635733485.jpg" alt="" class="wp-image-526 alignnone size-full" width="2000" height="1500"></a>
 
 L'arrivée, la récompense et ma tambouille typique du soir: pâtes, tomate, chorizo, oignon.
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-329366680.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-329366680.jpg" alt="" class="wp-image-528 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-329366680.jpg"><img src="wp-image-329366680.jpg" alt="" class="wp-image-528 alignnone size-full" width="2000" height="2667"></a>
 
 Pendant ce temps, à Ometepec, les filles se préparent pour las fiestas du torro. Quel houragan, tremblement de terre?
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1512903431.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1512903431.jpg" alt="" class="wp-image-531 alignnone size-full" width="1600" height="1389"></a>
+<a href="wp-image-1512903431.jpg"><img src="wp-image-1512903431.jpg" alt="" class="wp-image-531 alignnone size-full" width="1600" height="1389"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1743273785.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1743273785.jpg" alt="" class="wp-image-530 alignnone size-full" width="728" height="1296"></a>
+<a href="wp-image-1743273785.jpg"><img src="wp-image-1743273785.jpg" alt="" class="wp-image-530 alignnone size-full" width="728" height="1296"></a>
