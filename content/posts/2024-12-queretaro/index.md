@@ -8,7 +8,7 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2486,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5660.jpg?w=800" alt="" class="wp-image-2486" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5660.jpg" alt="" class="wp-image-2486" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -20,15 +20,15 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2488,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5664.jpg?w=800" alt="" class="wp-image-2488" /><figcaption class="wp-element-caption">Ligne de train Ferrovalle qui relie les villes principales du centre du Mexique dont Mexico</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="imgp5664.jpg" alt="" class="wp-image-2488" /><figcaption class="wp-element-caption">Ligne de train Ferrovalle qui relie les villes principales du centre du Mexique dont Mexico</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2491,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5675.jpg?w=678" alt="" class="wp-image-2491" /><figcaption class="wp-element-caption">Le vélo de <em>carga</em> est très utilisé dans les marchés des différentes villes du Mexique</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="imgp5675.jpg" alt="" class="wp-image-2491" /><figcaption class="wp-element-caption">Le vélo de <em>carga</em> est très utilisé dans les marchés des différentes villes du Mexique</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2513,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2025/01/imgp5749.jpg?w=800" alt="" class="wp-image-2513" /><figcaption class="wp-element-caption">Une <em>quinceañera</em> fête ses 15 ans dans une limousine. Pendant ce temps là un femme vend de l'artisanat</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="imgp5749.jpg" alt="" class="wp-image-2513" /><figcaption class="wp-element-caption">Une <em>quinceañera</em> fête ses 15 ans dans une limousine. Pendant ce temps là un femme vend de l'artisanat</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -46,7 +46,7 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2493,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5689.jpg?w=800" alt="" class="wp-image-2493" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5689.jpg" alt="" class="wp-image-2493" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -54,7 +54,7 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2495,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5693.jpg?w=800" alt="" class="wp-image-2495" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5693.jpg" alt="" class="wp-image-2495" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -76,23 +76,23 @@ date: 2024-12-21
 <!-- /wp:quote -->
 
 <!-- wp:image {"id":2497,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5698.jpg?w=800" alt="" class="wp-image-2497" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5698.jpg" alt="" class="wp-image-2497" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2499,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5702.jpg?w=800" alt="" class="wp-image-2499" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5702.jpg" alt="" class="wp-image-2499" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2500,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5703.jpg?w=800" alt="" class="wp-image-2500" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5703.jpg" alt="" class="wp-image-2500" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2501,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5707.jpg?w=678" alt="" class="wp-image-2501" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5707.jpg" alt="" class="wp-image-2501" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2502,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5708.jpg?w=800" alt="" class="wp-image-2502" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5708.jpg" alt="" class="wp-image-2502" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -106,7 +106,7 @@ date: 2024-12-21
 <!-- /wp:quote -->
 
 <!-- wp:image {"id":2504,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5710.jpg?w=800" alt="" class="wp-image-2504" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5710.jpg" alt="" class="wp-image-2504" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -114,11 +114,11 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2517,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2025/01/imgp5741.jpg?w=800" alt="" class="wp-image-2517" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5741.jpg" alt="" class="wp-image-2517" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2522,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2025/01/imgp5746.jpg?w=800" alt="" class="wp-image-2522" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5746.jpg" alt="" class="wp-image-2522" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -126,7 +126,7 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2507,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5726.jpg?w=678" alt="" class="wp-image-2507" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5726.jpg" alt="" class="wp-image-2507" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -134,15 +134,15 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2506,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5716.jpg?w=800" alt="" class="wp-image-2506" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5716.jpg" alt="" class="wp-image-2506" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2519,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2025/01/imgp5754.jpg?w=678" alt="" class="wp-image-2519" /><figcaption class="wp-element-caption">Figure masculine debout, trouvée à El Consuelo, municipalité de Tamuín, San Luis Potosí, en 1917. Elle date de la période postclassique précoce et montre les coutumes adoptées par les habitants préhispaniques de la région de Huasteca, telles que la déformation crânienne, le perçage des lobes d'oreille. et septum nasal, scarification, attrition dentaire et perçage des lèvres pour le placement des lèvres.</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="imgp5754.jpg" alt="" class="wp-image-2519" /><figcaption class="wp-element-caption">Figure masculine debout, trouvée à El Consuelo, municipalité de Tamuín, San Luis Potosí, en 1917. Elle date de la période postclassique précoce et montre les coutumes adoptées par les habitants préhispaniques de la région de Huasteca, telles que la déformation crânienne, le perçage des lobes d'oreille. et septum nasal, scarification, attrition dentaire et perçage des lèvres pour le placement des lèvres.</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2509,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/imgp5767_dng_embedded.jpg?w=800" alt="" class="wp-image-2509" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5767_dng_embedded.jpg" alt="" class="wp-image-2509" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -150,5 +150,5 @@ date: 2024-12-21
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2512,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2025/01/imgp5771_dng_embedded.jpg?w=800" alt="" class="wp-image-2512" /></figure>
+<figure class="wp-block-image size-large"><img src="imgp5771_dng_embedded.jpg" alt="" class="wp-image-2512" /></figure>
 <!-- /wp:image -->
