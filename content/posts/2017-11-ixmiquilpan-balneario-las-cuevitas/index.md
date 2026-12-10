@@ -13,10 +13,10 @@ L'eau à 35 degrés, et les petites grottes d'où elle sort se prêtent à un bo
 
 Attention tout de même, les actes "immoraux" sont interdis (ils y vont fort sur le vocabulaire).
 
-<img class="alignnone size-full wp-image-1692" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171106_132133068-large.jpg" alt="IMG_20171106_132133068 (Large)" width="1440" height="1080" />
+<img class="alignnone size-full wp-image-1692" src="img_20171106_132133068-large.jpg" alt="IMG_20171106_132133068 (Large)" width="1440" height="1080" />
 
-<img class="alignnone size-full wp-image-1693" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/rimg3502-large.jpg" alt="RIMG3502 (Large)" width="1440" height="1080" />
+<img class="alignnone size-full wp-image-1693" src="rimg3502-large.jpg" alt="RIMG3502 (Large)" width="1440" height="1080" />
 
-[caption id="attachment_1694" align="alignnone" width="1072"]<img class="alignnone size-full wp-image-1694" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/rimg3510-large.jpg" alt="RIMG3510 (Large)" width="1072" height="1440" /> Cuit comme un homard[/caption]
+[caption id="attachment_1694" align="alignnone" width="1072"]<img class="alignnone size-full wp-image-1694" src="rimg3510-large.jpg" alt="RIMG3510 (Large)" width="1072" height="1440" /> Cuit comme un homard[/caption]
 
 &nbsp;
