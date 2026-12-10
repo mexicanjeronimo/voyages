@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rattacher les photos WordPress</title>
+<style>
+  :root { --accent:#c2571a; --ink:#222; --muted:#888; --ok:#2e7d32; --err:#b3261e; --warn:#e6a700; }
+  * { box-sizing:border-box; }
+  body { font-family:system-ui,-apple-system,sans-serif; color:var(--ink);
+         max-width:46rem; margin:0 auto; padding:1rem; line-height:1.5; background:#faf7f2; }
+  h1 { font-size:1.25rem; margin:.2rem 0 1rem; }
+  h1 span { color:var(--accent); }
+  label { display:block; font-size:.85rem; color:var(--muted); margin:.9rem 0 .25rem; }
+  input[type=text] { width:100%; padding:.6rem; border:1px solid #ccc; border-radius:8px; font-size:1rem; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:10px;
+           padding:.75rem 1.2rem; font-size:1rem; margin-top:1rem; cursor:pointer; }
+  button:disabled { background:#bbb; cursor:default; }
+  .hint { font-size:.8rem; color:var(--muted); margin-top:.3rem; }
+  #log { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; max-height:22rem; overflow:auto; }
+  #log .ok { color:var(--ok); } #log .err { color:var(--err); } #log .warn { color:var(--warn); }
+  details { margin-top:1rem; background:#fff; border:1px solid #eee; border-radius:8px; padding:.6rem .9rem; }
+  summary { cursor:pointer; font-weight:600; }
+  #settings input { width:100%; padding:.5rem; margin:.3rem 0; border:1px solid #ccc; border-radius:8px; }
+  table { border-collapse:collapse; width:100%; margin-top:.8rem; font-size:.85rem; }
+  th, td { border-bottom:1px solid #eee; padding:.35rem .4rem; text-align:left; vertical-align:top; }
+  td.nok { color:var(--err); } td.okk { color:var(--ok); }
+  .done { background:#e8f5e9; border:1px solid var(--ok); padding:.8rem; border-radius:10px; margin-top:1rem; }
+</style>
+</head>
+<body>
+<h1>Rattachement des photos <span>WordPress → dépôt</span></h1>
+
+<details open id="settings">
+  <summary>Réglages GitHub (identiques aux autres outils)</summary>
+  <label>Pseudo GitHub</label><input type="text" id="user" placeholder="mexicanjeronimo">
+  <label>Dépôt</label><input type="text" id="repo" placeholder="voyages">
+  <label>Jeton GitHub (Contents : lecture+écriture, ce dépôt)</label>
+  <input type="text" id="token" placeholder="github_pat_…">
+  <button class="secondary" style="background:#fff;color:var(--accent);border:2px solid var(--accent);padding:.6rem 1rem" onclick="saveSettings()">Enregistrer</button>
+</details>
+
+<label>1. Scanner le blog : trouver les liens encore pointés vers WordPress</label>
+<button class="secondary" style="background:#fff;color:var(--accent);border:2px solid var(--accent);padding:.6rem 1rem" onclick="scan()">Scanner</button>
+
+<label>2. Vos photos téléchargées (sélection multiple, ou dossier complet)</label>
+<input type="file" id="files" accept="image/*" multiple webkitdirectory>
+<p class="hint">L'appariement se fait par nom de fichier : « plage.jpg » dans votre
+téléchargement correspond au lien « …/2016/05/plage.jpg » dans les articles.</p>
+
+<div id="match"></div>
+
+<button id="go" onclick="replaceAll()" disabled>Remplacer les liens par les photos</button>
+<div id="log"></div>
+<div id="result"></div>
+
+<script>
+"use strict";
+var $ = function(id){ return document.getElementById(id); };
+var POSTS = [];      /* { path, sha, content, links: [url…] } */
+var LOCAL = {};      /* nomfichier -> File */
+
+function log(msg, cls){
+  var d = document.createElement("div");
+  d.textContent = msg;
+  if (cls) d.className = cls;
+  $("log").appendChild(d);
+  $("log").scrollTop = $("log").scrollHeight;
+}
+function loadSettings(){
+  var s = localStorage.getItem("blog-settings");
+  if (s) { s = JSON.parse(s); $("user").value = s.user || ""; $("repo").value = s.repo || ""; $("token").value = s.token || ""; }
+}
+function saveSettings(){
+  localStorage.setItem("blog-settings", JSON.stringify({
+    user: $("user").value.trim(), repo: $("repo").value.trim(), token: $("token").value.trim()
+  }));
+  log("Réglages enregistrés.", "ok");
+}
+function S(){ return JSON.parse(localStorage.getItem("blog-settings")); }
+function authHeaders(){
+  var s = S();
+  return { "Authorization": "Bearer " + s.token, "Accept": "application/vnd.github+json" };
+}
+function api(url, opts){
+  var s = S();
+  return fetch("https://api.github.com/repos/" + s.user + "/" + s.repo + "/" + url,
+    Object.assign({ headers: authHeaders() }, opts || {}))
+  .then(function(r){
+    if (r.ok) return r.json();
+    return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
+  });
+}
+
+function b64ToStr(b){ return decodeURIComponent(escape(atob(b.replace(/\s/g, "")))); }
+function strToB64(s){ return btoa(unescape(encodeURIComponent(s))); }
+
+/* --- 1. Scanner : lister les index.md et repérer les liens WordPress --- */
+var WP_RE = /https?:\/\/[a-z0-9.-]*wordpress\.com\/[^"'\s)]+?\.(?:jpe?g|png|gif|webp)(?:\?[^"'\s)]*)?/gi;
+
+function scan(){
+  $("log").innerHTML = ""; $("match").innerHTML = ""; $("result").innerHTML = "";
+  POSTS = [];
+  var s = S();
+  if (!s || !s.user || !s.repo || !s.token){
+    log("Complétez les réglages ci-dessus (pseudo, dépôt, jeton) puis cliquez « Enregistrer » avant de scanner.", "err");
+    $("settings").open = true;
+    return;
+  }
+  log("Scan en cours… (liste des articles du dépôt)", "ok");
+  api("git/trees/main?recursive=1").then(function(tree){
+    var files = tree.tree.filter(function(t){ return t.type === "blob" && t.path.indexOf("content/posts/") === 0 && t.path.slice(-9) === "/index.md"; });
+    var chain = Promise.resolve();
+    files.forEach(function(f){
+      chain = chain.then(function(){
+        return api("contents/" + f.path).then(function(j){
+          var content = b64ToStr(j.content);
+          var links = content.match(WP_RE) || [];
+          links = links.filter(function(v, i){ return links.indexOf(v) === i; });
+          if (links.length) POSTS.push({ path: f.path, sha: j.sha, content: content, links: links });
+        });
+      });
+    });
+    return chain;
+  }).then(function(){
+    var n = POSTS.reduce(function(a,p){ return a + p.links.length; }, 0);
+    if (!POSTS.length){ log("Aucun article ne contient de lien photo WordPress : rien à faire, tout est déjà local ✔", "ok"); return; }
+    log(POSTS.length + " article(s) concerné(s), " + n + " lien(s) photo WordPress trouvés.", "ok");
+    renderMatch();
+  }).catch(function(e){ log("Échec du scan : " + e.message, "err"); });
+}
+
+/* --- 2. Appariement par nom de fichier --- */
+function baseOf(url){
+  var m = url.match(/([^\/?]+)\.(?:jpe?g|png|gif|webp)(?:\?|$)/i);
+  return m ? m[1] : null;
+}
+$("files").addEventListener("change", function(){
+  LOCAL = {};
+  var list = this.files;
+  for (var i = 0; i < list.length; i++){
+    if (!/^image\//.test(list[i].type)) continue;
+    var base = list[i].name.replace(/\.[^.]+$/, "");
+    if (!LOCAL[base]) LOCAL[base] = list[i];   /* premier trouvé gagne */
+  }
+  log(list.length + " fichier(s) sélectionné(s).", "ok");
+  renderMatch();
+});
+
+function renderMatch(){
+  if (!POSTS.length){ $("match").innerHTML = '<p class="hint">Scannez d\'abord (bouton 1).</p>'; return; }
+  var rows = "", matched = 0, missing = 0;
+  POSTS.forEach(function(p){
+    p.links.forEach(function(url){
+      var base = baseOf(url);
+      var found = base && LOCAL[base];
+      if (found) matched++; else missing++;
+      rows += "<tr><td>" + p.path.split("/")[2] + "</td><td>" + base +
+        "</td><td class='" + (found ? "okk" : "nok") + "'>" + (found ? "✔ trouvé" : "✘ absent") + "</td></tr>";
+    });
+  });
+  $("match").innerHTML = "<p><b>" + matched + " photo(s) appariée(s), " + missing +
+    " introuvable(s) dans votre sélection.</b></p>" +
+    "<table><tr><th>Article</th><th>Fichier attendu</th><th>État</th></tr>" + rows + "</table>";
+  $("go").disabled = matched === 0;
+  $("go").textContent = "Remplacer " + matched + " lien(s) par les photos";
+}
+
+/* --- Redimensionnement (1920 px, JPEG), identique aux autres outils --- */
+function resizeToJpeg(file){
+  return new Promise(function(resolve, reject){
+    var img = new Image();
+    var url = URL.createObjectURL(file);
+    img.onload = function(){
+      URL.revokeObjectURL(url);
+      var MAX = 1920, w = img.width, h = img.height;
+      if (w > MAX) { h = Math.round(h * MAX / w); w = MAX; }
+      var c = document.createElement("canvas");
+      c.width = w; c.height = h;
+      c.getContext("2d").drawImage(img, 0, 0, w, h);
+      resolve(c.toDataURL("image/jpeg", 0.85));
+    };
+    img.onerror = reject;
+    img.src = url;
+  });
+}
+
+function put(path, b64, msg, sha){
+  var body = { message: msg, content: b64 };
+  if (sha) body.sha = sha;
+  return api("contents/" + path, { method: "PUT", body: JSON.stringify(body) });
+}
+
+/* --- 3. Remplacement : upload photo + réécriture du index.md --- */
+function replaceAll(){
+  $("log").innerHTML = ""; $("result").innerHTML = ""; $("go").disabled = true;
+  var total = 0, done = 0, failed = 0;
+
+  POSTS.forEach(function(p){ p.links.forEach(function(){ total++; }); });
+
+  var chain = Promise.resolve();
+  POSTS.forEach(function(p){
+    chain = chain.then(function(){
+      var newContent = p.content;
+      var imgChain = Promise.resolve();
+
+      p.links.forEach(function(url){
+        imgChain = imgChain.then(function(){
+          var base = baseOf(url);
+          var file = base && LOCAL[base];
+          if (!file) return Promise.resolve();
+          var newName = base + ".jpg";
+          return resizeToJpeg(file).then(function(d){
+            var folder = p.path.slice(0, p.path.lastIndexOf("/"));
+            return put(folder + "/" + newName, d.split(",")[1], "Photo locale " + newName)
+              .then(function(){ done++; log("Photo " + newName + " envoyée.", "ok"); });
+          }).then(function(){
+            newContent = newContent.split(url).join(newName);
+          }).catch(function(e){
+            failed++;
+            log("Échec photo " + base + " : " + e.message, "err");
+          });
+        });
+      });
+
+      return imgChain.then(function(){
+        if (newContent === p.content) return;
+        return put(p.path, strToB64(newContent), "Rattachement photos : " + p.path.split("/")[2], p.sha)
+          .then(function(){ log(p.path.split("/")[2] + " : liens mis à jour ✔", "ok"); });
+      });
+    });
+  });
+
+  chain.then(function(){
+    var remain = total - done - failed;
+    log("Terminé : " + done + " photo(s) intégrée(s).", "ok");
+    if (remain > 0) log(remain + " lien(s) n'avaient pas de photo correspondante et restent sur WordPress.", "warn");
+    log("Le site se reconstruit (vérifiez l'onglet Actions sur GitHub).", "ok");
+    var s = S();
+    $("result").innerHTML = '<div class="done">Terminé ✔<br><a href="https://' + s.user +
+      '.github.io/' + s.repo + '/">Voir le blog</a></div>';
+    $("go").disabled = false;
+  });
+}
+
+loadSettings();
+</script>
+</body>
+</html>
