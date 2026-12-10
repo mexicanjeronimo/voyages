@@ -9,7 +9,7 @@ Réveillé depuis mon campement en pleine forêt par les passages de voiture des
 
 Après Carcans j'ai eu la surprise d'une piste entre les pins absolument géniale, un petit bout de ciment de 80 cm de large pendant des kilomètres.
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/08/wp-image-1838099573.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/08/wp-image-1838099573.jpg" alt="" class="wp-image-409 alignnone size-full" width="3000" height="2250"></a>
+<a href="wp-image-1838099573.jpg"><img src="wp-image-1838099573.jpg" alt="" class="wp-image-409 alignnone size-full" width="3000" height="2250"></a>
 
 <span style="font-size:16px;line-height:24px;">Déjeuné ensuite sandwich en main sur la plage à Lacanau en pleine compétition de surfeurs. Ambiance très surf d'ailleurs toute la journée.</span>
 <ol></ol>
@@ -17,8 +17,8 @@ J'ai fini la journée tôt accueilli par une adorable famille du réseau de velo
 
 Demain j'ai vu un point sur la carte qui a attiré mon attention et qui va sûrement faire le l'objet d'une piste déjeuné. Devinez quoi?
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/08/wp-image-395269183.png"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/08/wp-image-395269183.png" alt="" class="wp-image-410 alignnone size-full" width="720" height="1280"></a>
+<a href="wp-image-395269183.jpg"><img src="wp-image-395269183.jpg" alt="" class="wp-image-410 alignnone size-full" width="720" height="1280"></a>
 
 <span style="line-height:24px;font-size:16px;">Allez pour finir une p'tite carto qui va bien pour que vous puissiez suivre ma transumance. Les points ce sont mes nuits. Besos y hasta la vista!</span>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/08/wp-image-1102382972.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/08/wp-image-1102382972.jpg" alt="" class="wp-image-411 alignnone size-full" width="720" height="1280"></a>
+<a href="wp-image-1102382972.jpg"><img src="wp-image-1102382972.jpg" alt="" class="wp-image-411 alignnone size-full" width="720" height="1280"></a>
