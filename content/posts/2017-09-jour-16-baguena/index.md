@@ -43,7 +43,7 @@ La magnifique ville maure de Daroca incrustée dans un replis techtonique, entou
 
 <a href="wp-image-86587632.jpg"><img src="wp-image-86587632.jpg" alt="" class="wp-image-576 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="wp-image-2144483967.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2144483967.jpg" alt="" class="wp-image-578 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-2144483967.jpg"><img src="wp-image-2144483967.jpg" alt="" class="wp-image-578 alignnone size-full" width="2000" height="1500"></a>
 
 <a href="wp-image-1764773753.jpg"><img src="wp-image-1764773753.jpg" alt="" class="wp-image-577 alignnone size-full" width="2000" height="1500"></a>
 
