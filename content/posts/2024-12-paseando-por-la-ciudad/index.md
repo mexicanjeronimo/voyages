@@ -4,7 +4,7 @@ date: 2024-12-15
 ---
 
 <!-- wp:image {"id":2434,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/20241216_112231.jpg?w=766" alt="" class="wp-image-2434" /></figure>
+<figure class="wp-block-image size-large"><img src="20241216_112231.jpg" alt="" class="wp-image-2434" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -12,7 +12,7 @@ date: 2024-12-15
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2436,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/20241214_113428.jpg?w=766" alt="" class="wp-image-2436" /></figure>
+<figure class="wp-block-image size-large"><img src="20241214_113428.jpg" alt="" class="wp-image-2436" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
