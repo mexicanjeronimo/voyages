@@ -49,4 +49,4 @@ Le musé de Vénustiano Carranza : une page importante de la révolution mexicai
 
 Pour finir, un joli coucher de soleil sur le désert, avec une lumière toute particulière.
 
-<img class="alignnone size-full wp-image-1473" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9493.jpg" alt="IMGP9493" width="4928" height="3264" />
+<img class="alignnone size-full wp-image-1473" src="imgp9493.jpg" alt="IMGP9493" width="4928" height="3264" />
