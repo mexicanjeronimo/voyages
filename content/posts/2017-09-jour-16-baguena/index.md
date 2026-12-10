@@ -25,62 +25,62 @@ Détail en photos:
 
 Cariñena: "vísperas" ou début de la fête du village. Il y a un mélange de feu d'artifice et de piñata là (il faut faire attention aux bonbons qui retombent d'ailleurs)... Regardez bien la première photo. Ce village est le coeur de la viticulture de la région de Navarre. Un petit vieux m'a même dit qu'ils remplacent l'eau de la Fontaine par du vin à la fin de la fête.
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2097819279.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2097819279.jpg" alt="" class="wp-image-570 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-2097819279.jpg"><img src="wp-image-2097819279.jpg" alt="" class="wp-image-570 alignnone size-full" width="2000" height="2667"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-870007271.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-870007271.jpg" alt="" class="wp-image-571 alignnone size-full" width="1920" height="2560"></a>
+<a href="wp-image-870007271.jpg"><img src="wp-image-870007271.jpg" alt="" class="wp-image-571 alignnone size-full" width="1920" height="2560"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-827091246.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-827091246.jpg" alt="" class="wp-image-572 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-827091246.jpg"><img src="wp-image-827091246.jpg" alt="" class="wp-image-572 alignnone size-full" width="2000" height="2667"></a>
 
 Rhinocéros ou vache?
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1183301088.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1183301088.jpg" alt="" class="wp-image-573 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-1183301088.jpg"><img src="wp-image-1183301088.jpg" alt="" class="wp-image-573 alignnone size-full" width="2000" height="2667"></a>
 
 Codos, codo en mexicain veut dire avare...
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-519827879.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-519827879.jpg" alt="" class="wp-image-574 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-519827879.jpg"><img src="wp-image-519827879.jpg" alt="" class="wp-image-574 alignnone size-full" width="2000" height="1500"></a>
 
 La magnifique ville maure de Daroca incrustée dans un replis techtonique, entouré d'une muraille avec une centaine de Tours.
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-86587632.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-86587632.jpg" alt="" class="wp-image-576 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-86587632.jpg"><img src="wp-image-86587632.jpg" alt="" class="wp-image-576 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2144483967.jpg?retry=7"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2144483967.jpg" alt="" class="wp-image-578 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-2144483967.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2144483967.jpg" alt="" class="wp-image-578 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1764773753.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1764773753.jpg" alt="" class="wp-image-577 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1764773753.jpg"><img src="wp-image-1764773753.jpg" alt="" class="wp-image-577 alignnone size-full" width="2000" height="1500"></a>
 
 <span id="img_container_173" class="img_container">Le camino del Cid</span>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1027416503.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1027416503.jpg" alt="" class="wp-image-580 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-1027416503.jpg"><img src="wp-image-1027416503.jpg" alt="" class="wp-image-580 alignnone size-full" width="2000" height="2667"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1356600426.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1356600426.jpg" alt="" class="wp-image-582 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-1356600426.jpg"><img src="wp-image-1356600426.jpg" alt="" class="wp-image-582 alignnone size-full" width="2000" height="2667"></a>
 
 San Martín del Río
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1663754325.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1663754325.jpg" alt="" class="wp-image-584 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-1663754325.jpg"><img src="wp-image-1663754325.jpg" alt="" class="wp-image-584 alignnone size-full" width="2000" height="2667"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-512004935.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-512004935.jpg" alt="" class="wp-image-583 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-512004935.jpg"><img src="wp-image-512004935.jpg" alt="" class="wp-image-583 alignnone size-full" width="2000" height="2667"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1538881865.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1538881865.jpg" alt="" class="wp-image-585 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1538881865.jpg"><img src="wp-image-1538881865.jpg" alt="" class="wp-image-585 alignnone size-full" width="2000" height="1500"></a>
 
 Baguena l'arrivée et la tombée du soleil.
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-678860746.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-678860746.jpg" alt="" class="wp-image-593 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-678860746.jpg"><img src="wp-image-678860746.jpg" alt="" class="wp-image-593 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-116126204.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-116126204.jpg" alt="" class="wp-image-589 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-116126204.jpg"><img src="wp-image-116126204.jpg" alt="" class="wp-image-589 alignnone size-full" width="2000" height="1500"></a>
 
 El abrazo de la viejitas
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-672430610.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-672430610.jpg" alt="" class="wp-image-590 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-672430610.jpg"><img src="wp-image-672430610.jpg" alt="" class="wp-image-590 alignnone size-full" width="2000" height="1500"></a>
 
 La tour musulmane, à été construite au 16ième siècle, par des Arabes convertis au christianisme. C'était de très bons ouvriers et artistes. Ils ont été expulsés par la suite par les espagnols.
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-611621867.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-611621867.jpg" alt="" class="wp-image-586 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-611621867.jpg"><img src="wp-image-611621867.jpg" alt="" class="wp-image-586 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-736378287.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-736378287.jpg" alt="" class="wp-image-587 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-736378287.jpg"><img src="wp-image-736378287.jpg" alt="" class="wp-image-587 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1117088151.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1117088151.jpg" alt="" class="wp-image-588 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-1117088151.jpg"><img src="wp-image-1117088151.jpg" alt="" class="wp-image-588 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-748333311.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-748333311.jpg" alt="" class="wp-image-591 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-748333311.jpg"><img src="wp-image-748333311.jpg" alt="" class="wp-image-591 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2028255264.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2028255264.jpg" alt="" class="wp-image-592 alignnone size-full" width="2000" height="1500"></a>
+<a href="wp-image-2028255264.jpg"><img src="wp-image-2028255264.jpg" alt="" class="wp-image-592 alignnone size-full" width="2000" height="1500"></a>
 
 Fin del día.
