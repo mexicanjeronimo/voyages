@@ -9,20 +9,20 @@ Au final, via la famille de Lilia, son fils Camilo (qui bosse à la FAO sur la q
 
 Itza est aux anges, et vu comment elle est gentille en ce moment, je crois qu'elle reconnais secrètement l'effort des parents pour organiser cette fête dans ce pays que nous connaissons peu. Merci à Lilia, Dora, Camilo, Marta, Paty, Jos et tous les autres !
 
-<img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_1655512481354677976.jpg" />
+<img class="failed size-full" src="img_20171216_1655512481354677976.jpg" />
 
-<img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_165406353_hdr339828694.jpg" /> <img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_155930881-50912710.jpg" />
+<img class="failed size-full" src="img_20171216_165406353_hdr339828694.jpg" /> <img class="failed size-full" src="img_20171216_155930881-50912710.jpg" />
 
-<img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_154507234420043320.jpg" />
+<img class="failed size-full" src="img_20171216_154507234420043320.jpg" />
 
-<img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_141922217-2068128285.jpg" />
+<img class="failed size-full" src="img_20171216_141922217-2068128285.jpg" />
 
-<img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_134337425-1951651692.jpg" />
+<img class="failed size-full" src="img_20171216_134337425-1951651692.jpg" />
 
-<img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_132406575-325418006.jpg" />
+<img class="failed size-full" src="img_20171216_132406575-325418006.jpg" />
 
-<img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_130501943_hdr1698076175.jpg" /> <img class="failed size-full" src="/storage/emulated/0/DCIM/Camera/IMG_20171216_113656354.jpg" /> <img class="failed size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_113009687_hdr1530752660.jpg" /> Itza en habit de Jalicience, offert par la Gladys à Mexico
+<img class="failed size-full" src="img_20171216_130501943_hdr1698076175.jpg" /> <img class="failed size-full" src="/storage/emulated/0/DCIM/Camera/IMG_20171216_113656354.jpg" /> <img class="failed size-full" src="img_20171216_113009687_hdr1530752660.jpg" /> Itza en habit de Jalicience, offert par la Gladys à Mexico
 
-<img class="alignnone size-full wp-image-2054" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_102954805-1224839922.jpg" alt="img_20171216_102954805-1224839922.jpg" width="2250" height="3000" /> <img class="failed size-full" src="/storage/emulated/0/DCIM/Camera/IMG_20171216_102954805.jpg" /> <img class="failed size-full" src="/storage/emulated/0/DCIM/Camera/IMG_20171216_112827766_HDR.jpg" /><img class="alignnone size-full wp-image-2053" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171216_1615505061781649691.jpg" alt="img_20171216_1615505061781649691.jpg" width="2250" height="3000" />
+<img class="alignnone size-full wp-image-2054" src="img_20171216_102954805-1224839922.jpg" alt="img_20171216_102954805-1224839922.jpg" width="2250" height="3000" /> <img class="failed size-full" src="/storage/emulated/0/DCIM/Camera/IMG_20171216_102954805.jpg" /> <img class="failed size-full" src="/storage/emulated/0/DCIM/Camera/IMG_20171216_112827766_HDR.jpg" /><img class="alignnone size-full wp-image-2053" src="img_20171216_1615505061781649691.jpg" alt="img_20171216_1615505061781649691.jpg" width="2250" height="3000" />
 
 &nbsp;
