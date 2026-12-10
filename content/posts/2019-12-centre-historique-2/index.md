@@ -12,19 +12,19 @@ date: 2019-12-18
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2335,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191217_1300516829041068591334210.jpg?w=768" alt="" class="wp-image-2335" /></figure>
+<figure class="wp-block-image size-large"><img src="img_20191217_1300516829041068591334210.jpg" alt="" class="wp-image-2335" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2336,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191217_1433101293537082377540493.jpg?w=800" alt="" class="wp-image-2336" /></figure>
+<figure class="wp-block-image size-large"><img src="img_20191217_1433101293537082377540493.jpg" alt="" class="wp-image-2336" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2339,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191217_1327526415811044706954641.jpg?w=768" alt="" class="wp-image-2339" /><figcaption>Le petit restaurant La Milagrosa à Santo Domingo</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="img_20191217_1327526415811044706954641.jpg" alt="" class="wp-image-2339" /><figcaption>Le petit restaurant La Milagrosa à Santo Domingo</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2337,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191217_150454456230911498906344.jpg?w=800" alt="" class="wp-image-2337" /><figcaption>Vu sur le Zócalo depuis le musée des archives photographiques national</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="img_20191217_150454456230911498906344.jpg" alt="" class="wp-image-2337" /><figcaption>Vu sur le Zócalo depuis le musée des archives photographiques national</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -32,5 +32,5 @@ date: 2019-12-18
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2338,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191217_0844145132844543303952191.jpg?w=768" alt="" class="wp-image-2338" /></figure>
+<figure class="wp-block-image size-large"><img src="img_20191217_0844145132844543303952191.jpg" alt="" class="wp-image-2338" /></figure>
 <!-- /wp:image -->
