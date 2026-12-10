@@ -34,11 +34,11 @@ J'aurais sans problèmes continué, car sur les derniers kilomètres, le corps s
 
 Voici la carte de mon périple :
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1496494005.png"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1496494005.png" alt="" class="wp-image-776 alignnone size-full" width="720" height="1280"></a>
+<a href="wp-image-1496494005.jpg"><img src="wp-image-1496494005.jpg" alt="" class="wp-image-776 alignnone size-full" width="720" height="1280"></a>
 
 Voici mon vélo nettoyé, dégraissé, huilé et rangé chez mon ami pour les prochains mois au Mexique et en Colombie. Adiós compañero!
 
-<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-540554107.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-540554107.jpg" alt="" class="wp-image-777 alignnone size-full" width="2000" height="2667"></a>
+<a href="wp-image-540554107.jpg"><img src="wp-image-540554107.jpg" alt="" class="wp-image-777 alignnone size-full" width="2000" height="2667"></a>
 
 Merci à tous d'avoir suivi cette virée. La suite à venir sera sûrement moins régulière.&nbsp;
 
