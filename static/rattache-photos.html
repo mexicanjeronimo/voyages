@@ -186,9 +186,14 @@ function resizeToJpeg(file){
 }
 
 function put(path, b64, msg, sha){
-  var body = { message: msg, content: b64 };
-  if (sha) body.sha = sha;
-  return api("contents/" + path, { method: "PUT", body: JSON.stringify(body) });
+  /* si aucun sha fourni (nouveau fichier), vérifier s'il existe déjà et le récupérer */
+  var pre = sha ? Promise.resolve(sha)
+    : api("contents/" + path).then(function(j){ return j.sha; }, function(){ return null; });
+  return pre.then(function(existingSha){
+    var body = { message: msg, content: b64 };
+    if (existingSha) body.sha = existingSha;   /* remplace le fichier existant */
+    return api("contents/" + path, { method: "PUT", body: JSON.stringify(body) });
+  });
 }
 
 /* --- 3. Remplacement : upload photo + réécriture du index.md --- */
