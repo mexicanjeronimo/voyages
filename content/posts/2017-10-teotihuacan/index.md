@@ -7,7 +7,7 @@ Deuxième jour au Mexique et nous en avons déjà plein les mirettes. Aujourd'hu
 
 Ivan et Germain étaient motivés pour nous accompagner et se sont organisés pour terminer plus tôt leur travail.
 
-<img src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/df-antes-de-partir-bis.jpg" width="1400" height="1050" class="size-full">
+<img src="df-antes-de-partir-bis.jpg" width="1400" height="1050" class="size-full">
 
 Teotihuacán se trouve à la sortie de Mexico et on doit traverser Ecatepec, un quartier pauvre de la ville. Pour l'anecdote, ces maisons, perchées sur les contreforts des montagnes environnantes, sont peintes de couleurs chatoyantes. Les peintures sont offertes par les partis politiques, chaque couleur représente un partis en fonction de l'affiliation.
 
