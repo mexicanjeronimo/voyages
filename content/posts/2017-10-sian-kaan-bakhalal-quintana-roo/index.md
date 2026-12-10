@@ -17,85 +17,85 @@ Quelques photos :
 
 Cenote azul, d'une profondeur de 90 mètres
 
-<img class="alignnone size-full wp-image-1229" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3118_redimensionner.jpg" alt="RIMG3118_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1229" src="rimg3118_redimensionner.jpg" alt="RIMG3118_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1228" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3119_redimensionner.jpg" alt="RIMG3119_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1228" src="rimg3119_redimensionner.jpg" alt="RIMG3119_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1230" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3111_redimensionner.jpg" alt="RIMG3111_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1230" src="rimg3111_redimensionner.jpg" alt="RIMG3111_redimensionner.jpg" width="1867" height="1400" />
 
 Ne vous moquez pas du bronzage, j'ai fait un peu de vélo avant de venir au Mexique pour ceux qui ont suivi :-)
 
-<img class="alignnone size-full wp-image-1231" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3105_redimensionner.jpg" alt="RIMG3105_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1231" src="rimg3105_redimensionner.jpg" alt="RIMG3105_redimensionner.jpg" width="1867" height="1400" />
 
 &nbsp;
 
-<img class="alignnone size-full wp-image-1232" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3089_redimensionner.jpg" alt="RIMG3089_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1232" src="rimg3089_redimensionner.jpg" alt="RIMG3089_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1233" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3090_redimensionner.jpg" alt="RIMG3090_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1233" src="rimg3090_redimensionner.jpg" alt="RIMG3090_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1234" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3098_redimensionner.jpg" alt="RIMG3098_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1234" src="rimg3098_redimensionner.jpg" alt="RIMG3098_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1235" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171012_175541682.jpg" alt="IMG_20171012_175541682.jpg" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1235" src="img_20171012_175541682.jpg" alt="IMG_20171012_175541682.jpg" width="4160" height="3120" />
 
-<img class="alignnone size-full wp-image-1045" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171012_174459980.jpg" alt="IMG_20171012_174459980.jpg" width="2594" height="3458" />
+<img class="alignnone size-full wp-image-1045" src="img_20171012_174459980.jpg" alt="IMG_20171012_174459980.jpg" width="2594" height="3458" />
 
-<img class="alignnone size-full wp-image-1044" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171012_174313943_hdr.jpg" alt="IMG_20171012_174313943_HDR.jpg" width="4097" height="3073" />
+<img class="alignnone size-full wp-image-1044" src="img_20171012_174313943_hdr.jpg" alt="IMG_20171012_174313943_HDR.jpg" width="4097" height="3073" />
 
 Ville de Bacalar
 
-<img class="alignnone size-full wp-image-1048" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171013_173105439.jpg" alt="IMG_20171013_173105439.jpg" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1048" src="img_20171013_173105439.jpg" alt="IMG_20171013_173105439.jpg" width="4160" height="3120" />
 
-<img class="alignnone size-full wp-image-1049" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171013_122351376_hdr.jpg" alt="IMG_20171013_122351376_HDR.jpg" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1049" src="img_20171013_122351376_hdr.jpg" alt="IMG_20171013_122351376_HDR.jpg" width="4160" height="3120" />
 
 L'ami d'Itzayana
 
-<img class="alignnone size-full wp-image-1220" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp9076_redimensionner.jpg" alt="IMGP9076_redimensionner.jpg" width="2000" height="1325" />
+<img class="alignnone size-full wp-image-1220" src="imgp9076_redimensionner.jpg" alt="IMGP9076_redimensionner.jpg" width="2000" height="1325" />
 
 Les camotes (patates douces sucrées avec de la crème fraiche mmm)
 
-<img class="alignnone size-full wp-image-1221" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp9070_redimensionner.jpg" alt="IMGP9070_redimensionner.jpg" width="927" height="1400" />
+<img class="alignnone size-full wp-image-1221" src="imgp9070_redimensionner.jpg" alt="IMGP9070_redimensionner.jpg" width="927" height="1400" />
 
 &nbsp;
 
 Laguna de Bacalar
 
-<img class="alignnone size-full wp-image-1051" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171013_102104040_hdr.jpg" alt="IMG_20171013_102104040_HDR.jpg" width="2560" height="1920" />
+<img class="alignnone size-full wp-image-1051" src="img_20171013_102104040_hdr.jpg" alt="IMG_20171013_102104040_HDR.jpg" width="2560" height="1920" />
 
-<img class="alignnone size-full wp-image-1052" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171013_102029706.jpg" alt="IMG_20171013_102029706.jpg" width="1923" height="591" />
+<img class="alignnone size-full wp-image-1052" src="img_20171013_102029706.jpg" alt="IMG_20171013_102029706.jpg" width="1923" height="591" />
 
-<img class="alignnone size-full wp-image-1204" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3255_redimensionner.jpg" alt="RIMG3255_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1204" src="rimg3255_redimensionner.jpg" alt="RIMG3255_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1205" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3247_redimensionner.jpg" alt="RIMG3247_redimensionner.jpg" width="1050" height="1400" />
+<img class="alignnone size-full wp-image-1205" src="rimg3247_redimensionner.jpg" alt="RIMG3247_redimensionner.jpg" width="1050" height="1400" />
 
-<img class="alignnone size-full wp-image-1206" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3243_redimensionner.jpg" alt="RIMG3243_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1206" src="rimg3243_redimensionner.jpg" alt="RIMG3243_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1207" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3226_redimensionner.jpg" alt="RIMG3226_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1207" src="rimg3226_redimensionner.jpg" alt="RIMG3226_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1208" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3223_redimensionner.jpg" alt="RIMG3223_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1208" src="rimg3223_redimensionner.jpg" alt="RIMG3223_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1209" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3219_redimensionner.jpg" alt="RIMG3219_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1209" src="rimg3219_redimensionner.jpg" alt="RIMG3219_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1210" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3218_redimensionner.jpg" alt="RIMG3218_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1210" src="rimg3218_redimensionner.jpg" alt="RIMG3218_redimensionner.jpg" width="1867" height="1400" />
 
 Les stromatolites
 
-<img class="alignnone size-full wp-image-1211" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3174_redimensionner.jpg" alt="RIMG3174_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1211" src="rimg3174_redimensionner.jpg" alt="RIMG3174_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1212" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3165_redimensionner.jpg" alt="RIMG3165_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1212" src="rimg3165_redimensionner.jpg" alt="RIMG3165_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1213" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp9087_redimensionner.jpg" alt="IMGP9087_redimensionner.jpg" width="2000" height="1325" />
+<img class="alignnone size-full wp-image-1213" src="imgp9087_redimensionner.jpg" alt="IMGP9087_redimensionner.jpg" width="2000" height="1325" />
 
-<img class="alignnone size-full wp-image-1215" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3151_redimensionner.jpg" alt="RIMG3151_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1215" src="rimg3151_redimensionner.jpg" alt="RIMG3151_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1216" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3146_redimensionner.jpg" alt="RIMG3146_redimensionner.jpg" width="1867" height="1400" />
+<img class="alignnone size-full wp-image-1216" src="rimg3146_redimensionner.jpg" alt="RIMG3146_redimensionner.jpg" width="1867" height="1400" />
 
-<img class="alignnone size-full wp-image-1217" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/rimg3141_redimensionner.jpg" alt="RIMG3141_redimensionner.jpg" width="1867" height="1400" /><img class="alignnone size-full wp-image-1222" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp9073_redimensionner.jpg" alt="IMGP9073_redimensionner.jpg" width="927" height="1400" />
+<img class="alignnone size-full wp-image-1217" src="rimg3141_redimensionner.jpg" alt="RIMG3141_redimensionner.jpg" width="1867" height="1400" /><img class="alignnone size-full wp-image-1222" src="imgp9073_redimensionner.jpg" alt="IMGP9073_redimensionner.jpg" width="927" height="1400" />
 
-<img class="alignnone size-full wp-image-1225" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171013_102414521.jpg" alt="IMG_20171013_102414521.jpg" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1225" src="img_20171013_102414521.jpg" alt="IMG_20171013_102414521.jpg" width="4160" height="3120" />
 
-<img class="alignnone size-full wp-image-1226" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp9042_redimensionner.jpg" alt="IMGP9042_redimensionner.jpg" width="2000" height="1325" />
+<img class="alignnone size-full wp-image-1226" src="imgp9042_redimensionner.jpg" alt="IMGP9042_redimensionner.jpg" width="2000" height="1325" />
 
-<img class="alignnone size-full wp-image-1227" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp9033_redimensionner.jpg" alt="IMGP9033_redimensionner.jpg" width="2000" height="1325" />
+<img class="alignnone size-full wp-image-1227" src="imgp9033_redimensionner.jpg" alt="IMGP9033_redimensionner.jpg" width="2000" height="1325" />
 
 &nbsp;
 
