@@ -25,4 +25,4 @@ Je finis par demander en ligne une feuille de réclamation en expliquant mon pro
 
 Par peur de perdre encore du temps, je ne vais pas le faire, je rachèterais une autre SIM en profitant de 3 semaines limite pour s'enregistrer avant blocage de la ligne.
 
-<img class="alignnone size-full wp-image-2079" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/claro.jpg" alt="Claro" width="1700" height="1133" />
+<img class="alignnone size-full wp-image-2079" src="claro.jpg" alt="Claro" width="1700" height="1133" />
