@@ -8,11 +8,10 @@
   :root { --accent:#c2571a; --ink:#222; --muted:#888; --ok:#2e7d32; --err:#b3261e; --warn:#e6a700; }
   * { box-sizing:border-box; }
   body { font-family:system-ui,-apple-system,sans-serif; color:var(--ink);
-         max-width:46rem; margin:0 auto; padding:1rem; line-height:1.5; background:#faf7f2; }
+         max-width:52rem; margin:0 auto; padding:1rem; line-height:1.5; background:#faf7f2; }
   h1 { font-size:1.25rem; margin:.2rem 0 1rem; }
   h1 span { color:var(--accent); }
   label { display:block; font-size:.85rem; color:var(--muted); margin:.9rem 0 .25rem; }
-  input[type=text] { width:100%; padding:.6rem; border:1px solid #ccc; border-radius:8px; font-size:1rem; }
   button { background:var(--accent); color:#fff; border:0; border-radius:10px;
            padding:.75rem 1.2rem; font-size:1rem; margin-top:1rem; cursor:pointer; }
   button:disabled { background:#bbb; cursor:default; }
@@ -23,8 +22,12 @@
   summary { cursor:pointer; font-weight:600; }
   #settings input { width:100%; padding:.5rem; margin:.3rem 0; border:1px solid #ccc; border-radius:8px; }
   table { border-collapse:collapse; width:100%; margin-top:.8rem; font-size:.85rem; }
-  th, td { border-bottom:1px solid #eee; padding:.35rem .4rem; text-align:left; vertical-align:top; }
-  td.nok { color:var(--err); } td.okk { color:var(--ok); }
+  th, td { border-bottom:1px solid #eee; padding:.3rem .35rem; text-align:left; vertical-align:top; }
+  .art { background:#f2ead9; font-weight:600; }
+  select { max-width:100%; padding:.25rem; font-size:.8rem; }
+  .auto { color:var(--ok); font-weight:600; }
+  .manq { color:var(--err); font-weight:600; }
+  .ign { color:var(--muted); }
   .done { background:#e8f5e9; border:1px solid var(--ok); padding:.8rem; border-radius:10px; margin-top:1rem; }
 </style>
 </head>
@@ -32,7 +35,7 @@
 <h1>Rattachement des photos <span>WordPress → dépôt</span></h1>
 
 <details open id="settings">
-  <summary>Réglages GitHub (identiques aux autres outils)</summary>
+  <summary>Réglages GitHub</summary>
   <label>Pseudo GitHub</label><input type="text" id="user" placeholder="mexicanjeronimo">
   <label>Dépôt</label><input type="text" id="repo" placeholder="voyages">
   <label>Jeton GitHub (Contents : lecture+écriture, ce dépôt)</label>
@@ -43,22 +46,22 @@
 <label>1. Scanner le blog : trouver les liens encore pointés vers WordPress</label>
 <button class="secondary" style="background:#fff;color:var(--accent);border:2px solid var(--accent);padding:.6rem 1rem" onclick="scan()">Scanner</button>
 
-<label>2. Vos photos téléchargées (sélection multiple, ou dossier complet)</label>
+<label>2. Vos photos téléchargées (dossier complet recommandé)</label>
 <input type="file" id="files" accept="image/*" multiple webkitdirectory>
-<p class="hint">L'appariement se fait par nom de fichier : « plage.jpg » dans votre
-téléchargement correspond au lien « …/2016/05/plage.jpg » dans les articles.</p>
+<p class="hint">L'appariement ignore la casse et les suffixes de renommage WordPress
+(_resized, -medium, -1…). En cas d'erreur, un menu permet de choisir la photo à la main.</p>
 
 <div id="match"></div>
 
-<button id="go" onclick="replaceAll()" disabled>Remplacer les liens par les photos</button>
+<button id="go" onclick="replaceAll()" disabled>Remplacer les liens</button>
 <div id="log"></div>
 <div id="result"></div>
 
 <script>
 "use strict";
 var $ = function(id){ return document.getElementById(id); };
-var POSTS = [];      /* { path, sha, content, links: [url…] } */
-var LOCAL = {};      /* nomfichier -> File */
+var POSTS = [];      /* { path, sha, content, links: [{url, base, file, skip}] } */
+var FILES = [];       /* tous les fichiers image sélectionnés */
 
 function log(msg, cls){
   var d = document.createElement("div");
@@ -78,36 +81,31 @@ function saveSettings(){
   log("Réglages enregistrés.", "ok");
 }
 function S(){ return JSON.parse(localStorage.getItem("blog-settings")); }
-function authHeaders(){
-  var s = S();
-  return { "Authorization": "Bearer " + s.token, "Accept": "application/vnd.github+json" };
-}
 function api(url, opts){
   var s = S();
   return fetch("https://api.github.com/repos/" + s.user + "/" + s.repo + "/" + url,
-    Object.assign({ headers: authHeaders() }, opts || {}))
+    Object.assign({ headers: { "Authorization": "Bearer " + s.token, "Accept": "application/vnd.github+json" } }, opts || {}))
   .then(function(r){
     if (r.ok) return r.json();
     return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
   });
 }
-
 function b64ToStr(b){ return decodeURIComponent(escape(atob(b.replace(/\s/g, "")))); }
 function strToB64(s){ return btoa(unescape(encodeURIComponent(s))); }
 
-/* --- 1. Scanner : lister les index.md et repérer les liens WordPress --- */
 var WP_RE = /https?:\/\/[a-z0-9.-]*wordpress\.com\/[^"'\s)]+?\.(?:jpe?g|png|gif|webp)(?:\?[^"'\s)]*)?/gi;
 
+/* --- 1. Scanner --- */
 function scan(){
   $("log").innerHTML = ""; $("match").innerHTML = ""; $("result").innerHTML = "";
   POSTS = [];
   var s = S();
   if (!s || !s.user || !s.repo || !s.token){
-    log("Complétez les réglages ci-dessus (pseudo, dépôt, jeton) puis cliquez « Enregistrer » avant de scanner.", "err");
+    log("Complétez les réglages ci-dessus puis cliquez « Enregistrer » avant de scanner.", "err");
     $("settings").open = true;
     return;
   }
-  log("Scan en cours… (liste des articles du dépôt)", "ok");
+  log("Scan en cours…", "ok");
   api("git/trees/main?recursive=1").then(function(tree){
     var files = tree.tree.filter(function(t){ return t.type === "blob" && t.path.indexOf("content/posts/") === 0 && t.path.slice(-9) === "/index.md"; });
     var chain = Promise.resolve();
@@ -115,58 +113,116 @@ function scan(){
       chain = chain.then(function(){
         return api("contents/" + f.path).then(function(j){
           var content = b64ToStr(j.content);
-          var links = content.match(WP_RE) || [];
-          links = links.filter(function(v, i){ return links.indexOf(v) === i; });
-          if (links.length) POSTS.push({ path: f.path, sha: j.sha, content: content, links: links });
+          var urls = content.match(WP_RE) || [];
+          urls = urls.filter(function(v, i){ return urls.indexOf(v) === i; });
+          if (urls.length) POSTS.push({
+            path: f.path, sha: j.sha, content: content,
+            links: urls.map(function(u){ return { url: u, base: baseOf(u), file: null, skip: false }; })
+          });
         });
       });
     });
     return chain;
   }).then(function(){
     var n = POSTS.reduce(function(a,p){ return a + p.links.length; }, 0);
-    if (!POSTS.length){ log("Aucun article ne contient de lien photo WordPress : rien à faire, tout est déjà local ✔", "ok"); return; }
-    log(POSTS.length + " article(s) concerné(s), " + n + " lien(s) photo WordPress trouvés.", "ok");
+    if (!POSTS.length){ log("Aucun article ne contient de lien photo WordPress : tout est déjà local ✔", "ok"); return; }
+    log(POSTS.length + " article(s) concerné(s), " + n + " lien(s) photo trouvé(s).", "ok");
     renderMatch();
   }).catch(function(e){ log("Échec du scan : " + e.message, "err"); });
 }
 
-/* --- 2. Appariement par nom de fichier --- */
+/* --- noms de fichiers : normalisation et tolérance aux renommages --- */
 function baseOf(url){
   var m = url.match(/([^\/?]+)\.(?:jpe?g|png|gif|webp)(?:\?|$)/i);
-  return m ? m[1] : null;
+  return m ? m[1] : m2(url);
+  function m2(u){ var x = u.split("/").pop().split("?")[0]; return x.replace(/\.[^.]+$/, ""); }
 }
+/* retire itérativement les suffixes de renommage : imgp5818_dng_embedded_resized-1 → imgp5818 */
+function keyOf(name){
+  var k = name.toLowerCase();
+  var prev = null;
+  while (prev !== k){
+    prev = k;
+    k = k.replace(/(_dng_embedded_resized|_embedded_resized|_resized|-medium|-large|-final|-copie|-edit)(-|$)/, "$2");
+    k = k.replace(/-(\d+)$/, "");
+    k = k.replace(/(_dng|_dsc)(-|$)/, "$2");
+  }
+  return k;
+}
+
+/* --- 2. Sélection des photos locales --- */
 $("files").addEventListener("change", function(){
-  LOCAL = {};
+  FILES = [];
   var list = this.files;
   for (var i = 0; i < list.length; i++){
-    if (!/^image\//.test(list[i].type)) continue;
-    var base = list[i].name.replace(/\.[^.]+$/, "");
-    if (!LOCAL[base]) LOCAL[base] = list[i];   /* premier trouvé gagne */
+    if (list[i].type && list[i].type.indexOf("image/") === 0) FILES.push(list[i]);
   }
-  log(list.length + " fichier(s) sélectionné(s).", "ok");
+  FILES.sort(function(a,b){ return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1; });
+  log(FILES.length + " photo(s) chargée(s).", "ok");
   renderMatch();
 });
 
-function renderMatch(){
-  if (!POSTS.length){ $("match").innerHTML = '<p class="hint">Scannez d\'abord (bouton 1).</p>'; return; }
-  var rows = "", matched = 0, missing = 0;
-  POSTS.forEach(function(p){
-    p.links.forEach(function(url){
-      var base = baseOf(url);
-      var found = base && LOCAL[base];
-      if (found) matched++; else missing++;
-      rows += "<tr><td>" + p.path.split("/")[2] + "</td><td>" + base +
-        "</td><td class='" + (found ? "okk" : "nok") + "'>" + (found ? "✔ trouvé" : "✘ absent") + "</td></tr>";
-    });
-  });
-  $("match").innerHTML = "<p><b>" + matched + " photo(s) appariée(s), " + missing +
-    " introuvable(s) dans votre sélection.</b></p>" +
-    "<table><tr><th>Article</th><th>Fichier attendu</th><th>État</th></tr>" + rows + "</table>";
-  $("go").disabled = matched === 0;
-  $("go").textContent = "Remplacer " + matched + " lien(s) par les photos";
+/* appariement automatique tolérant : même clé normalisée */
+function autoMatch(base){
+  if (base === null) return null;
+  var wanted = keyOf(base);
+  for (var i = 0; i < FILES.length; i++){
+    var f = FILES[i];
+    if (f.name.toLowerCase() === base.toLowerCase()) return f;   /* exact d'abord */
+  }
+  for (var j = 0; j < FILES.length; j++){
+    if (keyOf(FILES[j].name.replace(/\.[^.]+$/, "")) === wanted) return FILES[j];
+  }
+  return null;
 }
 
-/* --- Redimensionnement (1920 px, JPEG), identique aux autres outils --- */
+function assignedCount(){
+  var n = 0;
+  POSTS.forEach(function(p){ p.links.forEach(function(l){ if (l.file) n++; }); });
+  return n;
+}
+
+/* --- table d'appariement avec choix manuel --- */
+function renderMatch(){
+  if (!POSTS.length){ $("match").innerHTML = '<p class="hint">Scannez d\'abord (bouton 1).</p>'; return; }
+  var html = "";
+  POSTS.forEach(function(p){
+    html += '<tr class="art"><td colspan="2">' + p.path.split("/")[2] + "</td></tr>";
+    p.links.forEach(function(l, li){
+      var auto = autoMatch(l.base);
+      if (auto && !l.manual) l.file = auto;
+      var opts = '<option value="-1">— ignorer ce lien —</option>' +
+                 '<option value="0"' + (!l.file && !l.skip ? " selected" : "") + '>— à choisir… —</option>';
+      FILES.forEach(function(f, fi){
+        opts += '<option value="' + (fi+1) + '"' + (l.file === f ? " selected" : "") + ">" + f.name + "</option>";
+      });
+      var state = l.skip ? '<span class="ign">ignoré</span>'
+                : l.file ? '<span class="auto">✔ ' + l.file.name + "</span>"
+                : '<span class="manq">✘ à choisir</span>';
+      html += "<tr><td>" + state + "</td><td><select onchange=\"pick(" +
+        POSTS.indexOf(p) + "," + li + ',this.value)">' + opts + "</select></td></tr>";
+    });
+  });
+  var a = assignedCount(), total = POSTS.reduce(function(x,p){ return x + p.links.length; }, 0);
+  $("match").innerHTML = "<p><b>" + a + " / " + total +
+    " lien(s) apparié(s) automatiquement ou à la main.</b> Vérifiez chaque ligne : " +
+    "le menu propose toutes vos photos chargées ; « ignorer » laisse le lien WordPress en place.</p>" +
+    "<table>" + html + "</table>";
+  $("go").disabled = a === 0;
+  $("go").textContent = "Remplacer " + a + " lien(s) par les photos";
+}
+function pick(pi, li, val){
+  var l = POSTS[pi].links[li];
+  if (val === "-1"){ l.skip = true; l.file = null; l.manual = true; }
+  else if (val === "0"){ l.file = null; l.skip = false; l.manual = true; }
+  else { l.file = FILES[val-1]; l.skip = false; l.manual = true; }
+  var a = assignedCount(), total = POSTS.reduce(function(x,p){ return x + p.links.length; }, 0);
+  $("match").querySelector("p").innerHTML = "<b>" + a + " / " + total + " lien(s) apparié(s)…</b>";
+  $("go").disabled = a === 0;
+  $("go").textContent = "Remplacer " + a + " lien(s) par les photos";
+}
+
+/* --- 3. Envoi --- */
 function resizeToJpeg(file){
   return new Promise(function(resolve, reject){
     var img = new Image();
@@ -180,54 +236,46 @@ function resizeToJpeg(file){
       c.getContext("2d").drawImage(img, 0, 0, w, h);
       resolve(c.toDataURL("image/jpeg", 0.85));
     };
-    img.onerror = reject;
+    img.onerror = function(){ reject(new Error("fichier illisible : " + file.name)); };
     img.src = url;
   });
 }
-
 function put(path, b64, msg, sha){
-  /* si aucun sha fourni (nouveau fichier), vérifier s'il existe déjà et le récupérer */
   var pre = sha ? Promise.resolve(sha)
     : api("contents/" + path).then(function(j){ return j.sha; }, function(){ return null; });
   return pre.then(function(existingSha){
     var body = { message: msg, content: b64 };
-    if (existingSha) body.sha = existingSha;   /* remplace le fichier existant */
+    if (existingSha) body.sha = existingSha;
     return api("contents/" + path, { method: "PUT", body: JSON.stringify(body) });
   });
 }
 
-/* --- 3. Remplacement : upload photo + réécriture du index.md --- */
 function replaceAll(){
   $("log").innerHTML = ""; $("result").innerHTML = ""; $("go").disabled = true;
-  var total = 0, done = 0, failed = 0;
-
-  POSTS.forEach(function(p){ p.links.forEach(function(){ total++; }); });
+  var done = 0, failed = 0, remote = 0;
+  POSTS.forEach(function(p){ p.links.forEach(function(l){ if (!l.file && !l.skip) remote++; }); });
 
   var chain = Promise.resolve();
   POSTS.forEach(function(p){
     chain = chain.then(function(){
       var newContent = p.content;
       var imgChain = Promise.resolve();
-
-      p.links.forEach(function(url){
+      p.links.forEach(function(l){
+        if (!l.file) return;
         imgChain = imgChain.then(function(){
-          var base = baseOf(url);
-          var file = base && LOCAL[base];
-          if (!file) return Promise.resolve();
-          var newName = base + ".jpg";
-          return resizeToJpeg(file).then(function(d){
+          var newName = l.base.replace(/[^a-zA-Z0-9._-]/g, "") + ".jpg";
+          return resizeToJpeg(l.file).then(function(d){
             var folder = p.path.slice(0, p.path.lastIndexOf("/"));
             return put(folder + "/" + newName, d.split(",")[1], "Photo locale " + newName)
               .then(function(){ done++; log("Photo " + newName + " envoyée.", "ok"); });
           }).then(function(){
-            newContent = newContent.split(url).join(newName);
+            newContent = newContent.split(l.url).join(newName);
           }).catch(function(e){
             failed++;
-            log("Échec photo " + base + " : " + e.message, "err");
+            log("Échec photo " + l.base + " : " + e.message, "err");
           });
         });
       });
-
       return imgChain.then(function(){
         if (newContent === p.content) return;
         return put(p.path, strToB64(newContent), "Rattachement photos : " + p.path.split("/")[2], p.sha)
@@ -237,10 +285,10 @@ function replaceAll(){
   });
 
   chain.then(function(){
-    var remain = total - done - failed;
     log("Terminé : " + done + " photo(s) intégrée(s).", "ok");
-    if (remain > 0) log(remain + " lien(s) n'avaient pas de photo correspondante et restent sur WordPress.", "warn");
-    log("Le site se reconstruit (vérifiez l'onglet Actions sur GitHub).", "ok");
+    if (failed) log(failed + " échec(s) pendant l'envoi.", "warn");
+    if (remote) log(remote + " lien(s) sans photo restent sur WordPress (non choisis).", "warn");
+    log("Le site se reconstruit. Relancez Scanner pour vérifier.", "ok");
     var s = S();
     $("result").innerHTML = '<div class="done">Terminé ✔<br><a href="https://' + s.user +
       '.github.io/' + s.repo + '/">Voir le blog</a></div>';
