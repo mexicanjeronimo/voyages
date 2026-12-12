@@ -25,4 +25,4 @@ La vie dans la rue, à la tombée de la nuit, avec les pierres qui irradient la 
 
 Les chats, chez nos amis. Iztayana profite à chaque fois des animaux de compagnie...
 
-<img class="alignnone size-full wp-image-1820" src="imgp0081.jpg" alt="IMGP0081" width="795" height="1200" />
+<img class="alignnone size-full wp-image-1820" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp0081.jpg" alt="IMGP0081" width="795" height="1200" />
