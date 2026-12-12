@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Éditer un article</title>
 <style>
-  :root { --accent:#c2571a; --ink:#222; --muted:#888; --ok:#2e7d32; --err:#b3261e; }
+  :root { --accent:#c2571a; --ink:#222; --muted:#888; --ok:#2e7d32; --err:#b3261e; --warn:#e6a700; }
   * { box-sizing:border-box; }
   body { font-family:system-ui,-apple-system,sans-serif; color:var(--ink);
          max-width:44rem; margin:0 auto; padding:1rem; line-height:1.5; background:#faf7f2; }
   h1 { font-size:1.25rem; margin:.2rem 0 1rem; }
   h1 span { color:var(--accent); }
   label { display:block; font-size:.85rem; color:var(--muted); margin:.9rem 0 .25rem; }
-  select, textarea { width:100%; padding:.6rem; border:1px solid #ccc; border-radius:8px; font-size:1rem; }
-  textarea { font-family:monospace; font-size:.85rem; min-height:32vh; line-height:1.4; }
+  select, textarea, input[type=text] { width:100%; padding:.6rem; border:1px solid #ccc; border-radius:8px; font-size:1rem; }
+  textarea { font-size:.95rem; min-height:6rem; }
   button { background:var(--accent); color:#fff; border:0; border-radius:10px;
            padding:.75rem 1.2rem; font-size:1rem; margin-top:1rem; cursor:pointer; }
   button:disabled { background:#bbb; cursor:default; }
@@ -24,19 +24,29 @@
   details { margin-top:1rem; background:#fff; border:1px solid #eee; border-radius:8px; padding:.6rem .9rem; }
   summary { cursor:pointer; font-weight:600; }
   #settings input { width:100%; padding:.5rem; margin:.3rem 0; border:1px solid #ccc; border-radius:8px; }
+  .bloc { background:#fff; border:1px solid #e0d8c8; border-radius:10px; padding:.6rem; margin-bottom:.7rem; }
+  .bloc .barre { display:flex; gap:.4rem; align-items:center; margin-bottom:.4rem; }
+  .bloc .barre span { font-size:.72rem; color:var(--muted); flex:1; }
+  .bloc .barre button { display:inline; margin:0; padding:.3rem .55rem; font-size:.72rem; }
+  .bloc img { max-width:100%; border-radius:8px; }
+  .alerte { background:#fff3e0; border:1px solid var(--warn); border-radius:8px;
+            padding:.5rem; font-size:.8rem; margin:.4rem 0; }
+  .manque { background:#fdecea; border:1px solid var(--err); border-radius:8px;
+            padding:.5rem; font-size:.8rem; margin:.4rem 0; }
   #photos { margin-top:.8rem; }
   .ph { display:flex; align-items:center; gap:.6rem; background:#fff;
         border:1px solid #eee; border-radius:8px; padding:.4rem .6rem; margin-bottom:.4rem; }
-  .ph img { width:64px; height:64px; object-fit:cover; border-radius:6px; }
-  .ph .n { flex:1; font-size:.8rem; word-break:break-all; }
-  .ph .a button { display:inline; margin:0 0 0 .3rem; padding:.4rem .6rem; font-size:.75rem; }
+  .ph img { width:56px; height:56px; object-fit:cover; border-radius:6px; }
+  .ph .n { flex:1; font-size:.75rem; word-break:break-all; }
+  .ph .a button { display:inline; margin:0 0 0 .3rem; padding:.35rem .55rem; font-size:.72rem; }
   .cov { background:var(--ok); }
   .del { background:#fff; color:var(--err); border:2px solid var(--err); }
   .done { background:#e8f5e9; border:1px solid var(--ok); padding:.8rem; border-radius:10px; margin-top:1rem; }
+  #raw { font-family:monospace; font-size:.85rem; min-height:32vh; line-height:1.4; }
 </style>
 </head>
 <body>
-<h1>Édition d'article <span>· texte et photos</span></h1>
+<h1>Édition d'article <span>· texte et photos, bloc par bloc</span></h1>
 
 <details id="settings">
   <summary>Réglages GitHub (partagés avec l'outil de publication)</summary>
@@ -50,17 +60,15 @@
 <select id="liste" onchange="load()"><option>— cliquez d'abord sur « Lister les articles » —</option></select>
 <button class="secondary" onclick="lister()">Lister les articles</button>
 
+<div id="mode"></div>
+<div id="blocs"></div>
 <div id="photos"></div>
 <label>Ajouter des photos à cet article</label>
 <input type="file" id="newfiles" accept="image/*" multiple>
-<p class="hint">Elles seront redimensionnées à 1920 px et envoyées dans le dossier de l'article.
-Référencez-les ensuite dans le texte : <code>![](nom-photo.jpg)</code></p>
+<p class="hint">Elles sont redimensionnées puis envoyées dans le dossier de l'article.
+Ajoutez ensuite un bloc photo via le bouton « + photo » et choisissez-la dans le menu.</p>
 
-<label>Contenu (modifier, puis Enregistrer)</label>
-<textarea id="contenu" placeholder="Le texte de l'article apparaîtra ici après sélection."></textarea>
-<p class="hint">Les premières lignes (entre les deux « --- ») sont l'en-tête : titre, date, photo
-de couverture. Le bouton « Couverture » sur une photo met cet en-tête à jour pour vous.</p>
-
+<textarea id="raw" style="display:none"></textarea>
 <button id="save" onclick="save()" disabled>Enregistrer les modifications</button>
 <div id="log"></div>
 <div id="result"></div>
@@ -69,6 +77,7 @@ de couverture. Le bouton « Couverture » sur une photo met cet en-tête à jour
 "use strict";
 var $ = function(id){ return document.getElementById(id); };
 var SHA = null, PATH = null, FOLDER = null, PHOTOS = [];
+var HEAD = "", BLOCKS = [];
 
 function log(msg, cls){
   var d = document.createElement("div");
@@ -99,9 +108,13 @@ function api(url, opts){
 }
 function b64ToStr(b){ return decodeURIComponent(escape(atob(b.replace(/\s/g, "")))); }
 function strToB64(s){ return btoa(unescape(encodeURIComponent(s))); }
+function escHtml(t){
+  return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
 
 function lister(){
-  $("log").innerHTML = ""; $("result").innerHTML = ""; $("photos").innerHTML = "";
+  $("log").innerHTML = ""; $("result").innerHTML = "";
+  $("photos").innerHTML = ""; $("blocs").innerHTML = ""; $("mode").innerHTML = "";
   $("liste").innerHTML = "<option>Chargement…</option>";
   var s = S();
   if (!s || !s.user || !s.repo || !s.token){
@@ -124,22 +137,142 @@ function lister(){
 
 function load(){
   PATH = $("liste").value;
-  if (!PATH){ $("contenu").value = ""; $("photos").innerHTML = ""; $("save").disabled = true; return; }
+  if (!PATH){ $("blocs").innerHTML = ""; $("photos").innerHTML = ""; $("mode").innerHTML = ""; $("save").disabled = true; return; }
   FOLDER = PATH.slice(0, PATH.lastIndexOf("/"));
-  $("contenu").value = "Chargement…";
+  log("Chargement…", "ok");
   api("contents/" + PATH).then(function(j){
     SHA = j.sha;
-    $("contenu").value = b64ToStr(j.content);
+    parseMd(b64ToStr(j.content));
     $("save").disabled = false;
     log("Article chargé : " + PATH.split("/")[2], "ok");
-    return listPhotos();
+    return listPhotos().then(renderBlocks);
   }).catch(function(e){
-    $("contenu").value = ""; $("save").disabled = true;
+    $("save").disabled = true;
     log("Échec du chargement : " + e.message, "err");
   });
 }
 
-/* --- photos de l'article --- */
+/* --- découpage : en-tête + blocs --- */
+function parseMd(md){
+  var m = md.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/);
+  HEAD = m ? m[0] : "";
+  var body = md.slice(HEAD.length);
+  var parts = body.split(/\n\s*\n/).filter(function(x){ return x.trim() !== ""; });
+  BLOCKS = parts.map(parseBlock);
+}
+function parseBlock(raw){
+  var t = raw.trim();
+  var fig = t.match(/^<figure><img\s+src="([^"]+)"[^>]*>(?:<figcaption>([\s\S]*?)<\/figcaption>)?<\/figure>$/i);
+  if (fig) return { type:"img", src: fig[1], caption: fig[2] || "" };
+  var mdImg = t.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+  if (mdImg) return { type:"img", src: mdImg[2], caption: mdImg[1] || "" };
+  var hImg = t.match(/^<img\s[^>]*src="([^"]+)"[^>]*>$/i);
+  if (hImg) return { type:"img", src: hImg[1], caption: "" };
+  return { type:"text", text: raw };
+}
+function blockToMd(b){
+  if (b.type === "text") return b.text;
+  var src = b.src;
+  if (b.caption && b.caption.trim()){
+    var c = escHtml(b.caption.trim());
+    return '<figure><img src="' + src + '" alt="' + c + '"><figcaption>' + c + '</figcaption></figure>';
+  }
+  return "![](" + src + ")";
+}
+function assemble(){
+  return HEAD + "\n\n" + BLOCKS.map(blockToMd).join("\n\n") + "\n";
+}
+
+/* --- vérification de l'existence des photos référencées --- */
+function fileExists(src){
+  if (/^https?:/i.test(src)) return { remote: true };
+  var base = src.split("?")[0].split("/").pop();
+  for (var i = 0; i < PHOTOS.length; i++){
+    if (PHOTOS[i].name === base) return { ok: true, name: PHOTOS[i].name };
+  }
+  for (var j = 0; j < PHOTOS.length; j++){
+    if (PHOTOS[j].name.toLowerCase() === base.toLowerCase())
+      return { ok:false, near: PHOTOS[j].name };
+  }
+  return { ok:false };
+}
+function thumbSrc(src){
+  if (/^https?:/i.test(src)) return src;
+  var s = S();
+  return "https://raw.githubusercontent.com/" + s.user + "/" + s.repo + "/main/" + FOLDER + "/" + src.split("?")[0];
+}
+
+function renderBlocks(){
+  var html = "";
+  BLOCKS.forEach(function(b, i){
+    html += '<div class="bloc"><div class="barre"><span>Bloc ' + (i+1) +
+      (b.type === "img" ? " · photo" : " · texte") + '</span>' +
+      '<button class="secondary" onclick="move(' + i + ',-1)">↑</button>' +
+      '<button class="secondary" onclick="move(' + i + ',1)">↓</button>' +
+      '<button class="secondary" onclick="addPhotoBlock(' + (i+1) + ')">+ photo</button>' +
+      '<button class="del" onclick="delBlock(' + i + ')">✕</button></div>';
+    if (b.type === "img"){
+      var chk = fileExists(b.src);
+      html += '<img src="' + escHtml(thumbSrc(b.src)) + '" alt="" style="display:none" ' +
+              'onload="this.style.display=\'block\'" onerror="this.remove()">';
+      if (chk.remote) html += '<div class="alerte">Photo encore sur WordPress : ' + escHtml(b.src) + '</div>';
+      else if (chk.ok) html += '<div class="alerte" style="background:#e8f5e9;border-color:var(--ok)">✔ ' + escHtml(chk.name) + '</div>';
+      else if (chk.near) html += '<div class="manque">⚠ Fichier « ' + escHtml(b.src.split("/").pop()) +
+        ' » introuvable, mais « ' + escHtml(chk.near) + ' » existe. <button class="secondary" onclick="fixRef(' + i + ',\'' + escHtml(chk.near) + '\')">Corriger</button></div>';
+      else html += '<div class="manque">⚠ Le fichier « ' + escHtml(b.src) + ' » est introuvable dans le dossier : l\u2019image ne peut pas s\u2019afficher sur le blog.</div>';
+      html += '<label>Légende</label><input type="text" value="' + escHtml(b.caption) +
+              '" oninput="BLOCKS[' + i + '].caption=this.value">';
+    } else {
+      html += '<textarea oninput="BLOCKS[' + i + '].text=this.value">' + escHtml(b.text) + "</textarea>";
+    }
+    html += "</div>";
+  });
+  $("blocs").innerHTML = html || '<p class="hint">Cet article est vide. Ajoutez un bloc avec « + photo » ou éditez en mode brut.</p>';
+  $("mode").innerHTML = '<p class="hint">Vue bloc par bloc. ' + BLOCKS.length +
+    ' bloc(s). <button class="secondary" onclick="modeBrut()">Mode texte brut</button></p>';
+}
+function move(i, d){
+  var j = i + d;
+  if (j < 0 || j >= BLOCKS.length) return;
+  var t = BLOCKS[i]; BLOCKS[i] = BLOCKS[j]; BLOCKS[j] = t;
+  renderBlocks();
+}
+function delBlock(i){
+  if (!confirm("Supprimer ce bloc ?")) return;
+  BLOCKS.splice(i, 1);
+  renderBlocks();
+}
+function fixRef(i, name){
+  BLOCKS[i].src = name;
+  renderBlocks();
+}
+function addPhotoBlock(pos){
+  if (!PHOTOS.length){ log("Aucune photo dans le dossier : ajoutez-en d\u2019abord ci-dessous.", "err"); return; }
+  var opts = "";
+  PHOTOS.forEach(function(p, k){ opts += '<option value="' + k + '">' + p.name + "</option>"; });
+  var html = '<div class="bloc"><label>Photo à insérer</label><select id="newb">' + opts +
+    '</select><button class="secondary" onclick="confirmAdd(' + pos + ')">Insérer</button> ' +
+    '<button class="del" onclick="renderBlocks()">Annuler</button></div>';
+  $("blocs").insertAdjacentHTML("beforeend", html);
+}
+function confirmAdd(pos){
+  BLOCKS.splice(pos, 0, { type:"img", src: PHOTOS[$("newb").value].name, caption: "" });
+  renderBlocks();
+}
+function modeBrut(){
+  $("raw").value = assemble();
+  $("raw").style.display = "block";
+  $("blocs").innerHTML = "";
+  $("mode").innerHTML = '<p class="hint">Mode texte brut (en-tête compris). ' +
+    '<button class="secondary" onclick="modeBlocs()">Retour à la vue blocs</button></p>';
+}
+function modeBlocs(){
+  parseMd($("raw").value);
+  $("raw").style.display = "none";
+  renderBlocks();
+}
+
+/* --- panneau photos du dossier --- */
 function listPhotos(){
   PHOTOS = [];
   return api("git/trees/main?recursive=1").then(function(tree){
@@ -154,32 +287,20 @@ function listPhotos(){
 }
 function renderPhotos(){
   var s = S(), html = "";
-  if (!PHOTOS.length){
-    html = '<p class="hint">Cet article n\u2019a pas de photo dans son dossier (ou elles sont encore sur WordPress).</p>';
-  } else {
-    PHOTOS.forEach(function(p, i){
-      html += '<div class="ph"><img src="https://raw.githubusercontent.com/' + s.user + '/' +
-        s.repo + '/main/' + p.path + '" alt=""><span class="n">' + p.name +
-        '</span><span class="a"><button class="cov" onclick="setCover(' + i + ')">Couverture</button>' +
-        '<button class="del" onclick="delPhoto(' + i + ')">Supprimer</button></span></div>';
-    });
-  }
-  $("photos").innerHTML = '<label>Photos de l\u2019article (' + PHOTOS.length + ')</label>' + html;
+  PHOTOS.forEach(function(p, i){
+    html += '<div class="ph"><img src="https://raw.githubusercontent.com/' + s.user + '/' +
+      s.repo + '/main/' + p.path + '" alt=""><span class="n">' + p.name +
+      '</span><span class="a"><button class="cov" onclick="setCover(\'' + p.name + '\')">Couverture</button>' +
+      '<button class="del" onclick="delPhoto(' + i + ')">Suppr.</button></span></div>';
+  });
+  $("photos").innerHTML = '<label>Photos du dossier (' + PHOTOS.length +
+    ') — la couverture change l\u2019en-tête, cliquez Enregistrer ensuite</label>' + html;
 }
-
-/* couverture : met à jour la ligne "cover:" de l'en-tête dans la zone de texte */
-function setCover(i){
-  var name = PHOTOS[i].name;
-  var txt = $("contenu").value;
-  if (/^cover:/m.test(txt)){
-    txt = txt.replace(/^cover:.*$/m, "cover: " + name);
-  } else {
-    txt = txt.replace(/^date:.*$/m, function(m){ return m + "\ncover: " + name; });
-  }
-  $("contenu").value = txt;
-  log("Couverture : " + name + " — cliquez « Enregistrer » pour l'appliquer.", "ok");
+function setCover(name){
+  if (/^cover:/m.test(HEAD)) HEAD = HEAD.replace(/^cover:.*$/m, "cover: " + name);
+  else HEAD = HEAD.replace(/^date:.*$/m, function(m){ return m + "\ncover: " + name; });
+  log("Couverture : " + name + " — pensez à Enregistrer.", "ok");
 }
-
 function delPhoto(i){
   var p = PHOTOS[i];
   if (!confirm("Supprimer définitivement la photo " + p.name + " ?")) return;
@@ -188,13 +309,11 @@ function delPhoto(i){
     body: JSON.stringify({ message: "Suppression photo " + p.name, sha: p.sha })
   }).then(function(){
     log("Photo supprimée ✔ " + p.name, "ok");
-    return listPhotos();
+    return listPhotos().then(renderBlocks);
   }).catch(function(e){ log("Échec suppression : " + e.message, "err"); });
 }
-
-/* ajout de photos */
 $("newfiles").addEventListener("change", function(){
-  if (!FOLDER){ log("Choisissez d'abord un article.", "err"); return; }
+  if (!FOLDER){ log("Choisissez d\u2019abord un article.", "err"); return; }
   var files = Array.prototype.slice.call(this.files);
   if (!files.length) return;
   var chain = Promise.resolve();
@@ -213,11 +332,10 @@ $("newfiles").addEventListener("change", function(){
       });
     });
   });
-  chain.then(function(){ return listPhotos(); })
+  chain.then(function(){ return listPhotos().then(renderBlocks); })
     .catch(function(e){ log("Échec photo : " + e.message, "err"); });
   this.value = "";
 });
-
 function resizeToJpeg(file){
   return new Promise(function(resolve, reject){
     var img = new Image();
@@ -236,16 +354,15 @@ function resizeToJpeg(file){
   });
 }
 
-/* sauvegarde du texte */
 function save(){
-  if (!PATH || !SHA){ log("Chargez d'abord un article.", "err"); return; }
+  if (!PATH || !SHA){ log("Chargez d\u2019abord un article.", "err"); return; }
+  if ($("raw").style.display === "block") parseMd($("raw").value);
   $("save").disabled = true;
-  var contenu = $("contenu").value;
   api("contents/" + PATH, {
     method: "PUT",
     body: JSON.stringify({
       message: "Édition : " + PATH.split("/")[2],
-      content: strToB64(contenu),
+      content: strToB64(assemble()),
       sha: SHA
     })
   }).then(function(j){
