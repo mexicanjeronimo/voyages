@@ -19,7 +19,7 @@ Le propriétaire nous montrera le lendemain une quantité non négligeable de pi
 
 Et une belle libellule noire pour finir cet article :
 
-<img class="alignnone size-full wp-image-1648" src="imgp9696-personnalisc3a9.jpg" alt="IMGP9696 (Personnalisé).JPG" width="1087" height="720" />
+<img class="alignnone size-full wp-image-1648" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9696-personnalisc3a9.jpg?w=1087" alt="IMGP9696 (Personnalisé).JPG" width="1087" height="720" />
 
 Tula est un petit village sympathique où il est possible de voir le site archéologique des Géants de Tula. Malheureusement, nous n'avons pas pu y rentrer par manque de temps.
 
