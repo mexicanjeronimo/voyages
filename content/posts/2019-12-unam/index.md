@@ -4,7 +4,7 @@ date: 2019-12-16
 ---
 
 <!-- wp:image {"id":2322,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="pano_20191216_113652-2.jpg" alt="" class="wp-image-2322" /><figcaption>Vue sur la "rectoría" de l'Université Nacional Autónoma de México" proche de laquelle se trouve Cuicuilco</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/pano_20191216_113652-2.jpg?w=800" alt="" class="wp-image-2322" /><figcaption>Vue sur la "rectoría" de l'Université Nacional Autónoma de México" proche de laquelle se trouve Cuicuilco</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
