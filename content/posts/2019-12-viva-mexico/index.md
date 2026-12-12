@@ -12,5 +12,5 @@ date: 2019-12-14
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2288} -->
-<figure class="wp-block-image"><img src="img_20191212_205223.jpg" alt="" class="wp-image-2288" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191212_205223.jpg" alt="" class="wp-image-2288" /></figure>
 <!-- /wp:image -->
