@@ -12,17 +12,17 @@ date: 2019-12-19
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2365,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="wp-15770254447045796107143828379091.jpg" alt="" class="wp-image-2365" /></figure>
+<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770254447045796107143828379091.jpg" alt="" class="wp-image-2365" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2364} -->
-<figure class="wp-block-image"><img src="wp-15770254442008494241483542713082.jpg" alt="" class="wp-image-2364" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770254442008494241483542713082.jpg" alt="" class="wp-image-2364" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2366} -->
-<figure class="wp-block-image"><img src="wp-15770254443885453825210161725478.jpg" alt="" class="wp-image-2366" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770254443885453825210161725478.jpg" alt="" class="wp-image-2366" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2367} -->
-<figure class="wp-block-image"><img src="wp-1577025444547806201033738381222.jpg" alt="" class="wp-image-2367" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-1577025444547806201033738381222.jpg" alt="" class="wp-image-2367" /></figure>
 <!-- /wp:image -->
