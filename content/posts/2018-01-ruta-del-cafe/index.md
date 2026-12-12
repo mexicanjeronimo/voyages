@@ -37,7 +37,7 @@ Notre hôte est assez perché, sa femme et sa fille nous reçoivent, puis il arr
 
 Guacamole, parillada et <em>Ponche Navideno</em> nous occupent, nous mangeons, buvons puis ferons un petit tour dans la ville, où l'ensemble de la population se retrouve sur le palier de la porte dans un vacarme incroyable. Sur la place du village, nous voyons aussi un peu la misère et la dureté de ce peuple. Certains jeunes améliorent leur quotidien avec quelques substances illicites. Itza est fatiguée, les feus d'artifice lui font peur, on rentrera assez vite à la maison pour finir la veillée tranquillement.
 
-<img class="alignnone size-full wp-image-2220" src="imgp1431.jpg" alt="IMGP1431.JPG" width="2718" height="1800" />
+<img class="alignnone size-full wp-image-2220" src="https://wejeros.wordpress.com/wp-content/uploads/2018/01/imgp1431.jpg" alt="IMGP1431.JPG" width="2718" height="1800" />
 
 <span style="text-decoration:underline;">Jour 3: Mariquita</span>
 
@@ -67,7 +67,7 @@ Après un bon azado de Josafat dans ce magnifique gite, nous prenons la route ve
 
 Le soir nous dormirons en pleine nature dans un autre gite reservé sur Airbnb, face à une vallée de montagne luxuriante. On peut accéder à la rivière en contrebas après un effort de 2 heures de marche, mais la pluie et la boue nous empêcherons de réaliser ce projet. Nous nous rabattrons sur un petit feu et quelques jeux de carte.
 
-<img class="alignnone size-full wp-image-2228" src="imgp1480.jpg" alt="IMGP1480" width="2718" height="1800" /><img class="alignnone size-full wp-image-2229" src="imgp1490.jpg" alt="IMGP1490" width="2718" height="1800" /><img class="alignnone size-full wp-image-2230" src="imgp1569.jpg" alt="IMGP1569" width="2718" height="1800" />
+<img class="alignnone size-full wp-image-2228" src="https://wejeros.wordpress.com/wp-content/uploads/2018/01/imgp1480.jpg" alt="IMGP1480" width="2718" height="1800" /><img class="alignnone size-full wp-image-2229" src="https://wejeros.wordpress.com/wp-content/uploads/2018/01/imgp1490.jpg" alt="IMGP1490" width="2718" height="1800" /><img class="alignnone size-full wp-image-2230" src="https://wejeros.wordpress.com/wp-content/uploads/2018/01/imgp1569.jpg" alt="IMGP1569" width="2718" height="1800" />
 
 <span style="text-decoration:underline;">Jour 6: Armenia et Recuca</span>
 
