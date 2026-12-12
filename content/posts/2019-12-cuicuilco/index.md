@@ -8,7 +8,7 @@ date: 2019-12-16
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2317} -->
-<figure class="wp-block-image"><img src="screenshot_20191217-0818272.jpg" alt="" class="wp-image-2317" /><figcaption>Le volcan Xitle au sud est du lac Texcoco</figcaption></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/screenshot_20191217-0818272.png" alt="" class="wp-image-2317" /><figcaption>Le volcan Xitle au sud est du lac Texcoco</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -20,31 +20,31 @@ date: 2019-12-16
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2301} -->
-<figure class="wp-block-image"><img src="img_20191216_151835.jpg" alt="" class="wp-image-2301" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_151835.jpg" alt="" class="wp-image-2301" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2304} -->
-<figure class="wp-block-image"><img src="img_20191216_150914.jpg" alt="" class="wp-image-2304" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_150914.jpg" alt="" class="wp-image-2304" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2305} -->
-<figure class="wp-block-image"><img src="img_20191216_160013.jpg" alt="" class="wp-image-2305" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_160013.jpg" alt="" class="wp-image-2305" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2308} -->
-<figure class="wp-block-image"><img src="img_20191216_160243.jpg" alt="" class="wp-image-2308" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_160243.jpg" alt="" class="wp-image-2308" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2309} -->
-<figure class="wp-block-image"><img src="img_20191216_160222-1.jpg" alt="" class="wp-image-2309" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_160222-1.jpg" alt="" class="wp-image-2309" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2310} -->
-<figure class="wp-block-image"><img src="img_20191216_160553-1.jpg" alt="" class="wp-image-2310" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_160553-1.jpg" alt="" class="wp-image-2310" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2311} -->
-<figure class="wp-block-image"><img src="img_20191216_161940.jpg" alt="" class="wp-image-2311" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_161940.jpg" alt="" class="wp-image-2311" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -52,7 +52,7 @@ date: 2019-12-16
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2300} -->
-<figure class="wp-block-image"><img src="img_20191216_215408.jpg" alt="" class="wp-image-2300" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_215408.jpg" alt="" class="wp-image-2300" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -60,7 +60,7 @@ date: 2019-12-16
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2299} -->
-<figure class="wp-block-image"><img src="img_20191216_214548.jpg" alt="" class="wp-image-2299" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_214548.jpg" alt="" class="wp-image-2299" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
@@ -68,13 +68,13 @@ date: 2019-12-16
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2312} -->
-<figure class="wp-block-image"><img src="img_20191216_121102.jpg" alt="" class="wp-image-2312" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_121102.jpg" alt="" class="wp-image-2312" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2313} -->
-<figure class="wp-block-image"><img src="img_20191216_121112.jpg" alt="" class="wp-image-2313" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_121112.jpg" alt="" class="wp-image-2313" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2314} -->
-<figure class="wp-block-image"><img src="img_20191216_123407.jpg" alt="" class="wp-image-2314" /><figcaption>Nous aussi on a fait faire notre tableau 😄</figcaption></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191216_123407.jpg" alt="" class="wp-image-2314" /><figcaption>Nous aussi on a fait faire notre tableau 😄</figcaption></figure>
 <!-- /wp:image -->
