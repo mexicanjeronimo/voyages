@@ -5,13 +5,13 @@ date: 2017-09-08
 
 Allez un petit mot sur mon vélo.
 
-<a href="wp-image-741974969.jpg"><img src="wp-image-741974969.jpg" alt="" class="wp-image-485 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-741974969.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-741974969.jpg" alt="" class="wp-image-485 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-994914664.jpg"><img src="wp-image-994914664.jpg" alt="" class="wp-image-484 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-994914664.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-994914664.jpg" alt="" class="wp-image-484 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-39250323.jpg"><img src="wp-image-39250323.jpg" alt="" class="wp-image-487 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-39250323.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-39250323.jpg" alt="" class="wp-image-487 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-218515296.jpg"><img src="wp-image-218515296.jpg" alt="" class="wp-image-486 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-218515296.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-218515296.jpg" alt="" class="wp-image-486 alignnone size-full" width="3000" height="2250"></a>
 
 Il s'agit d'un VTC, vélo tout chemin en acier. L'acier absorbe les vibrations, ce qui est à la longue plus confortable que les cadre alu.
 
