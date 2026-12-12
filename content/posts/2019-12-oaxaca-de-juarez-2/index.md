@@ -20,49 +20,49 @@ date: 2019-12-18
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2354,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="wp-1577023486514224316769275915330.jpg" alt="" class="wp-image-2354" /><figcaption>Vue sur Santo Domingo</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-1577023486514224316769275915330.jpg?w=768" alt="" class="wp-image-2354" /><figcaption>Vue sur Santo Domingo</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2351} -->
-<figure class="wp-block-image"><img src="wp-15770234864674454229356104126714.jpg" alt="" class="wp-image-2351" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234864674454229356104126714.jpg" alt="" class="wp-image-2351" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2359} -->
-<figure class="wp-block-image"><img src="wp-15770234865564649590463595722778.jpg" alt="" class="wp-image-2359" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234865564649590463595722778.jpg" alt="" class="wp-image-2359" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2358} -->
-<figure class="wp-block-image"><img src="wp-15770234865474938503175578196174.jpg" alt="" class="wp-image-2358" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234865474938503175578196174.jpg" alt="" class="wp-image-2358" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2357} -->
-<figure class="wp-block-image"><img src="wp-15770234865365421454119567108259.jpg" alt="" class="wp-image-2357" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234865365421454119567108259.jpg" alt="" class="wp-image-2357" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2349} -->
-<figure class="wp-block-image"><img src="wp-15770234864833151334692193910531.jpg" alt="" class="wp-image-2349" /><figcaption>L'église Santo Domingo</figcaption></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234864833151334692193910531.jpg" alt="" class="wp-image-2349" /><figcaption>L'église Santo Domingo</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2350} -->
-<figure class="wp-block-image"><img src="wp-15770234864926072817220369734241.jpg" alt="" class="wp-image-2350" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234864926072817220369734241.jpg" alt="" class="wp-image-2350" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2355} -->
-<figure class="wp-block-image"><img src="wp-15770234865221033568706156834337.jpg" alt="" class="wp-image-2355" /><figcaption>Centre Culturel Juan Pablo</figcaption></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234865221033568706156834337.jpg" alt="" class="wp-image-2355" /><figcaption>Centre Culturel Juan Pablo</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2360} -->
-<figure class="wp-block-image"><img src="wp-1577023486566625265375390980639.jpg" alt="" class="wp-image-2360" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-1577023486566625265375390980639.jpg" alt="" class="wp-image-2360" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2353} -->
-<figure class="wp-block-image"><img src="wp-1577023486508839275356542909565.jpg" alt="" class="wp-image-2353" /></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-1577023486508839275356542909565.jpg" alt="" class="wp-image-2353" /></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2352} -->
-<figure class="wp-block-image"><img src="wp-15770234865008884152461793925730.jpg" alt="" class="wp-image-2352" /><figcaption>Une vue sur les graphismes dans les rues</figcaption></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15770234865008884152461793925730.jpg" alt="" class="wp-image-2352" /><figcaption>Une vue sur les graphismes dans les rues</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2346} -->
-<figure class="wp-block-image"><img src="img_20191221_102835.jpg" alt="" class="wp-image-2346" /><figcaption>Les petits déjeuners Mexicains sont copieux</figcaption></figure>
+<figure class="wp-block-image"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/img_20191221_102835.jpg" alt="" class="wp-image-2346" /><figcaption>Les petits déjeuners Mexicains sont copieux</figcaption></figure>
 <!-- /wp:image -->
