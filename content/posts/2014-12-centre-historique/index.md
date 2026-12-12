@@ -20,10 +20,10 @@ Dans la rue les gens qui cherchent du travail affichent les services qu'ils peuv
 <a href="https://lh5.googleusercontent.com/-zS2127B9Op0/VJRi50r9XeI/AAAAAAAB50U/NS9-dJGWZ2g/s2560/1419010772172.jpeg"><img border="0" src="photo-5.jpg" /></a><br />
 <a href="https://lh3.googleusercontent.com/-bWb2VPL5rZE/VJRi-3eHZrI/AAAAAAAB50c/r_aRirFjWus/s2560/1419010793741.jpeg"><img border="0" src="photo-6.jpg" /></a><br />
 <div class="separator" style="clear:both;text-align:center;">
-<a href="78b01-img_1169.jpg" style="margin-left:1em;margin-right:1em;"><img border="0" src="78b01-img_1169.jpg" height="320" width="240" /></a></div>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2014/12/78b01-img_1169.jpg" style="margin-left:1em;margin-right:1em;"><img border="0" src="https://wejeros.wordpress.com/wp-content/uploads/2014/12/78b01-img_1169.jpg" height="320" width="240" /></a></div>
 <br />
 <div class="separator" style="clear:both;text-align:center;">
-<a href="5825b-img_1160.jpg" style="margin-left:1em;margin-right:1em;"><img border="0" src="5825b-img_1160.jpg" height="240" width="320" /></a></div>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2014/12/5825b-img_1160.jpg" style="margin-left:1em;margin-right:1em;"><img border="0" src="https://wejeros.wordpress.com/wp-content/uploads/2014/12/5825b-img_1160.jpg" height="240" width="320" /></a></div>
 <div style="text-align:center;">
 <br /></div>
 <div style="text-align:center;">
