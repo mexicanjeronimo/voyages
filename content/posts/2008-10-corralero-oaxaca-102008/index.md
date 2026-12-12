@@ -3,7 +3,7 @@ title: "Corralero, Oaxaca (10/2008)"
 date: 2008-10-14
 ---
 
-<div style="text-align:justify;"><a href="img_1684.jpg"><img src="img_1684.jpg?w=300" alt="" id="BLOGGER_PHOTO_ID_5268373045237596434" border="0" /></a><span style="font-family:webdings;"></span><span style="font-family:trebuchet ms;">El fin de semana de inicios del mes de octubre se perfilaba poco a poco mientras trabajaba con las señoras del vivero las Buganbilias haciendo un plan de trabajo con ellas y Olivia Polo, facilitadora de Visión Mundial.</span>
+<div style="text-align:justify;"><a href="https://wejeros.wordpress.com/wp-content/uploads/2008/10/img_1684.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2008/10/img_1684.jpg?w=300" alt="" id="BLOGGER_PHOTO_ID_5268373045237596434" border="0" /></a><span style="font-family:webdings;"></span><span style="font-family:trebuchet ms;">El fin de semana de inicios del mes de octubre se perfilaba poco a poco mientras trabajaba con las señoras del vivero las Buganbilias haciendo un plan de trabajo con ellas y Olivia Polo, facilitadora de Visión Mundial.</span>
 </div>
 <div style="text-align:justify;font-family:trebuchet ms;">Sabado en la madrugada, salimos de Ometepec  (Guerrero) para alcanzar Pinotepa Nacional (Oaxaca) y trasladarnos a la laguna de Corralero en un taxi pirata.
 
@@ -35,11 +35,11 @@ Este albatros se fue cuando nos vio.
 </div>
 <div style="text-align:center;font-family:trebuchet ms;">A por cierto, así terminé, muy mal pero contento...
 </div>
-<a style="font-family:trebuchet ms;" href="2008_10_12_coralejo2bwj2bplaya2boax316.jpg"><img src="2008_10_12_coralejo2bwj2bplaya2boax316.jpg?w=225" alt="" id="BLOGGER_PHOTO_ID_5268386505773850402" border="0" /></a><span style="font-family:webdings;"></span><span style="font-family:trebuchet ms;">Y les agrego esta foto de una señora de las comunidades que anda desgranando el maíz y después lo hierven con cal para hacer tortillas: es el proceso de nixtamalización de los prehispánicos.</span>
+<a style="font-family:trebuchet ms;" href="https://wejeros.wordpress.com/wp-content/uploads/2008/10/2008_10_12_coralejo2bwj2bplaya2boax316.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2008/10/2008_10_12_coralejo2bwj2bplaya2boax316.jpg?w=225" alt="" id="BLOGGER_PHOTO_ID_5268386505773850402" border="0" /></a><span style="font-family:webdings;"></span><span style="font-family:trebuchet ms;">Y les agrego esta foto de una señora de las comunidades que anda desgranando el maíz y después lo hierven con cal para hacer tortillas: es el proceso de nixtamalización de los prehispánicos.</span>
 
-<a style="font-family:trebuchet ms;" href="dsc01119.jpg"><img src="dsc01119.jpg?w=225" alt="" id="BLOGGER_PHOTO_ID_5268388740506814690" border="0" /></a>
-<a style="font-family:trebuchet ms;" href="dsc01111.jpg"><img src="dsc01111.jpg?w=225" alt="" id="BLOGGER_PHOTO_ID_5268388734762979986" border="0" /></a>
-<div style="text-align:center;"><a style="font-family:trebuchet ms;" href="dsc01117.jpg"><img src="dsc01117.jpg?w=300" alt="" id="BLOGGER_PHOTO_ID_5268388731116489554" border="0" />Ahora si me voy... adiós!</a>
+<a style="font-family:trebuchet ms;" href="https://wejeros.wordpress.com/wp-content/uploads/2008/10/dsc01119.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2008/10/dsc01119.jpg?w=225" alt="" id="BLOGGER_PHOTO_ID_5268388740506814690" border="0" /></a>
+<a style="font-family:trebuchet ms;" href="https://wejeros.wordpress.com/wp-content/uploads/2008/10/dsc01111.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2008/10/dsc01111.jpg?w=225" alt="" id="BLOGGER_PHOTO_ID_5268388734762979986" border="0" /></a>
+<div style="text-align:center;"><a style="font-family:trebuchet ms;" href="https://wejeros.wordpress.com/wp-content/uploads/2008/10/dsc01117.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2008/10/dsc01117.jpg?w=300" alt="" id="BLOGGER_PHOTO_ID_5268388731116489554" border="0" />Ahora si me voy... adiós!</a>
 
 <a style="font-family:trebuchet ms;" href="http://www.flickr.com/photos/mexicanjeje/2968404502/" title="2008_10_12_Coralejo+WJ+Playa+Oax 144 by Mexicanjeje, on Flickr"><img src="http://farm4.static.flickr.com/3294/2968404502_7603dd5b4d_m.jpg" alt="2008_10_12_Coralejo+WJ+Playa+Oax 144" width="240" height="180" /></a>
 </div>
