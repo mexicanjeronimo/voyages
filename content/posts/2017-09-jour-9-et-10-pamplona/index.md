@@ -11,36 +11,36 @@ La ville de Pampelune est fortifiée, un peu en hauteur, pour contrer jadis l'in
 
 Avec mon vélo et les bagages, les gens me confondent avec les nombreux pèlerins de Compostelle. On peut entendre les gens me lancer "buen camino" ou, le chemin de Compostelle est par là bas. Il faut dire que, comme Wendolin, j'aime harpenter les rues au hasard et me laisser surprendre, donc j'ai parfois l'air un peu perdu.
 
-<a href="wp-image-1833704886.jpg"><img src="wp-image-1833704886.jpg" alt="" class="wp-image-474 alignnone size-full" width="3000" height="4000"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1833704886.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1833704886.jpg" alt="" class="wp-image-474 alignnone size-full" width="3000" height="4000"></a>
 
-<a href="wp-image-1732816916.jpg"><img src="wp-image-1732816916.jpg" alt="" class="wp-image-473 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1732816916.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1732816916.jpg" alt="" class="wp-image-473 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-1857956394.jpg"><img src="wp-image-1857956394.jpg" alt="" class="wp-image-478 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1857956394.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1857956394.jpg" alt="" class="wp-image-478 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-1598753649.jpg"><img src="wp-image-1598753649.jpg" alt="" class="wp-image-481 alignnone size-full" width="3000" height="4000"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1598753649.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1598753649.jpg" alt="" class="wp-image-481 alignnone size-full" width="3000" height="4000"></a>
 
-<a href="wp-image-1020239332.jpg"><img src="wp-image-1020239332.jpg" alt="" class="wp-image-476 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1020239332.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1020239332.jpg" alt="" class="wp-image-476 alignnone size-full" width="3000" height="2250"></a>
 
 En train de faire sécher mes vêtements lavés le matin même, en attendant l'ouverture de la casa Garbindo.
 
-<a href="wp-image-228840846.jpg"><img src="wp-image-228840846.jpg" alt="" class="wp-image-477 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-228840846.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-228840846.jpg" alt="" class="wp-image-477 alignnone size-full" width="3000" height="2250"></a>
 
 Les tomates en pleine terre.
 
-<a href="wp-image-803270550.jpg"><img src="wp-image-803270550.jpg" alt="" class="wp-image-475 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-803270550.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-803270550.jpg" alt="" class="wp-image-475 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-26645332.jpg"><img src="wp-image-26645332.jpg" alt="" class="wp-image-479 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-26645332.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-26645332.jpg" alt="" class="wp-image-479 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-2027880772.jpg"><img src="wp-image-2027880772.jpg" alt="" class="wp-image-482 alignnone size-full" width="3000" height="4000"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2027880772.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2027880772.jpg" alt="" class="wp-image-482 alignnone size-full" width="3000" height="4000"></a>
 
-<a href="wp-image-1801484521.jpg"><img src="wp-image-1801484521.jpg" alt="" class="wp-image-480 alignnone size-full" width="3000" height="2250"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1801484521.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1801484521.jpg" alt="" class="wp-image-480 alignnone size-full" width="3000" height="2250"></a>
 
-<a href="wp-image-1129587377.jpg"><img src="wp-image-1129587377.jpg" alt="" class="wp-image-496 alignnone size-full" width="2000" height="1500"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1129587377.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1129587377.jpg" alt="" class="wp-image-496 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="wp-image-1143539765.jpg"><img src="wp-image-1143539765.jpg" alt="" class="wp-image-495 alignnone size-full" width="2000" height="1500"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1143539765.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1143539765.jpg" alt="" class="wp-image-495 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="wp-image-1460949393.jpg"><img src="wp-image-1460949393.jpg" alt="" class="wp-image-494 alignnone size-full" width="2000" height="1500"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1460949393.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1460949393.jpg" alt="" class="wp-image-494 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="wp-image-1126765829.jpg"><img src="wp-image-1126765829.jpg" alt="" class="wp-image-497 alignnone size-full" width="2000" height="1500"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1126765829.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1126765829.jpg" alt="" class="wp-image-497 alignnone size-full" width="2000" height="1500"></a>
 
-<a href="wp-image-448797363.jpg"><img src="wp-image-448797363.jpg" alt="" class="wp-image-493 alignnone size-full" width="2000" height="1500"></a>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-448797363.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-448797363.jpg" alt="" class="wp-image-493 alignnone size-full" width="2000" height="1500"></a>
