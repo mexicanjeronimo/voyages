@@ -1,0 +1,15 @@
+{{ define "main" }}
+<main>
+<h1>Archives</h1>
+{{ $groups := .Pages.GroupByDate "2006" }}
+{{ range $groups.Reverse }}
+<h2>{{ .Key }}</h2>
+{{ range .Pages }}
+  <article class="preview">
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <time>{{ .Date.Format "02/01/2006" }}</time>
+  </article>
+{{ end }}
+{{ end }}
+</main>
+{{ end }}
