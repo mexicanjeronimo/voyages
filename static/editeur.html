@@ -13,38 +13,53 @@
   h1 span { color:var(--accent); }
   label { display:block; font-size:.85rem; color:var(--muted); margin:.9rem 0 .25rem; }
   select, textarea { width:100%; padding:.6rem; border:1px solid #ccc; border-radius:8px; font-size:1rem; }
-  textarea { font-family:monospace; font-size:.85rem; min-height:40vh; line-height:1.4; }
+  textarea { font-family:monospace; font-size:.85rem; min-height:32vh; line-height:1.4; }
   button { background:var(--accent); color:#fff; border:0; border-radius:10px;
            padding:.75rem 1.2rem; font-size:1rem; margin-top:1rem; cursor:pointer; }
   button:disabled { background:#bbb; cursor:default; }
+  .secondary { background:#fff; color:var(--accent); border:2px solid var(--accent); padding:.6rem 1rem; margin-top:.6rem; }
   .hint { font-size:.8rem; color:var(--muted); margin-top:.3rem; }
   #log { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; }
   #log .ok { color:var(--ok); } #log .err { color:var(--err); }
   details { margin-top:1rem; background:#fff; border:1px solid #eee; border-radius:8px; padding:.6rem .9rem; }
   summary { cursor:pointer; font-weight:600; }
   #settings input { width:100%; padding:.5rem; margin:.3rem 0; border:1px solid #ccc; border-radius:8px; }
+  #photos { margin-top:.8rem; }
+  .ph { display:flex; align-items:center; gap:.6rem; background:#fff;
+        border:1px solid #eee; border-radius:8px; padding:.4rem .6rem; margin-bottom:.4rem; }
+  .ph img { width:64px; height:64px; object-fit:cover; border-radius:6px; }
+  .ph .n { flex:1; font-size:.8rem; word-break:break-all; }
+  .ph .a button { display:inline; margin:0 0 0 .3rem; padding:.4rem .6rem; font-size:.75rem; }
+  .cov { background:var(--ok); }
+  .del { background:#fff; color:var(--err); border:2px solid var(--err); }
   .done { background:#e8f5e9; border:1px solid var(--ok); padding:.8rem; border-radius:10px; margin-top:1rem; }
 </style>
 </head>
 <body>
-<h1>Édition d'article <span>· correction en direct</span></h1>
+<h1>Édition d'article <span>· texte et photos</span></h1>
 
 <details id="settings">
   <summary>Réglages GitHub (partagés avec l'outil de publication)</summary>
   <label>Pseudo GitHub</label><input type="text" id="user" placeholder="mexicanjeronimo">
   <label>Dépôt</label><input type="text" id="repo" placeholder="voyages">
   <label>Jeton GitHub</label><input type="text" id="token" placeholder="github_pat_…">
-  <button class="secondary" style="background:#fff;color:var(--accent);border:2px solid var(--accent);padding:.6rem 1rem" onclick="saveSettings()">Enregistrer</button>
+  <button class="secondary" onclick="saveSettings()">Enregistrer</button>
 </details>
 
 <label>Article à modifier</label>
 <select id="liste" onchange="load()"><option>— cliquez d'abord sur « Lister les articles » —</option></select>
-<button class="secondary" style="background:#fff;color:var(--accent);border:2px solid var(--accent);padding:.6rem 1rem" onclick="lister()">Lister les articles</button>
+<button class="secondary" onclick="lister()">Lister les articles</button>
+
+<div id="photos"></div>
+<label>Ajouter des photos à cet article</label>
+<input type="file" id="newfiles" accept="image/*" multiple>
+<p class="hint">Elles seront redimensionnées à 1920 px et envoyées dans le dossier de l'article.
+Référencez-les ensuite dans le texte : <code>![](nom-photo.jpg)</code></p>
 
 <label>Contenu (modifier, puis Enregistrer)</label>
 <textarea id="contenu" placeholder="Le texte de l'article apparaîtra ici après sélection."></textarea>
 <p class="hint">Les premières lignes (entre les deux « --- ») sont l'en-tête : titre, date, photo
-de couverture. N'y touchez que si vous savez ce que vous faites.</p>
+de couverture. Le bouton « Couverture » sur une photo met cet en-tête à jour pour vous.</p>
 
 <button id="save" onclick="save()" disabled>Enregistrer les modifications</button>
 <div id="log"></div>
@@ -53,13 +68,14 @@ de couverture. N'y touchez que si vous savez ce que vous faites.</p>
 <script>
 "use strict";
 var $ = function(id){ return document.getElementById(id); };
-var SHA = null, PATH = null;
+var SHA = null, PATH = null, FOLDER = null, PHOTOS = [];
 
 function log(msg, cls){
   var d = document.createElement("div");
   d.textContent = msg;
   if (cls) d.className = cls;
   $("log").appendChild(d);
+  $("log").scrollTop = $("log").scrollHeight;
 }
 function loadSettings(){
   var s = localStorage.getItem("blog-settings");
@@ -77,7 +93,7 @@ function api(url, opts){
   return fetch("https://api.github.com/repos/" + s.user + "/" + s.repo + "/" + url,
     Object.assign({ headers: { "Authorization": "Bearer " + s.token, "Accept": "application/vnd.github+json" } }, opts || {}))
   .then(function(r){
-    if (r.ok) return r.json();
+    if (r.ok) return r.status === 204 ? null : r.json();
     return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
   });
 }
@@ -85,7 +101,7 @@ function b64ToStr(b){ return decodeURIComponent(escape(atob(b.replace(/\s/g, "")
 function strToB64(s){ return btoa(unescape(encodeURIComponent(s))); }
 
 function lister(){
-  $("log").innerHTML = ""; $("result").innerHTML = "";
+  $("log").innerHTML = ""; $("result").innerHTML = ""; $("photos").innerHTML = "";
   $("liste").innerHTML = "<option>Chargement…</option>";
   var s = S();
   if (!s || !s.user || !s.repo || !s.token){
@@ -99,8 +115,7 @@ function lister(){
     }).sort(function(a,b){ return a.path < b.path ? 1 : -1; });
     var opts = '<option value="">— choisir un article —</option>';
     files.forEach(function(f){
-      var nom = f.path.split("/")[2];
-      opts += '<option value="' + f.path + '">' + nom + "</option>";
+      opts += '<option value="' + f.path + '">' + f.path.split("/")[2] + "</option>";
     });
     $("liste").innerHTML = opts;
     log(files.length + " article(s) listés, du plus récent au plus ancien.", "ok");
@@ -109,20 +124,119 @@ function lister(){
 
 function load(){
   PATH = $("liste").value;
-  if (!PATH){ $("contenu").value = ""; $("save").disabled = true; return; }
+  if (!PATH){ $("contenu").value = ""; $("photos").innerHTML = ""; $("save").disabled = true; return; }
+  FOLDER = PATH.slice(0, PATH.lastIndexOf("/"));
   $("contenu").value = "Chargement…";
   api("contents/" + PATH).then(function(j){
     SHA = j.sha;
     $("contenu").value = b64ToStr(j.content);
     $("save").disabled = false;
     log("Article chargé : " + PATH.split("/")[2], "ok");
+    return listPhotos();
   }).catch(function(e){
-    $("contenu").value = "";
-    $("save").disabled = true;
+    $("contenu").value = ""; $("save").disabled = true;
     log("Échec du chargement : " + e.message, "err");
   });
 }
 
+/* --- photos de l'article --- */
+function listPhotos(){
+  PHOTOS = [];
+  return api("git/trees/main?recursive=1").then(function(tree){
+    tree.tree.forEach(function(t){
+      if (t.type === "blob" && t.path.indexOf(FOLDER + "/") === 0 &&
+          t.path !== PATH && /\.(jpe?g|png|gif|webp)$/i.test(t.path)){
+        PHOTOS.push({ path: t.path, name: t.path.split("/").pop(), sha: t.sha });
+      }
+    });
+    renderPhotos();
+  });
+}
+function renderPhotos(){
+  var s = S(), html = "";
+  if (!PHOTOS.length){
+    html = '<p class="hint">Cet article n\u2019a pas de photo dans son dossier (ou elles sont encore sur WordPress).</p>';
+  } else {
+    PHOTOS.forEach(function(p, i){
+      html += '<div class="ph"><img src="https://raw.githubusercontent.com/' + s.user + '/' +
+        s.repo + '/main/' + p.path + '" alt=""><span class="n">' + p.name +
+        '</span><span class="a"><button class="cov" onclick="setCover(' + i + ')">Couverture</button>' +
+        '<button class="del" onclick="delPhoto(' + i + ')">Supprimer</button></span></div>';
+    });
+  }
+  $("photos").innerHTML = '<label>Photos de l\u2019article (' + PHOTOS.length + ')</label>' + html;
+}
+
+/* couverture : met à jour la ligne "cover:" de l'en-tête dans la zone de texte */
+function setCover(i){
+  var name = PHOTOS[i].name;
+  var txt = $("contenu").value;
+  if (/^cover:/m.test(txt)){
+    txt = txt.replace(/^cover:.*$/m, "cover: " + name);
+  } else {
+    txt = txt.replace(/^date:.*$/m, function(m){ return m + "\ncover: " + name; });
+  }
+  $("contenu").value = txt;
+  log("Couverture : " + name + " — cliquez « Enregistrer » pour l'appliquer.", "ok");
+}
+
+function delPhoto(i){
+  var p = PHOTOS[i];
+  if (!confirm("Supprimer définitivement la photo " + p.name + " ?")) return;
+  api("contents/" + p.path, {
+    method: "DELETE",
+    body: JSON.stringify({ message: "Suppression photo " + p.name, sha: p.sha })
+  }).then(function(){
+    log("Photo supprimée ✔ " + p.name, "ok");
+    return listPhotos();
+  }).catch(function(e){ log("Échec suppression : " + e.message, "err"); });
+}
+
+/* ajout de photos */
+$("newfiles").addEventListener("change", function(){
+  if (!FOLDER){ log("Choisissez d'abord un article.", "err"); return; }
+  var files = Array.prototype.slice.call(this.files);
+  if (!files.length) return;
+  var chain = Promise.resolve();
+  files.forEach(function(f, i){
+    chain = chain.then(function(){
+      return resizeToJpeg(f).then(function(d){
+        var name = f.name.replace(/\.[^.]+$/, "").replace(/[^a-zA-Z0-9._-]/g, "") + ".jpg";
+        return api("contents/" + FOLDER + "/" + name).then(function(j){ return j.sha; }, function(){ return null; })
+          .then(function(sha){
+            var body = { message: "Photo " + name, content: d.split(",")[1] };
+            if (sha) body.sha = sha;
+            return api("contents/" + FOLDER + "/" + name, { method: "PUT", body: JSON.stringify(body) });
+          });
+      }).then(function(){
+        log("Photo envoyée ✔ " + (i+1) + "/" + files.length, "ok");
+      });
+    });
+  });
+  chain.then(function(){ return listPhotos(); })
+    .catch(function(e){ log("Échec photo : " + e.message, "err"); });
+  this.value = "";
+});
+
+function resizeToJpeg(file){
+  return new Promise(function(resolve, reject){
+    var img = new Image();
+    var url = URL.createObjectURL(file);
+    img.onload = function(){
+      URL.revokeObjectURL(url);
+      var MAX = 1920, w = img.width, h = img.height;
+      if (w > MAX) { h = Math.round(h * MAX / w); w = MAX; }
+      var c = document.createElement("canvas");
+      c.width = w; c.height = h;
+      c.getContext("2d").drawImage(img, 0, 0, w, h);
+      resolve(c.toDataURL("image/jpeg", 0.85));
+    };
+    img.onerror = function(){ reject(new Error("fichier illisible : " + file.name)); };
+    img.src = url;
+  });
+}
+
+/* sauvegarde du texte */
 function save(){
   if (!PATH || !SHA){ log("Chargez d'abord un article.", "err"); return; }
   $("save").disabled = true;
