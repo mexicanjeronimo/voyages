@@ -1,8 +1,10 @@
 ---
 title: "Le départ de Saintes"
 date: 2026-12-11
-cover: photo-1.jpg
+cover: 1000005601.jpg
 ---
+
+
 
 C'est le grand départ !
 Depuis quelques jours déjà nous avons bouclé les listes de tâches : faire les valises, caser notre chienne Minka, notre chat, éteindre les appareils, mettre hors gel les tuyaux extérieurs.... et globalement préparer la maison pour un retour agréable en janvier.
@@ -10,3 +12,4 @@ Aujourd'hui je présentais l'AG de la coopérative bio dans laquelle je travaill
 La pression redessent et cet après midi, à 16h, notre voisin nous a emmené à la gare de Saintes d'où nous commençons officiellement le périple.
 Tout semblais trop bien organisé jusqu'à ce qu'on se rende compte qu"il nous manquait un visa de transit que nous ferons en dernière minute. A ce stade, seule Gwen n'a pas encore de validation. On est donc un peu préoccupés. La suite demain, je vais faire un somme dans le TGV qui nous emmène à Paris.
 2 heures après : tout va bien on a enfin reçu la validation pour Gwendo, ce fut cardiaque comme attente.
+
