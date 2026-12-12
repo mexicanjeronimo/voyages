@@ -17,13 +17,13 @@ On y trouvera également plein d'autres produits locaux comme du miel délicieux
 
 En allant à l'évènement le matin, le Popocatepetl a fait son petit pet comme dirait Itzayana... impressionnant tout de même. Selon mes calculs, la colonne de cendre fait 2 à 3 km de haut.
 
-<img class="alignnone size-full wp-image-1782" src="imgp0025.jpg" alt="IMGP0025" width="1400" height="927" />
+<img class="alignnone size-full wp-image-1782" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp0025.jpg" alt="IMGP0025" width="1400" height="927" />
 
 Le centre ville de Tlaxcala et les peintures du courant "muraliste" mexicain de <span class="st"> Diego Rivera, David Alfaro Siqueiros, José Clemente Orozco et Desiderio Hernández. J'en ai choisi une sur le thème du maïs.
 </span>
 
-<img class="alignnone size-full wp-image-1792" src="imgp0076.jpg" alt="IMGP0076" width="1400" height="927" /><img class="alignnone size-full wp-image-1791" src="imgp0074.jpg" alt="IMGP0074" width="1400" height="927" /><img class="alignnone size-full wp-image-1783" src="imgp0030.jpg" alt="IMGP0030" width="1400" height="927" />
+<img class="alignnone size-full wp-image-1792" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp0076.jpg" alt="IMGP0076" width="1400" height="927" /><img class="alignnone size-full wp-image-1791" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp0074.jpg" alt="IMGP0074" width="1400" height="927" /><img class="alignnone size-full wp-image-1783" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp0030.jpg" alt="IMGP0030" width="1400" height="927" />
 
 Et pour Itzayana, il y avait même une exposition Playmobil avec des scènes préhispaniques au musé municipal!
 
-<img class="alignnone size-full wp-image-1790" src="imgp0061.jpg" alt="IMGP0061" width="795" height="1200" />
+<img class="alignnone size-full wp-image-1790" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp0061.jpg" alt="IMGP0061" width="795" height="1200" />
