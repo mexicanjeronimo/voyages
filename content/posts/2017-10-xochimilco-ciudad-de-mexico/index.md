@@ -41,49 +41,49 @@ https://www.youtube.com/watch?v=3WIxtVtK8So
 
 Un petit plat d'insectes sur lit de guacamole: des sauterelles, des fourmis chicatanas et des crevettes d'eau douce
 
-<img class="alignnone size-full wp-image-1279" src="img_20171016_164647451.jpg" alt="IMG_20171016_164647451" width="3120" height="4160" />
+<img class="alignnone size-full wp-image-1279" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171016_164647451.jpg" alt="IMG_20171016_164647451" width="3120" height="4160" />
 
 Tonio
 
-<img class="alignnone size-full wp-image-1286" src="img_20171018_105643139.jpg" alt="IMG_20171018_105643139" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1286" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171018_105643139.jpg" alt="IMG_20171018_105643139" width="4160" height="3120" />
 
-<img class="alignnone size-full wp-image-1287" src="img_20171018_111016189.jpg" alt="IMG_20171018_111016189" width="4160" height="3120" />
+<img class="alignnone size-full wp-image-1287" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171018_111016189.jpg" alt="IMG_20171018_111016189" width="4160" height="3120" />
 
 Des plantes sur un lit de clastoka
 
-<img class="alignnone size-full wp-image-1288" src="img_20171018_112515539.jpg" alt="IMG_20171018_112515539" width="3120" height="4160" />
+<img class="alignnone size-full wp-image-1288" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171018_112515539.jpg" alt="IMG_20171018_112515539" width="3120" height="4160" />
 
-<img class="alignnone size-full wp-image-1289" src="img_20171018_113016757.jpg" alt="IMG_20171018_113016757" width="3120" height="4160" />
+<img class="alignnone size-full wp-image-1289" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171018_113016757.jpg" alt="IMG_20171018_113016757" width="3120" height="4160" />
 
-<img class="alignnone size-full wp-image-1290" src="img_20171018_114038346_hdr.jpg" alt="IMG_20171018_114038346_HDR" width="3120" height="4160" />
+<img class="alignnone size-full wp-image-1290" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/img_20171018_114038346_hdr.jpg" alt="IMG_20171018_114038346_HDR" width="3120" height="4160" />
 
 Le Xokimali pour extraire la boue du canal
 
-<img class="alignnone size-full wp-image-1380" src="imgp9123.jpg" alt="IMGP9123" width="3264" height="4928" />
+<img class="alignnone size-full wp-image-1380" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9123.jpg" alt="IMGP9123" width="3264" height="4928" />
 
 Un outil pour couper en petits cubes les "gateaux" de terre compactées pour faire les semis
 
-<img class="alignnone size-full wp-image-1381" src="imgp9127.jpg" alt="IMGP9127" width="3264" height="4928" />
+<img class="alignnone size-full wp-image-1381" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9127.jpg" alt="IMGP9127" width="3264" height="4928" />
 
 Les tomates
 
-<img class="alignnone size-full wp-image-1382" src="imgp9138.jpg" alt="IMGP9138" width="4928" height="3264" />
+<img class="alignnone size-full wp-image-1382" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9138.jpg" alt="IMGP9138" width="4928" height="3264" />
 
 Le transport des légumes se fait en barque ou canoe
 
-<img class="alignnone size-full wp-image-1383" src="imgp9140.jpg" alt="IMGP9140" width="4928" height="3264" />
+<img class="alignnone size-full wp-image-1383" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9140.jpg" alt="IMGP9140" width="4928" height="3264" />
 
 La prêle est très utile, riche en silice, elle peut être pulvérisée et renforce les cellules des plantes qui deviennent plus résistantes aux attaques
 
-<img class="alignnone size-full wp-image-1384" src="imgp9142.jpg" alt="IMGP9142" width="4928" height="3264" />
+<img class="alignnone size-full wp-image-1384" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9142.jpg" alt="IMGP9142" width="4928" height="3264" />
 
 La rétention des berges
 
-<img class="alignnone size-full wp-image-1385" src="imgp9160.jpg" alt="IMGP9160" width="4928" height="3264" />
+<img class="alignnone size-full wp-image-1385" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9160.jpg" alt="IMGP9160" width="4928" height="3264" />
 
 Javier un autre producteur
 
-<img class="alignnone size-full wp-image-1386" src="imgp9162.jpg" alt="IMGP9162" width="4928" height="3264" />
+<img class="alignnone size-full wp-image-1386" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/imgp9162.jpg" alt="IMGP9162" width="4928" height="3264" />
 
 <strong>Pour aller plus loin sur les Chinampas :</strong>
 
