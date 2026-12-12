@@ -8,5 +8,5 @@ date: 2024-12-13
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2410,"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="tumblr_5ae14f9ec6441adc971fd81d8cf31f2c_c7518b1a_1280.jpg" alt="" class="wp-image-2410" /></figure>
+<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2024/12/tumblr_5ae14f9ec6441adc971fd81d8cf31f2c_c7518b1a_1280.jpg?w=769" alt="" class="wp-image-2410" /></figure>
 <!-- /wp:image -->
