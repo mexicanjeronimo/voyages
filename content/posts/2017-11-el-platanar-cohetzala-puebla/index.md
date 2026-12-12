@@ -15,18 +15,18 @@ Sur les 40 maisons détruites, le gouvernement en reconstruira 4, une entreprise
 
 Les dégâts sont en effets importants, mais je trouve que les gens sont soudés dans la reconstruction de leur village et de deux unités de production collectives : un atelier de couture et une boulangerie.
 
-[caption id="attachment_1729" align="alignnone" width="1440"]<img class="alignnone size-full wp-image-1729" src="img_20171111_131718304-large.jpg" alt="IMG_20171111_131718304 (Large)" width="1440" height="1080" /> Des maisons dévastées, mais heureusement, pas de pertes humaines dans ce village[/caption]
+[caption id="attachment_1729" align="alignnone" width="1440"]<img class="alignnone size-full wp-image-1729" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171111_131718304-large.jpg" alt="IMG_20171111_131718304 (Large)" width="1440" height="1080" /> Des maisons dévastées, mais heureusement, pas de pertes humaines dans ce village[/caption]
 
-[caption id="attachment_1730" align="alignnone" width="1080"]<img class="alignnone size-full wp-image-1730" src="img_20171111_152319241_hdr-large.jpg" alt="IMG_20171111_152319241_HDR (Large)" width="1080" height="1440" /> Solidarité et organisation communautaire font bon ménage dans ce village[/caption]
+[caption id="attachment_1730" align="alignnone" width="1080"]<img class="alignnone size-full wp-image-1730" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171111_152319241_hdr-large.jpg" alt="IMG_20171111_152319241_HDR (Large)" width="1080" height="1440" /> Solidarité et organisation communautaire font bon ménage dans ce village[/caption]
 
-<img class="alignnone size-full wp-image-1732" src="imgp9757-large.jpg" alt="IMGP9757 (Large)" width="1080" height="1616" />
+<img class="alignnone size-full wp-image-1732" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp9757-large.jpg" alt="IMGP9757 (Large)" width="1080" height="1616" />
 
-<img class="alignnone size-full wp-image-1735" src="imgp9762-large.jpg" alt="IMGP9762 (Large)" width="1631" height="1080" />
+<img class="alignnone size-full wp-image-1735" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp9762-large.jpg" alt="IMGP9762 (Large)" width="1631" height="1080" />
 
-[caption id="attachment_1734" align="alignnone" width="1440"]<img class="alignnone size-full wp-image-1734" src="img_20171111_120431241-large.jpg" alt="IMG_20171111_120431241 (Large)" width="1440" height="1080" /> Pour certains étudiants de la ville, c'est une première de se rendre dans un petit village aussi reculé. Le séisme a permis a une génération de jeunes de connaître un peu mieux leur propre pays.[/caption]
+[caption id="attachment_1734" align="alignnone" width="1440"]<img class="alignnone size-full wp-image-1734" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171111_120431241-large.jpg" alt="IMG_20171111_120431241 (Large)" width="1440" height="1080" /> Pour certains étudiants de la ville, c'est une première de se rendre dans un petit village aussi reculé. Le séisme a permis a une génération de jeunes de connaître un peu mieux leur propre pays.[/caption]
 
-[caption id="attachment_1736" align="alignnone" width="1631"]<img class="alignnone size-full wp-image-1736" src="imgp9770-large.jpg" alt="IMGP9770 (Large)" width="1631" height="1080" /> Le retour à Puebla[/caption]
+[caption id="attachment_1736" align="alignnone" width="1631"]<img class="alignnone size-full wp-image-1736" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/imgp9770-large.jpg" alt="IMGP9770 (Large)" width="1631" height="1080" /> Le retour à Puebla[/caption]
 
-[caption id="attachment_1731" align="alignnone" width="1080"]<img class="alignnone size-full wp-image-1731" src="img_20171111_192212574_hdr-large.jpg" alt="IMG_20171111_192212574_HDR (Large)" width="1080" height="1440" /> L’hiver arrive et ce chien errant à trouvé une solution.[/caption]
+[caption id="attachment_1731" align="alignnone" width="1080"]<img class="alignnone size-full wp-image-1731" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/img_20171111_192212574_hdr-large.jpg" alt="IMG_20171111_192212574_HDR (Large)" width="1080" height="1440" /> L’hiver arrive et ce chien errant à trouvé une solution.[/caption]
 
 &nbsp;
