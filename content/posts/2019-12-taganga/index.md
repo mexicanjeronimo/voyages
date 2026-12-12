@@ -26,7 +26,7 @@ Il ne nous reste plus qu'une semaine avant le grand retour en France, que le tem
 
 Mardi 9: nous allons à Palomino, à l'est de Santa Marta. On laisse la montagne pour aller à la plage. Nous arrivons à 12h et trouvons une chambre dans un petit hôtel. Le village côtier est assaillis par les touristes. Les métisses côtoient les indiens Kogis et les communautés affro avec une horde de touristes de hippies, des groupes sportifs, des familles, des touristes colombiens, latinos et européens principalement. Ils vivent en tant qu'ouvriers, mal payés, dans des plantations de cotons, de banane, du tourisme (mais pas toute l'année) et malheureusement aussi d'autres activités qui attirent malheureusement les jeunes en manque d'opportunités.
 
-<img class="wp-image-2327 alignnone size-full" src="wp-15769843950023497169195325273436.jpg" width="2250" height="3000">
+<img class="wp-image-2327 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15769843950023497169195325273436.jpg" width="2250" height="3000">
 
 Le village est assez éloigné de la mer, nous y allons par une piste sableuse à pied le premier jour et par le fleuve dans des bouées de chambre à air de camion, via un tour organisé avec les locaux qui nous ont emmenés en moto dans la montagne pour faire une descente surprenante et belle. La plage est magnifique, la montagne derrière splendide donne un cadre, un pêcheur au filet donne le mouvement à l'embouchure du rio Palomino. Les locaux vendent à manger poissons et fruits de mer cuisinés dans des abris faits de feuilles de palmiers coco sur la plage. Itza elle nage comme un poisson dans l'eau chaude des caraïbes.
 
