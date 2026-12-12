@@ -1,11 +1,5 @@
----
-title: "Lazaro Cardenas, Michoacan, 05/2009"
-date: 2009-05-06
----
-
-<div style="padding:3px;text-align:left;"><a href="http://www.flickr.com/photos/mexicanjeje/3752576218/" title="photo sharing"><img src="http://farm3.static.flickr.com/2628/3752576218_2a42f8d111.jpg" alt="" /></a>
-<span style="margin-top:0;font-size:0;"><a href="http://www.flickr.com/photos/mexicanjeje/3752576218/">Influenzaaa</a>, originalmente cargada por <a href="http://www.flickr.com/people/mexicanjeje/">Wejeros</a>.</span></div><p style="text-align:justify;">A inicios del mes de mayo, el gobierno federal de la república de los estados unidos Mexicanos dictamina el paro de actividades educativas y laborales para parar el brote de gripe porcina H1N1.
-Lejos de creernos todo el cuento y toda la exageración del caso, decidimos con un simple silencio cómplice, una mirada, salir a pasear durante los 5 días no laborales que nos fueron dados.
+A inicios del mes de mayo, el gobierno federal de la república de los estados unidos Mexicanos dictamina el paro de actividades educativas y laborales para parar el brote de gripe porcina H1N1.
+Un polo inconscientes, decidimos con un simple silencio cómplice, una mirada, salir a pasear durante los 5 días no laborales que nos fueron dados.
 
 Ambos estábamos trabajando en campo, en el municipio de Ometepec, Guerrero con comunidades marginadas. Yo estaba asesorando un grupo de apicultores de miel para facilitar el proceso de certificación orgánica de su producción. Un trabajo interesante y tedioso, pero siempre prefiero estar en campo, con la gente, que en la oficina.
 
@@ -23,4 +17,4 @@ El 29 de junio de 1993 apareció entre Las Calabazas y Playa Azul en la Costa mi
 
 Desde la playa, el Betula se antoja un descuidado escenario de teatro, una mera escenografía a punto de derrumbarse, pero desde el aíre el naufragio de 210 metros de eslora, se percibe en toda su solidez, su ámbito de acero ha resistido a más de 5 mil días de olas y sol, pero las incesantes mordidas del mar ya han dejado huella, el buque es una oquedad en donde el mar muge victorioso y los pargos y guachinangos pasean seguros ante la ausencia de anzuelos y chinchorros."
 
-Fuente: http://www.lajornadamichoacan.com.mx/2007/07/03/index.php?section=sociedad&amp;article=013n1soc</p>
+Fuente: La Jornada de Michoacan
