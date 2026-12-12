@@ -11,5 +11,5 @@ Querétaro 161 (Orizaba), Cuauhtémoc, Federal District<br />
 https://fr.foursquare.com/v/la-nuclear-cuauhtémoc-df/4dc5c281d22dafda2fadec84<br />
 <br />
 <div class="separator" style="clear:both;text-align:center;">
-<a href="a8a88-img_20141220_020723634_hdr.jpg" style="margin-left:1em;margin-right:1em;"><img border="0" src="a8a88-img_20141220_020723634_hdr.jpg" height="179" width="320" /></a></div>
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2014/12/a8a88-img_20141220_020723634_hdr.jpg" style="margin-left:1em;margin-right:1em;"><img border="0" src="https://wejeros.wordpress.com/wp-content/uploads/2014/12/a8a88-img_20141220_020723634_hdr.jpg" height="179" width="320" /></a></div>
 </div>
