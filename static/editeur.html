@@ -285,21 +285,28 @@ function listPhotos(){
     renderPhotos();
   });
 }
+function currentCover(){
+  var m = HEAD.match(/^cover:[ \t]*(.+)$/m);
+  return m ? m[1].trim() : null;
+}
 function renderPhotos(){
-  var s = S(), html = "";
+  var s = S(), html = "", cur = currentCover();
   PHOTOS.forEach(function(p, i){
+    var actif = (p.name === cur);
     html += '<div class="ph"><img src="https://raw.githubusercontent.com/' + s.user + '/' +
       s.repo + '/main/' + p.path + '" alt=""><span class="n">' + p.name +
-      '</span><span class="a"><button class="cov" onclick="setCover(\'' + p.name + '\')">Couverture</button>' +
-      '<button class="del" onclick="delPhoto(' + i + ')">Suppr.</button></span></div>';
+      '</span><span class="a"><button class="' + (actif ? 'cov' : 'secondary') +
+      '" onclick="setCover(\'' + p.name + '\')">' + (actif ? "✔ Couverture" : "Couverture") +
+      '</button><button class="del" onclick="delPhoto(' + i + ')">Suppr.</button></span></div>';
   });
   $("photos").innerHTML = '<label>Photos du dossier (' + PHOTOS.length +
-    ') — la couverture change l\u2019en-tête, cliquez Enregistrer ensuite</label>' + html;
+    ') — la couverture active est marquée ✔</label>' + html;
 }
 function setCover(name){
   if (/^cover:/m.test(HEAD)) HEAD = HEAD.replace(/^cover:.*$/m, "cover: " + name);
   else HEAD = HEAD.replace(/^date:.*$/m, function(m){ return m + "\ncover: " + name; });
-  log("Couverture : " + name + " — pensez à Enregistrer.", "ok");
+  renderPhotos();
+  log("Couverture : " + name + " — cliquez Enregistrer pour l'appliquer.", "ok");
 }
 function delPhoto(i){
   var p = PHOTOS[i];
