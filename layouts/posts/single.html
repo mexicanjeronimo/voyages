@@ -3,6 +3,7 @@
 <article>
   <h1>{{ .Title }}</h1>
   <time>{{ .Date.Format "02/01/2006" }}</time>
+  {{ with .Params.cover }}<img class="cover" src="{{ $.RelPermalink }}{{ . }}" alt="">{{ end }}
   {{ .Content }}
   <p><a class="more" href="{{ site.Home.RelPermalink }}">← Tous les voyages</a></p>
 </article>
