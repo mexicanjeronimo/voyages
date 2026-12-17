@@ -12,5 +12,5 @@ Donc du travail pour que les enfants soient les protagonistes de cette histoire.
 A bientôt pour de nouvelles histoires.<span style="text-decoration:underline;">
 
 Localisation de Cuajinicuilapa, Guerrero:
-[googlemaps https://local.google.com/maps/ms?ie=UTF8&amp;hl=es&amp;t=h&amp;s=AARTsJoyae4BYm-uccta3sCRxGC2w7fXZw&amp;msa=0&amp;msid=114059847138559289009.000451841f3d2fee7b587&amp;ll=16.467695,-98.393555&amp;spn=10.102272,14.0625&amp;z=6&amp;output=embed&amp;w=640&amp;h=480]
+📍 <a href="https://www.google.com/maps/@16.467695,-98.393555,6z" target="_blank" rel="noopener">Ver el mapa en Google Maps</a>
 </span></div>
