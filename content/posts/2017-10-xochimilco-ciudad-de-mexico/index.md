@@ -5,7 +5,7 @@ date: 2017-10-18
 
 De retour de notre périple dans le sud, nous passons trois jours à Mexico avant de repartir pour le nord du pays cette fois ci, à Monterrey. C'est l'occasion de passer un peu de temps avec la tante Berta, Axel et Eric. Par internet je m'informe de l'existence d'une rencontre sur la production biologique au Mexique : "Cinquième rencontre de producteurs et expérimentateurs en production Biologique Alternative" organisé par l'Université Autonome Métropolitaine (UAM) de Xochimilco.
 
-<img class="alignnone size-full wp-image-490" src="https://chinampayolo.files.wordpress.com/2017/10/copia-de-cartel-del-v-encuentro-0409-final.jpg?w=612" alt="Cartel del V encuentro 0409 final" />
+<img class="alignnone size-full wp-image-490" src="https://chinampayolo.files.wordpress.com/2017/10/copia-de-cartel-del-v-encuentro-0409-final.jpg" alt="Cartel del V encuentro 0409 final" />
 
 L'évènement sur 3 jours, les 16, 17 et 18 octobre, avec une journée de terrain sera très intéressant pour mettre en avant les aspects suivants de la production bio au Mexique :
 <ul>
