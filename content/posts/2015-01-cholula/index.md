@@ -8,11 +8,11 @@ cover: photo-1.jpg
 <div></div>
 <div>
 
-[caption id="" align="alignnone" width="640"]<a href="https://lh3.googleusercontent.com/-UUOD_BSneFk/VLWe-iuPd1I/AAAAAAAB6Zw/mpk-esvpWS4/s2560/1421188843341.jpeg"><img src="photo-1.jpg" alt="" width="640" height="480" border="0" /></a> Vue du haut de la pyramide de Cholula[/caption]
+<figure><img src="photo-1.jpg" alt="" width="640" height="480" border="0" /><figcaption>Vue du haut de la pyramide de Cholula</figcaption></figure>
 
-[caption id="" align="alignnone" width="480"]<a href="https://lh4.googleusercontent.com/-2d5AC617ebg/VLWfFBgKQyI/AAAAAAAB6Z4/kifjq3f61X4/s2560/1421188862777.jpeg"><img src="photo-2.jpg" alt="" width="480" height="640" border="0" /></a> Notre fille du haut de la Pyramide avec en arrière plan la ville de Cholula[/caption]
+<figure><img src="photo-2.jpg" alt="" width="480" height="640" border="0" /><figcaption>Notre fille du haut de la Pyramide avec en arrière plan la ville de Cholula</figcaption></figure>
 
-[caption id="" align="alignnone" width="480"]<a href="https://lh6.googleusercontent.com/-sF4LIftUsdg/VLWfK97xWFI/AAAAAAAB6aA/bpAoMT2v22E/s2560/1421188889196.jpeg"><img src="photo-3.jpg" alt="" width="480" height="640" border="0" /></a> Le souterrain à l'intérieur de la Pyramide[/caption]
+<figure><img src="photo-3.jpg" alt="" width="480" height="640" border="0" /><figcaption>Le souterrain à l'intérieur de la Pyramide</figcaption></figure>
 
 <img src="photo-4.jpg" alt="" border="0" />
 
