@@ -3,9 +3,6 @@ title: "Ruta de la Niebla, Veracruz (04/2009)"
 date: 2009-04-23
 ---
 
-<span style="font-weight:bold;"></span><br />
-<blockquote>
-</blockquote>
 <span style="font-weight:bold;">📍 <a href="https://www.google.com/maps/@19.251515,-96.985931,10z" target="_blank" rel="noopener">Ver el mapa en Google Maps</a>
 
 Xico, Jalcomulco, Huatusco, Ixhuatlan del Café, Jacal, Pico de Orizaba
