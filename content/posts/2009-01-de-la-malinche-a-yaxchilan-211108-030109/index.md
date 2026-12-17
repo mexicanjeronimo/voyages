@@ -156,7 +156,7 @@ Al ver la dificultad que represento caminar dos horas en ella con mochilas pesad
 <span style="font-family:trebuchet ms;"></span><span style="font-family:verdana;">Fin del viaje.</span>
 
 <span style="font-family:verdana;">Ahí les va un mapa para ver el recorrido.</span>
-[googlemaps https://local.google.com/maps/ms?ie=UTF8&amp;hl=es&amp;msa=0&amp;msid=114059847138559289009.00046626e2a129a4940d5&amp;ll=16.79707,-91.555596&amp;spn=1.436001,2.188339&amp;output=embed&amp;w=425&amp;h=350]
-<small style="font-family:trebuchet ms;">Ver <a href="http://local.google.com/maps/ms?ie=UTF8&amp;hl=es&amp;msa=0&amp;msid=114059847138559289009.00046626e2a129a4940d5&amp;ll=16.79707,-91.555596&amp;spn=1.436001,2.188339&amp;source=embed" style="color:rgb(0,0,255);text-align:left;">Chiapas enero 2009</a> en un mapa más grande</small>
+📍 <a href="https://www.google.com/maps/@16.79707,-91.555596,9z" target="_blank" rel="noopener">Ver el mapa en Google Maps</a>
+
 
 </div></div>
