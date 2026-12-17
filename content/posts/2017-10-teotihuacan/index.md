@@ -7,7 +7,7 @@ Deuxième jour au Mexique et nous en avons déjà plein les mirettes. Aujourd'hu
 
 Ivan et Germain étaient motivés pour nous accompagner et se sont organisés pour terminer plus tôt leur travail.
 
-<img src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/df-antes-de-partir-bis.jpg" width="1400" height="1050" class="size-full">
+<img src="df-antes-de-partir-bis.jpg" width="1400" height="1050" class="size-full">
 
 Teotihuacán se trouve à la sortie de Mexico et on doit traverser Ecatepec, un quartier pauvre de la ville. Pour l'anecdote, ces maisons, perchées sur les contreforts des montagnes environnantes, sont peintes de couleurs chatoyantes. Les peintures sont offertes par les partis politiques, chaque couleur représente un partis en fonction de l'affiliation.
 
@@ -21,4 +21,4 @@ Le site a compté jusqu'à 85 000 habitants puis décline à partie de 800 aprè
 
 Les habitants avaient des relations commerciales importantes avec les mayas et autres peuples méso-américains.
 
-[gallery ids="811,812,813,814,815,816,818,819,820" type="rectangular"]
+
