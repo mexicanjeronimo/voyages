@@ -3,7 +3,7 @@ title: "Villa de Leiva"
 date: 2017-12-22
 ---
 
-<img class="  wp-image-2153 alignright" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/villaleyva.jpg" alt="VillaLeyva.JPG" width="441" height="260" />Il aurait été plus facile d'accéder à Villa de Leiva depuis Bogota, qu'à partir de Nemocon, pourtant à mi-chemin. Nous avons du effectuer au moins 4 changements de bus et presque une journée entière à transiter. Mais le voyage c'est aussi cela, vivre au rythme du pays et apprécier le déplacement.
+<img class="  wp-image-2153 alignright" src="villaleyva.jpg" alt="VillaLeyva.JPG" width="441" height="260" />Il aurait été plus facile d'accéder à Villa de Leiva depuis Bogota, qu'à partir de Nemocon, pourtant à mi-chemin. Nous avons du effectuer au moins 4 changements de bus et presque une journée entière à transiter. Mais le voyage c'est aussi cela, vivre au rythme du pays et apprécier le déplacement.
 
 Ce beau village colonial est haut en couleurs et très pittoresque. Bref, le rêve de l'expatrié européen en recherche d'une certaine forme d'authenticité (finalement assez artificielle), d'esthétique, de vieilles pierres, des rues pavées et de bon café. Tout y est et, ça plais aussi à Wendolin et ma fille. Un régal pour faire de belles photos, agrémenté d'une luminosité tropicale aux tons rougeâtres et un ciel d'orage, a la fois gris et bleu, magnifique.
 
@@ -21,6 +21,6 @@ Le lendemain, nous visiterons quelques attractions:
 </ul>
 Nous y passerons une nuit de plus, pour profiter un peu de ce beau moment avant de prendre la route du café avec les amis le lendemain.
 
-[gallery ids="2159,2160,2161,2162,2163,2164,2165,2166,2167,2168,2169,2170,2171,2172,2173,2174,2175,2176,2177,2178,2179,2180,2181" columns="2" size="large"]
+
 
 &nbsp;
