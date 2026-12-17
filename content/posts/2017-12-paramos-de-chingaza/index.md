@@ -19,7 +19,7 @@ Une fois arrivé à la base de camping et bureaux du parc national de Chingaza, 
 
 Nous avons de la chance, il fait beau et sec, normalement, il fait très froid et humide vu les presque 3000 mètres d'altitude, d'où une végétation endémique, unique au monde. Une myriade d'oiseaux et de colibris, des lichens et mousses très rares (l'origine du monde végétal), des plantes <a href="https://fr.wikipedia.org/wiki/Épiphyte">épiphytes</a> (broméliacés, orchidées) en tout genres prolifèrent, dont l'emblématique <a href="https://fr.wikipedia.org/wiki/Espeletia">Frailejon</a> aux magnifiques reflets argentés, qui s'observe sous un angle bien précis par rapport au soleil, et qui orne les pièces de 100 pesos.
 
-[caption id="" align="aligncenter" width="363"]<img class=" alignright" src="http://www.numismatica-visual.es/wp-content/uploads/2012/06/100-pesos-Colombia-2012.jpg" width="363" height="182" /> Le frailejon sur les pièces de 100 pesos[/caption]
+<figure><img class=" alignright" src="http://www.numismatica-visual.es/wp-content/uploads/2012/06/100-pesos-Colombia-2012.jpg" width="363" height="182" /><figcaption>Le frailejon sur les pièces de 100 pesos</figcaption></figure>
 
 Le <em>"gaque"</em> (Clusia multiflora) dénote aussi, c'est un arbre aux racines qui se marcottent naturellement, digne d'un palétuvier, avec des feuilles ressemblant au caoutchouc. Il se retrouve mêlé par endroit au <em>"chusque"</em> une sorte de bambou très particulier et envahissant. Rajoutez à cela de la mousse et de la brume et vous avez un parfait décors pour un film d'épouvante, mais, l'ambiance est tellement douce, sereine, que tout invite au calme.
 
@@ -52,7 +52,7 @@ Quelques données:
 </ul>
 Les photos :
 
-[gallery ids="2114,2115,2116,2117,2118,2119,2120,2121,2122,2123,2124,2125,2126,2127,2128,2129,2130,2131,2132,2133,2134,2136,2137,2138,2139,2140,2141,2142,2143,2144,2145,2146,2147,2148" type="columns"]
+
 
 &nbsp;
 
