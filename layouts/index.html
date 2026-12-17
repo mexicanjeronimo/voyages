@@ -1,7 +1,7 @@
 {{ define "main" }}
 <main>
 {{ $pages := where site.RegularPages "Type" "posts" }}
-{{ range $pages.ByDate.Reverse }}
+{{ range first 20 $pages.ByDate.Reverse }}
   <article class="preview">
     <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
     <time>{{ .Date.Format "02/01/2006" }}</time>
@@ -14,5 +14,6 @@
 {{ else }}
   <p>Aucun voyage publié pour l'instant.</p>
 {{ end }}
+<p class="archives-link"><a href="{{ (index (where site.RegularPages "Type" "posts") 0).Parent.RelPermalink }}">Toutes les archives, année par année →</a></p>
 </main>
 {{ end }}
