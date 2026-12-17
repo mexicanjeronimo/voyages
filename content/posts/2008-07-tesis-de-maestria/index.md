@@ -11,7 +11,7 @@ Pueden bajarla en este </span><a style="font-style:italic;" href="http://allaisj
 Elle aborde la formation et la viabilité de caisses d'épargnes de petits groupes de femmes dans la région des Tuxtlas au Mexique.
 Un petit aperçu des enquêtes que j'ai réalisés sur cette video:
 
-[youtube http://www.youtube.com/watch?v=xP8KtzFeD0k&amp;hl=en&amp;fs=1]
+▶ <a href="https://www.youtube.com/watch?v=xP8KtzFeD0k" target="_blank" rel="noopener">YouTube</a>
 
 Bonne lecture et bon WE.
 
