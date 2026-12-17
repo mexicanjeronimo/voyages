@@ -11,6 +11,6 @@ Au retour, petite frayeur car nous avons perdus nos billets de retour. Bien qu'i
 
 &nbsp;
 
-[gallery ids="2073,2074,2068,2075,2072" columns="1" size="large"]
+
 
 &nbsp;
