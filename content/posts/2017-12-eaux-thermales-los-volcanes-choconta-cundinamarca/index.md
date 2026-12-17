@@ -9,6 +9,6 @@ L'eau sort naturellement à 70 degrés centigrades. Ce qui est impressionnant, c
 
 Le site est magnifique. On se croirais en Suisse! Tout est très bien organisé, aucune trace de poubelle, le site est encadré entre les montagnes, en pleine nature, un régal.
 
-[gallery ids="2019,2018,2017,1993" columns="2" size="large" orderby="rand"]
+
 
 &nbsp;
