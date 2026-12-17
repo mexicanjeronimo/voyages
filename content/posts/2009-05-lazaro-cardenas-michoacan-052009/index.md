@@ -1,3 +1,8 @@
+---
+title: "Lázaro Cárdenas, Michoacán"
+date: 2009-05-01
+---
+
 A inicios del mes de mayo, el gobierno federal de la república de los estados unidos Mexicanos dictamina el paro de actividades educativas y laborales para parar el brote de gripe porcina H1N1.
 Un polo inconscientes, decidimos con un simple silencio cómplice, una mirada, salir a pasear durante los 5 días no laborales que nos fueron dados.
 
