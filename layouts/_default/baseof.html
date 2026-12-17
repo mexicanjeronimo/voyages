@@ -18,6 +18,14 @@
   article.preview h2 a { color:var(--accent); text-decoration:none; }
   time { color:var(--muted); font-size:.9rem; display:block; margin-bottom:.6rem; }
   img { max-width:100%; height:auto; border-radius:8px; }
+  main img, main figure { display:block; margin:.9rem auto; }
+  main figure { text-align:center; }
+  main figcaption { text-align:center; }
+  @media (min-width:50rem) {
+    main img, main figure { width:62rem; max-width:calc(100vw - 3rem);
+      position:relative; left:50%; transform:translateX(-50%); }
+    main figure img { width:100%; }
+  }
   .cover { display:block; margin:.8rem 0; }
   .more { color:var(--accent); }
   figcaption { color:var(--muted); font-size:.85rem; margin-top:.3rem; }
