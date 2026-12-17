@@ -20,7 +20,7 @@ date: 2019-12-18
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2354,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-1577023486514224316769275915330.jpg?w=768" alt="" class="wp-image-2354" /><figcaption>Vue sur Santo Domingo</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-1577023486514224316769275915330.jpg" alt="" class="wp-image-2354" /><figcaption>Vue sur Santo Domingo</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2351} -->
