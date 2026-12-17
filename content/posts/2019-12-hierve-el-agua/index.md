@@ -32,7 +32,7 @@ date: 2019-12-22
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2381,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15775667083793613333374516909775.jpg?w=768" alt="" class="wp-image-2381" /><figcaption>L'arbre jaune est un amate "amarillo"</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15775667083793613333374516909775.jpg" alt="" class="wp-image-2381" /><figcaption>L'arbre jaune est un amate "amarillo"</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"id":2382} -->
@@ -48,5 +48,5 @@ date: 2019-12-22
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":2383,"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15775667084152208188482749719197.jpg?w=800" alt="" class="wp-image-2383" /></figure>
+<figure class="wp-block-image size-large"><img src="https://wejeros.wordpress.com/wp-content/uploads/2019/12/wp-15775667084152208188482749719197.jpg" alt="" class="wp-image-2383" /></figure>
 <!-- /wp:image -->
