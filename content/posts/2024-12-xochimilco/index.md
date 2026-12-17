@@ -16,7 +16,7 @@ date: 2024-12-15
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
-<p>Les trajineras, de grandes barques bariolées proposent des balades pour les touristes mais c'est aussi très familial, les gens font de véritables fêtes sur l'eau allant même jusqu'à faire des <a href="https://photos.app.goo.gl/6GHJx26VRi7uCbJt9">raves party</a>.</p>
+<p>Les trajineras, de grandes barques bariolées proposent des balades pour les touristes mais c'est aussi très familial, les gens font de véritables fêtes sur l'eau allant même jusqu'à faire des <a href="https://photos.app.goo.gl/6GHJx26VRi7uCbJt9" target="_blank" rel="noopener">raves party</a>.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:jetpack/tiled-gallery {"columns":2,"columnWidths":[["40.95748","18.08504","40.95748"],["42.86098","57.13902"],["66.80601","33.19399"]],"ids":[2451,2452,2457,2460,2459,2461,2462,2456,2454]} -->
