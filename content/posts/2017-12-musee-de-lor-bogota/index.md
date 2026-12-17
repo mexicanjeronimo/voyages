@@ -7,7 +7,7 @@ Le musée de l'or de Bogota nous a émerveillé de par la qualité globale du mu
 
 <a href="https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27or">Pour en savoir plus...</a>
 
-[gallery ids="2090,2089,2091,2093,2092,2094,2095,2096" columns="2" size="large"]
+
 
 &nbsp;
 
