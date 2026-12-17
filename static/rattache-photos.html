@@ -25,10 +25,12 @@
   th, td { border-bottom:1px solid #eee; padding:.3rem .35rem; text-align:left; vertical-align:top; }
   .art { background:#f2ead9; font-weight:600; }
   select { max-width:100%; padding:.25rem; font-size:.8rem; }
+  #artSel { padding:.5rem; margin:.2rem 0; border:1px solid #ccc; border-radius:8px; width:100%; font-size:.95rem; }
   .auto { color:var(--ok); font-weight:600; }
   .manq { color:var(--err); font-weight:600; }
   .ign { color:var(--muted); }
   .done { background:#e8f5e9; border:1px solid var(--ok); padding:.8rem; border-radius:10px; margin-top:1rem; }
+  .done a, #log a { color:var(--accent); }
 </style>
 </head>
 <body>
@@ -51,6 +53,11 @@
 <p class="hint">L'appariement ignore la casse et les suffixes de renommage WordPress
 (_resized, -medium, -1…). En cas d'erreur, un menu permet de choisir la photo à la main.</p>
 
+<label>3. Article à traiter <span style="color:var(--err)">— un seul à la fois, c'est la méthode sûre</span></label>
+<select id="artSel" onchange="renderMatch()"></select>
+<p class="hint">Traitement recommandé : un article → « Remplacer » → vérifier le rendu de
+l'article sur le blog (lien affiché à la fin) → re-scanner → article suivant.</p>
+
 <div id="match"></div>
 
 <button id="go" onclick="replaceAll()" disabled>Remplacer les liens</button>
@@ -69,6 +76,14 @@ function log(msg, cls){
   if (cls) d.className = cls;
   $("log").appendChild(d);
   $("log").scrollTop = $("log").scrollHeight;
+}
+function logLink(text, url, cls){
+  var d = document.createElement("div");
+  if (cls) d.className = cls;
+  var a = document.createElement("a");
+  a.textContent = text; a.href = url; a.target = "_blank";
+  d.appendChild(a);
+  $("log").appendChild(d);
 }
 function loadSettings(){
   var s = localStorage.getItem("blog-settings");
@@ -90,10 +105,10 @@ function api(url, opts){
     return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
   });
 }
-function b64ToStr(b){ return decodeURIComponent(escape(atob(b.replace(/\s/g, "")))); }
+function b64ToStr(b){ return decodeURIComponent(escape(atob(b.replace(/s/g, "")))); }
 function strToB64(s){ return btoa(unescape(encodeURIComponent(s))); }
 
-var WP_RE = /https?:\/\/[a-z0-9.-]*wordpress\.com\/[^"'\s)]+?\.(?:jpe?g|png|gif|webp)(?:\?[^"'\s)]*)?/gi;
+var WP_RE = /https?://[a-z0-9.-]*wordpress.com/[^"'s)]+?.(?:jpe?g|png|gif|webp)(?:?[^"'s)]*)?/gi;
 
 /* --- 1. Scanner --- */
 function scan(){
@@ -125,17 +140,32 @@ function scan(){
     return chain;
   }).then(function(){
     var n = POSTS.reduce(function(a,p){ return a + p.links.length; }, 0);
+    $("artSel").innerHTML = "";
     if (!POSTS.length){ log("Aucun article ne contient de lien photo WordPress : tout est déjà local ✔", "ok"); return; }
     log(POSTS.length + " article(s) concerné(s), " + n + " lien(s) photo trouvé(s).", "ok");
+    var opts = '<option value="-1">— tous les articles (déconseillé) —</option>';
+    POSTS.forEach(function(p, i){
+      opts += '<option value="' + i + '">' + p.path.split("/")[2] + " (" + p.links.length + ' liens)</option>';
+    });
+    $("artSel").innerHTML = opts;
+    $("artSel").value = "0";   /* par défaut : un seul article, le premier */
     renderMatch();
   }).catch(function(e){ log("Échec du scan : " + e.message, "err"); });
 }
 
+/* articles affichés selon le menu : un seul par défaut */
+function currentPosts(){
+  if (!POSTS.length) return [];
+  var v = $("artSel").value;
+  if (v === null || v === undefined || v === "" || v === "-1") return POSTS.slice();
+  return [POSTS[Number(v)]];
+}
+
 /* --- noms de fichiers : normalisation et tolérance aux renommages --- */
 function baseOf(url){
-  var m = url.match(/([^\/?]+)\.(?:jpe?g|png|gif|webp)(?:\?|$)/i);
+  var m = url.match(/([^/?]+).(?:jpe?g|png|gif|webp)(?:?|$)/i);
   return m ? m[1] : m2(url);
-  function m2(u){ var x = u.split("/").pop().split("?")[0]; return x.replace(/\.[^.]+$/, ""); }
+  function m2(u){ var x = u.split("/").pop().split("?")[0]; return x.replace(/.[^.]+$/, ""); }
 }
 /* retire itérativement les suffixes de renommage : imgp5818_dng_embedded_resized-1 → imgp5818 */
 function keyOf(name){
@@ -144,7 +174,7 @@ function keyOf(name){
   while (prev !== k){
     prev = k;
     k = k.replace(/(_dng_embedded_resized|_embedded_resized|_resized|-medium|-large|-final|-copie|-edit)(-|$)/, "$2");
-    k = k.replace(/-(\d+)$/, "");
+    k = k.replace(/-(d+)$/, "");
     k = k.replace(/(_dng|_dsc)(-|$)/, "$2");
   }
   return k;
@@ -171,22 +201,23 @@ function autoMatch(base){
     if (f.name.toLowerCase() === base.toLowerCase()) return f;   /* exact d'abord */
   }
   for (var j = 0; j < FILES.length; j++){
-    if (keyOf(FILES[j].name.replace(/\.[^.]+$/, "")) === wanted) return FILES[j];
+    if (keyOf(FILES[j].name.replace(/.[^.]+$/, "")) === wanted) return FILES[j];
   }
   return null;
 }
 
-function assignedCount(){
-  var n = 0;
-  POSTS.forEach(function(p){ p.links.forEach(function(l){ if (l.file) n++; }); });
-  return n;
+function countsOf(posts){
+  var a = 0, total = 0;
+  posts.forEach(function(p){ p.links.forEach(function(l){ total++; if (l.file) a++; }); });
+  return { a: a, total: total };
 }
 
 /* --- table d'appariement avec choix manuel --- */
 function renderMatch(){
-  if (!POSTS.length){ $("match").innerHTML = '<p class="hint">Scannez d\'abord (bouton 1).</p>'; return; }
+  if (!POSTS.length){ $("match").innerHTML = '<p class="hint">Scannez d'abord (bouton 1).</p>'; return; }
+  var cur = currentPosts();
   var html = "";
-  POSTS.forEach(function(p){
+  cur.forEach(function(p){
     html += '<tr class="art"><td colspan="2">' + p.path.split("/")[2] + "</td></tr>";
     p.links.forEach(function(l, li){
       var auto = autoMatch(l.base);
@@ -199,27 +230,28 @@ function renderMatch(){
       var state = l.skip ? '<span class="ign">ignoré</span>'
                 : l.file ? '<span class="auto">✔ ' + l.file.name + "</span>"
                 : '<span class="manq">✘ à choisir</span>';
-      html += "<tr><td>" + state + "</td><td><select onchange=\"pick(" +
+      html += "<tr><td>" + state + "</td><td><select onchange="pick(" +
         POSTS.indexOf(p) + "," + li + ',this.value)">' + opts + "</select></td></tr>";
     });
   });
-  var a = assignedCount(), total = POSTS.reduce(function(x,p){ return x + p.links.length; }, 0);
-  $("match").innerHTML = "<p><b>" + a + " / " + total +
+  var c = countsOf(cur);
+  $("match").innerHTML = "<p><b>" + c.a + " / " + c.total +
     " lien(s) apparié(s) automatiquement ou à la main.</b> Vérifiez chaque ligne : " +
     "le menu propose toutes vos photos chargées ; « ignorer » laisse le lien WordPress en place.</p>" +
     "<table>" + html + "</table>";
-  $("go").disabled = a === 0;
-  $("go").textContent = "Remplacer " + a + " lien(s) par les photos";
+  $("go").disabled = c.a === 0;
+  $("go").textContent = "Remplacer " + c.a + " lien(s) par les photos";
 }
 function pick(pi, li, val){
   var l = POSTS[pi].links[li];
   if (val === "-1"){ l.skip = true; l.file = null; l.manual = true; }
   else if (val === "0"){ l.file = null; l.skip = false; l.manual = true; }
   else { l.file = FILES[val-1]; l.skip = false; l.manual = true; }
-  var a = assignedCount(), total = POSTS.reduce(function(x,p){ return x + p.links.length; }, 0);
-  $("match").querySelector("p").innerHTML = "<b>" + a + " / " + total + " lien(s) apparié(s)…</b>";
-  $("go").disabled = a === 0;
-  $("go").textContent = "Remplacer " + a + " lien(s) par les photos";
+  var c = countsOf(currentPosts());
+  var p = $("match").querySelector("p");
+  if (p) p.innerHTML = "<b>" + c.a + " / " + c.total + " lien(s) apparié(s)…</b>";
+  $("go").disabled = c.a === 0;
+  $("go").textContent = "Remplacer " + c.a + " lien(s) par les photos";
 }
 
 /* --- 3. Envoi --- */
@@ -251,12 +283,17 @@ function put(path, b64, msg, sha){
 }
 
 function replaceAll(){
+  var cur = currentPosts();
+  var s = S();
+  if (!cur.length) return;
   $("log").innerHTML = ""; $("result").innerHTML = ""; $("go").disabled = true;
+  if (cur.length > 1) log("Attention : vous traitez " + cur.length +
+    " articles d'un coup. Méthode sûre = un seul article à la fois.", "warn");
   var done = 0, failed = 0, remote = 0;
-  POSTS.forEach(function(p){ p.links.forEach(function(l){ if (!l.file && !l.skip) remote++; }); });
+  cur.forEach(function(p){ p.links.forEach(function(l){ if (!l.file && !l.skip) remote++; }); });
 
   var chain = Promise.resolve();
-  POSTS.forEach(function(p){
+  cur.forEach(function(p){
     chain = chain.then(function(){
       var newContent = p.content;
       var imgChain = Promise.resolve();
@@ -288,8 +325,12 @@ function replaceAll(){
     log("Terminé : " + done + " photo(s) intégrée(s).", "ok");
     if (failed) log(failed + " échec(s) pendant l'envoi.", "warn");
     if (remote) log(remote + " lien(s) sans photo restent sur WordPress (non choisis).", "warn");
-    log("Le site se reconstruit. Relancez Scanner pour vérifier.", "ok");
-    var s = S();
+    log("Le site se reconstruit (1 à 2 minutes). Vérifiez le rendu de l'article traité :", "ok");
+    cur.forEach(function(p){
+      logLink("→ " + p.path.split("/")[2],
+        "https://" + s.user + ".github.io/" + s.repo + "/posts/" + p.path.split("/")[2] + "/", "ok");
+    });
+    log("Après vérification : « Scanner » puis choisissez l'article suivant dans le menu.", "ok");
     $("result").innerHTML = '<div class="done">Terminé ✔<br><a href="https://' + s.user +
       '.github.io/' + s.repo + '/">Voir le blog</a></div>';
     $("go").disabled = false;
