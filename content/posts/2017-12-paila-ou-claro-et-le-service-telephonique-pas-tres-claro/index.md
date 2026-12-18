@@ -3,6 +3,7 @@ title: "¡Paila! ou Claro et le service téléphonique pas très \"claro\""
 date: 2017-12-20
 ---
 
+
 <i>Paila </i>signifie en Colombie, qu'un processus n'aboutit pas, malgré tous les efforts fournis pour y arriver. Ça s'applique évidemment aux questions administratives.
 
 Pour mon séjour en Colombie j'ai acheté une puce SIM de "Claro" (compagnie appartenant à Carlos Slim, le mexicain dans le top 6 des plus riches du monde, qui a profité de la privatisation de la compagnie mexicaine des téléphones Telmex), avec un numéro téléphonique colombien et un accès internet pour un mois renouvelable par paiement dans n'importe quelle agence.
@@ -26,3 +27,4 @@ Je finis par demander en ligne une feuille de réclamation en expliquant mon pro
 Par peur de perdre encore du temps, je ne vais pas le faire, je rachèterais une autre SIM en profitant de 3 semaines limite pour s'enregistrer avant blocage de la ligne.
 
 <img class="alignnone size-full wp-image-2079" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/claro.jpg" alt="Claro" width="1700" height="1133" />
+

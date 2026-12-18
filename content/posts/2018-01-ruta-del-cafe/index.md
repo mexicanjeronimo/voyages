@@ -3,6 +3,7 @@ title: "Ruta del café"
 date: 2018-01-03
 ---
 
+
 La <em>ruta del café</em>, ou route du café est un trajet assez connu, situé dans la partie occidentale des Andes colombiennes, dans les régions de Caldas, Risaralda et Quindío, situés à 4 à 5 heures de voiture de Bogota, à une altitude de 800 à 1800 mètres d'altitude (altitude idéale pour le café). Les villes principales de cette région sont Manizales, Pereira y Armenia, caractérisés par la culture "<em>paisas</em>" (étymologiquement, gens du pays, gens de la montagne), très fiers, pointus mais aussi un groupe social assez fermé.
 
 📍 <a href="https://www.google.com/maps/search/?api=1&query=fr" target="_blank" rel="noopener">Google Maps</a>
@@ -138,3 +139,4 @@ Nous rentrerons à Bogotá d'une traite via Ibagué, un déluge nous fera un peu
 
 
 &nbsp;
+

@@ -3,6 +3,7 @@ title: "Desierto de la Tatacoita, Zipaquirá"
 date: 2017-12-03
 ---
 
+
 Le désert de Tatacoita se trouve à une heure et demi au nord de Bogota, en passant Zipaquira et Nemocon.
 
 📍 <a href="https://www.google.com/maps/search/?api=1&query=Desierto%20de%20La%20Tatacoita" target="_blank" rel="noopener">Google Maps</a>

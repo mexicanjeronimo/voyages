@@ -3,11 +3,13 @@ title: "Arrivée à Bogota, Colombie"
 date: 2017-12-02
 ---
 
+
 Voici un petit recueil de nos trois premiers jours à Bogota chez nos amis Josafat et Paty. Nous sommes arrivés bien éreintés car l'avion a décollé à minuit et demis de l'aéroport de Mexico pour un vol de 5 heures, à peine le temps de faire une sieste. Sous les tropiques, le soleil se lève plus tôt, et il y a une heure de plus qu'au Mexique. Nous nous retrouvons donc à 6 heures du matin en plein soleil avec de magnifiques montagnes autour de nous et un grand soleil. Itzayana reste bien vaillante malgrès le peu de sommeil, elle est je pense même plus en forme que les parents.
 
 <img class="alignnone size-full wp-image-2107" src="bogota41.jpg" alt="Bogota4.JPG" width="1500" height="1125" />
 
 <figure><img class="alignnone size-full wp-image-1916" src="img_20171130_135208856.jpg" alt="IMG_20171130_135208856.jpg" width="4160" height="3120" /><figcaption>Peinture de rue</figcaption></figure>
+
 <p style="text-align:left;">Les trois photos ci-dessous illustrent bien qui sont nos chers amis, Josafat un joyeux luron plein d'énergie et de gentillesse, Paty est la personne la plus attentionnée que je connaisse avec un coeur énorme et très posée, Gordis et Perry ont aussi leur caractère et ont tout de suite charmés Itzayana.</p>
 
 

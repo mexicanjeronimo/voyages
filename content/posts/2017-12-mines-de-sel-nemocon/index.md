@@ -3,6 +3,7 @@ title: "Mines de sel, Nemocon"
 date: 2017-12-21
 ---
 
+
 Au nord de Bogotá se trouvent des mines de sels à Zipaquira et Nemocon  dans la région de Cundinamarca, région du Condor en Quechua, dans la partie orientale des Andes. Le sel a eu un rôle historique important. Il était au départ exploité par les indiens muiscas, utilisé comme monnaie d'échange et denrée rare (racine "sal" qui veut dire sel en espagnol, de salaire).
 
 Nous visiterons l'ancienne mines de sel de Nemocon, dont les techniques d'extraction ont été améliorées par Humbolt (naturaliste, géographe et explorateur Allemand).
@@ -24,3 +25,4 @@ On peut visiter à quelques kilomètres de là, une autre mine de sel, celle de 
 &nbsp;
 
 &nbsp;
+

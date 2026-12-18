@@ -3,6 +3,7 @@ title: "Guateque, Boyacá"
 date: 2017-12-07
 ---
 
+
 Je vous avais dit que les Colombiens étaient adorables. Difficile de ne pas s'entendre avec doña Lilia et Dora, deux sœurs qui nous louent l'appartement proche de chez Josafat. Toutes deux ont grandi à Guateque où réside encore leur maman et une autre partie de la famille. Voyant notre intérêt pour le milieu rural, Lilia nous invite donc à la finca, à 4 km de Guateque! Vous imaginez notre joie...
 
 📍 <a href="https://www.google.com/maps/search/?api=1&query=Guateque%2C%20Boyac%C3%A1" target="_blank" rel="noopener">Google Maps</a>

@@ -3,6 +3,7 @@ title: "Tula"
 date: 2017-11-06
 ---
 
+
 Venir au Mexique et voir la famille implique une bonne dose de déplacements et d'adaptation aux rythmes de vie des uns et des autres. Nous avons décidés de programmer un petit week-end dans une gite pour rassembler le plus de monde possible et passer du bon temps ensemble. C'est dans le cadre de l'hacienda "Los Alamos", près de Tula, à 1h30 de route de Mexico que nous avons porté notre choix. Et quel cadre: une ferme de 40 ha, en pleine nature, dans un décors de collines, d'une végétation buissonnante et de cactus. Au milieu de la ferme coule un vieux canal d'irrigation qui sert à arroser quelques hectares de maïs et de luzerne. Nous aurons eu l'espace d'un WE, comme uniques voisins, une cinquantaine de chèvres et de moutons ainsi que des petits cochons noirs pour le grand plaisir d'Itzayana et des adultes.
 
 

@@ -3,6 +3,7 @@ title: "Paramos de Chingaza"
 date: 2017-12-18
 ---
 
+
 Nous arrivons de bon matin au lieu de rendez-vous du groupe pour partir en excursions avec les amis d'<a href="https://www.facebook.com/ecohillers/">EcoHills</a> au Paramo de Chingaza. Il fait un peu froid et nous nous réveillons avec un "<i>tinto</i>" (café), une "<i>aromatica</i>" et une part de gâteau acheté devant le minibus, sur le stand d'une commerçante bien afféré. Les Colombien se lèvent tôt, il fait jour à 5h45 en ce moment.
 
 Après une bonne attende des retardataires qui auront oublié le réveil, nous partons. Le Páramos de Chingaza se trouve assez proche à vol d'oiseau de Bogota, mais la route est montagneuse et il faut plus ou moins 4 heures pour y accéder. Nous passons d'abord le col du <em>Bosque del Encenillo</em> vers <em>La Calera </em>(venant de <em>cal</em><em> </em>ou chaux en espagnol) emprunté par une foule de cycliste amateurs de Bogota (c'est le sport national).
@@ -42,14 +43,23 @@ Foto de <a href="https://www.facebook.com/camilocalzadaphoto/photos/pcb.8698044
 <img src="https://scontent-cdg2-1.xx.fbcdn.net/v/t1.0-9/25446403_869803319863787_5142940138286379435_n.jpg?_nc_cat=0&amp;oh=d903be176df77b851952221464717d09&amp;oe=5B37B8FF" alt="La imagen puede contener: 13 personas, personas sonriendo, personas de pie, nube, cielo, exterior y naturaleza" />
 
 Quelques données:
+
 <ul>
+
 	<li>Altura páramo: 3200 metros</li>
+
 	<li>Indígènes de la zone: les miscas</li>
+
 	<li>Río chuza, embalse chuza</li>
+
 	<li>Comunidad: Monteredondo</li>
+
 	<li>Nom du chemin: Suasie (soleil et eau)</li>
+
 	<li><a href="https://www.facebook.com/ecohillers/">EcoHills</a>: pour plus d'informations sur les tours</li>
+
 </ul>
+
 Les photos :
 
 
@@ -57,3 +67,4 @@ Les photos :
 &nbsp;
 
 &nbsp;
+
