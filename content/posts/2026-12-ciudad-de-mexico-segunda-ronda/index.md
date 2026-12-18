@@ -8,7 +8,7 @@ lieux:
 ---
 
 De retour de Mineral el Chico chez la tia Berta mercredi, nous profiterons d'un agréable après-midi ensoleillé pour visiter avec le cousin Eric. Je l'ai connu il y a 17 ans il avait 5 ans... ça ne rajeunit pas. Maintenant il nous guide et prends soin de nous.
-Il a rapidement laissé les étude pour être operteur téléphérique pour une entreprise américaine. L'emploi est dur et il fait une pose en se demandant s'il va lancer un petit commerce de tshirt serigraphiés.
+Il a rapidement laissé les étude pour être opérateur téléphérique pour une entreprise américaine. L'emploi est dur et il fait une pose en se demandant s'il va lancer un petit commerce de tshirt serigraphiés.
 
 
 <figure><img src="photo-1.jpg" alt="Sur la route entre Pachuca et CDMX"><figcaption>Sur la route entre Pachuca et CDMX</figcaption></figure>
@@ -24,7 +24,7 @@ Visite du musée d'art moderne:
 On aura la chance de voir différentes oeuvres importantes comme les 2 Fridas, très connu, ou la gallerie de Remedios Varos, Siqueiros, Orozco ou Diego Rivera entre autres. Le musée en lui-même est de forme organique et intégré à la nature environnante du parc de Chapultepec.
 
 
-![](photo-6.jpg)
+<figure><img src="photo-6.jpg" alt="Siqueiros"><figcaption>Siqueiros</figcaption></figure>
 
 ![](photo-7.jpg)
 
@@ -33,9 +33,9 @@ Visite du musée d'art populaire du centre historique :
 Un musée très complet où de nombreuses oeuvres actuelles de l'art mexican traditionnel et artisanal sont représentés avec plein de variations et d'œuvres assez singulières : arboles de vida, alebrijes, huipiles et autres textiles traditionnels...
 
 
-<figure><img src="photo-9.jpg" alt="Magnifique &quot;bocho&quot; ou coccinelle en perles à la façon des Huitcholes"><figcaption>Magnifique &quot;bocho&quot; ou coccinelle en perles à la façon des Huitcholes</figcaption></figure>
+<figure><img src="photo-9.jpg" alt="Magnifique 'bocho' ou coccinelle en perles à la façon des Huitcholes"><figcaption>Magnifique 'bocho' ou coccinelle en perles à la façon des Huitcholes</figcaption></figure>
 
-![](photo-10.jpg)
+<figure><img src="photo-10.jpg" alt="Le bocho"><figcaption>Le bocho</figcaption></figure>
 
 <figure><img src="photo-11.jpg" alt="Arbol de vida"><figcaption>Arbol de vida</figcaption></figure>
 
@@ -44,14 +44,17 @@ Un musée très complet où de nombreuses oeuvres actuelles de l'art mexican tra
 <figure><img src="photo-13.jpg" alt="Sculpture en bois"><figcaption>Sculpture en bois</figcaption></figure>
 
 <figure><img src="photo-14.jpg" alt="Nopales"><figcaption>Nopales</figcaption></figure>
-La taqueria:
+La taqueria :
 Impossible de passer à côté des classiques tacos al pastor ou de arachera remplis de coriandre, oignons et sauces pimentées.
 
 
 ![](photo-15.jpg)
 Les rues de coyoacan :
-C'est toujours un plaisir de marcher dans les rues colorées, avec un climat ensoleillé, une température parfaite (25 degrés). Une peinture murale nous rappelle de grandes vérités de notre monde moderne et le cancer de la richesse et de l'avarice.
+C'est toujours un plaisir de marcher dans les rues colorées, avec un climat ensoleillé, une température parfaite (25 degrés). 
+Une peinture murale nous rappelle de grandes vérités de notre monde moderne et le cancer de la richesse et de l'avarice.
 
+
+![](photo-20.jpg)
 
 ![](photo-16.jpg)
 
@@ -60,8 +63,6 @@ C'est toujours un plaisir de marcher dans les rues colorées, avec un climat ens
 ![](photo-18.jpg)
 
 ![](photo-19.jpg)
-
-![](photo-20.jpg)
 
 ![](photo-21.jpg)
 
@@ -80,8 +81,9 @@ Calle Presidente Venustiano Carranza 138, Coyoacán, Mexico City
 ![](photo-25.jpg)
 
 ![](photo-26.jpg)
-Boutique de groupes d'artisans de Chiapas (Yolotl) et Tabasco:
-Une excellente rencontre avec les 2 filles qui tiennent ce magasin. Une des deux propose les produit d'un groupe d'une cinquantaine de femmes qui tissent et bordent de magnifiques vêtements. Chouette de voir ce type d'initiative vivre en plein centre de la grande capitale.
+Boutique de groupes d'artisans de Chiapas (Yolotl) et Tabasco :
+Une excellente rencontre avec les 2 filles qui tiennent ce magasin. 
+Yolotl propose les produit d'un groupe d'une cinquantaine de femmes qui tissent et bordent de magnifiques vêtements. Chouette de voir ce type d'initiative vivre en plein centre de la grande capitale.
 
 Alameda, Calle Dr Mora 9, Colonia Centro, Cuahautemoc, Ciudad de Mexico
 
