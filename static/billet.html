@@ -356,7 +356,7 @@ function buildBody(){
   CUR.blocks.forEach(function(b){
     if (b.type === "text"){
       var txt = (b.text || "").trim();
-      if (txt) md += txt + "\n";
+      if (txt) md += txt + "\n\n";
     } else if (b.src || b.data) {
       md += photoMd(b.src, b.caption);
     }
@@ -440,7 +440,9 @@ function bodyToBlocks(body){
     }
     var md = p.match(/^!\[[^\]]*\]\(([^)]+)\)$/);
     if (md){ blocks.push({ type:"img", src: md[1], data: null, caption: "" }); return; }
-    blocks.push({ type:"text", text: p });
+    p.split(/\n\s*\n/).forEach(function(par){
+      if (par.trim()) blocks.push({ type:"text", text: par });
+    });
   });
   return blocks;
 }

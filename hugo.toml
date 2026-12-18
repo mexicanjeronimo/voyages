@@ -5,6 +5,7 @@ disableKinds = ["taxonomy", "term"]
 
 [markup.goldmark.renderer]
   unsafe = true
+  hardWraps = true
 
 [params]
   description = "Carnet de voyage — nouvelles et photos depuis la route par Jero, Wen & Itza"

@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}">
+<meta property="og:type" content="article">
+<meta property="og:description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
 <style>
   :root { --accent:#c2571a; --ink:#222; --muted:#888; }
   * { box-sizing:border-box; }
@@ -31,6 +35,7 @@
   figcaption { color:var(--muted); font-size:.85rem; margin-top:.3rem; }
   footer.site { border-top:1px solid #ddd; margin-top:3rem; padding-top:.8rem;
                 color:var(--muted); font-size:.85rem; }
+  footer.site a { color:var(--accent); font-weight:600; }
 </style>
 </head>
 <body>
@@ -41,6 +46,6 @@
 
 {{ block "main" . }}{{ end }}
 
-<footer class="site">Carnet de voyage — publié depuis la route.</footer>
+<footer class="site">Carnet de voyage — publié depuis la route. — <a href="{{ (site.GetPage "/posts").RelPermalink }}">Tous les voyages, année par année</a></footer>
 </body>
 </html>
