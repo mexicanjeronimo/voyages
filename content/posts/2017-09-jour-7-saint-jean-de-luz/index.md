@@ -3,6 +3,7 @@ title: "Jour 7 Saint Jean de Luz - Vélodyssée"
 date: 2017-09-05
 ---
 
+
 Crevé, c'est le mot pour cette journée aux multiples crevaisons, avec des lots de déchargements, chargements... Et pourtant, j'avais justement changé mon pneu arrière par un modèle anticrevaisons. Comme quoi ils ne se valent pas tous.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1049656986.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1049656986.jpg" alt="" class="wp-image-433 alignnone size-full" width="3000" height="2250"></a>
@@ -26,3 +27,4 @@ J'ai aussi pu acheter un réchaud et troquer mon inutile réchaud à bois (pas s
 J'ai fini, sur les rotules dans un petit camping qui se sera avéré pas cher malgré ses étoiles qui m'ont fait peur (au portefeuille), à 10€, tarif pratiqué par plusieurs camping sur la vélodyssée.
 
 J'aurais parcourus 55 km en 4h30 cette journée ci.
+

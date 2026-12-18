@@ -3,6 +3,7 @@ title: "Campeche &amp; Edzna"
 date: 2017-10-08
 ---
 
+
 Nous quittons Palenque pour nous rendre à Campeche dans le golfe du Mexique. Un gros orage obscursi le ciel un peu avant notre arrivée, et disparait aussi vite pour laisser la place au ciel bleu.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171007_105519575-11618027.jpg"><img class="wp-image-921 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171007_105519575-11618027.jpg" alt="" width="1500" height="2000" /></a>
@@ -50,3 +51,4 @@ Edzna pourrait entre autre vouloir dire, en Maya-Yucateco, "casa de los Itzaes",
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img-20171010-wa0000-1477208317.jpg"><img class="wp-image-915 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img-20171010-wa0000-1477208317.jpg" alt="" width="1024" height="768" /></a>
 
 L'après midi nous rencontrerons Alfredo, ami, ex-maître de stage et collègue, que je connais depuis maintenant 15 ans. Nous irons manger chez des amis de sa copine, Sylvia. Sylvia travaille dans le domaine du tourisme rural et nous verrons entre autre un couple Mexicain Allemand, lui fait un doctorat en questions forestière et elle de la recherche sur les maladies de la faune sauvage au Colegio de la Frontera Sur (Ecosur).
+

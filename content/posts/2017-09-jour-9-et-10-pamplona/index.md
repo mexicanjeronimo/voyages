@@ -3,6 +3,7 @@ title: "Jour 10 et 11 Pamplona"
 date: 2017-09-08
 ---
 
+
 Une petite pose ne fait pas de mal, on n'est pas des machines. J'ai troqué donc mon fidèle vélo pour ma paire de jambe pour parcourir Pampelune. J'aurai quand même fait 30 km dans la ville avec ma biciclette, arpentant les pistes le long de la rivière Arga et ses jardins maraîcher, source de nourriture historique pour la ville de Pampelune.
 
 J'ai notamment été voir la casa Gurbindo, maison de l'agriculture, mais personne pour me recevoir, j'ai été jeté dehors comme un malpropre alors que la thématique m'interaissait. Manque de personnel disponible apparemment. l'Espagne à ses ritmes et ses imprécisions qui me rappellent le Mexique. À priori, la région présente une agriculture diversifiée, avec la montagne au nord (les Pyrénées) et dans le reste de la région principalement de la sylviculture et de l'élevage, des vignes, des céréales, de l'arboriculture et du maraîchage ( piments, tomates à anciennes...). D'ailleurs, ici les tomates, c'est comme la pomme de terre dans le nord, elle pousse en champs entiers, en pleine terre et sans tuteurs, elle rampe donc au sol.
@@ -44,3 +45,4 @@ Les tomates en pleine terre.
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1126765829.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1126765829.jpg" alt="" class="wp-image-497 alignnone size-full" width="2000" height="1500"></a>
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-448797363.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-448797363.jpg" alt="" class="wp-image-493 alignnone size-full" width="2000" height="1500"></a>
+

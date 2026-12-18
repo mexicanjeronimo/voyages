@@ -3,6 +3,7 @@ title: "Palenque - Agua Azul Et Misol-Ha"
 date: 2017-10-07
 ---
 
+
 Entre San Christobal et Palenque la route traversé plusieurs villages zapatiste. Nous nous ferons d'ailleurs arrêter sur la route pour coopérer (avec 100 pesos par véhicule) pour un problème d'injustice sociale entre village et autorités gouvernementale. Le chauffeur tranquille gère la situation avec sourire et blagues. Les Mexicains savent y faire avec les situations qui sortent de l'ordinaire...
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171004_074154443-1738914802.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171004_074154443-1738914802.jpg" alt="" class="wp-image-870 alignnone size-full" width="2000" height="1500"></a>
@@ -76,3 +77,4 @@ Lors de l'excursion dans la jungle on verra
 - des plantes fleurs Bec de Toucan
 
 - les fourmis "arrieras" qui coupent et transportent des feuilles sur des centaines de mètres pour en faire des champignons dans leurs fourmilières.
+

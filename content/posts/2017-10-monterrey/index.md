@@ -3,6 +3,7 @@ title: "Monterrey"
 date: 2017-10-27
 ---
 
+
 Après le sud, nous voilà dans le nord du Mexique, proche de la frontière des États-Unis, à seulement 2 heures de route. Bien que tenté d'y aller, la route étant mal fréquentée, nous ne nous y risquerons pas.
 
 <img class="alignnone size-full wp-image-1413" src="capture.jpg" alt="Capture" width="797" height="605" />

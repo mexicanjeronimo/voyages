@@ -3,6 +3,7 @@ title: "Ma monture"
 date: 2017-09-08
 ---
 
+
 Allez un petit mot sur mon vélo.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-741974969.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-741974969.jpg" alt="" class="wp-image-485 alignnone size-full" width="3000" height="2250"></a>
@@ -30,3 +31,4 @@ La selle en cuir et les cuissards de vélo sont aussi très bons. Le cuir prend 
 Une bonne pompe est indispensable pour bien monter en pression, avec le poids, il faut monter à 3 - 4 bars pour ne pas trop s'épuiser.
 
 Et bien sur l'eau, je charge toujours 2,5 litres par jour pour ne pas rester en rade.
+

@@ -3,6 +3,7 @@ title: "Jour 8 Sanesteban - Via verde"
 date: 2017-09-06
 ---
 
+
 España! Une belle journée de vélo et de belles surprises aujourd'hui. 30 km de route côtière puis 45 km dans les terres sur un chemin de graviers, une ancienne voie ferrée pour les mines, le long de la rivière Bidasoa. On est dans le pays basque !
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1316674034.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1316674034.jpg" alt="" class="wp-image-440 alignnone size-full" width="3000" height="2250"></a>
@@ -34,3 +35,4 @@ J'ai ensuite remonté la rivière Bidasoa, depuis son embouchure sur la mer entr
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-769614396.png"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-769614396.png" alt="" class="wp-image-454 alignnone size-full" width="720" height="1280"></a>
 
 J'aurai parcourus ce jour 77 km à 15 km/h.
+

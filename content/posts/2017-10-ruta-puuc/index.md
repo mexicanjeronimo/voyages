@@ -4,6 +4,7 @@ date: 2017-10-10
 cover: photo-4.jpg
 ---
 
+
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/downloadfile-1550777867.jpg"><img class="wp-image-939 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/downloadfile-1550777867.jpg" alt="" width="470" height="614" /></a>
 
 Pedro et son taxi, celui aux avocats de la veille, nous aura fait tomber sous son charme. Pour quelques centaines de pesos nous l'embaucherons pour la journée pour nous conduire sur les sites archéologiques peu fréquentés en cette saison de Uxmal, Kabah et Loltum. C'est un taxi Zuru de 17 ans avec plus de 500 000 km au compteur, moteur essence d'origine mais bien entretenu.
@@ -55,3 +56,4 @@ Une arche maya
 Les journées sont chargées pour mes deux princesses
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_134809203-1771933547.jpg"><img class="wp-image-948 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_134809203-1771933547.jpg" alt="" width="1500" height="2000" /></a>
+

@@ -3,6 +3,7 @@ title: "Merida"
 date: 2017-10-09
 ---
 
+
 Mérida, ville blanche, compte 800 000 habitants, capitale du Yucatan. Elle est classée au Patrimoine Mondiale de l'humanité, du fait de son offre culturelle coloniale et maya.
 
 <img class="alignnone size-full wp-image-1252" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8740.jpg" alt="IMGP8740.jpg" width="3264" height="4928" />
@@ -44,3 +45,4 @@ Nous échapperont au petit écran pour aller voir les danses traditionnelles, fu
 <img class="alignnone size-full wp-image-1251" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8726.jpg" alt="IMGP8726.jpg" width="3264" height="4928" />
 
 Plus de photos <a href="https://photos.app.goo.gl/wZsME5RfxWaFlMkI3" target="_blank" rel="noopener">ici</a>
+

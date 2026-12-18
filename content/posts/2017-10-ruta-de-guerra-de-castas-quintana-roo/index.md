@@ -3,6 +3,7 @@ title: "Ruta de guerra de castas, Quintana Roo"
 date: 2017-10-11
 ---
 
+
 Nous continuerons notre périple depuis Mani vers José Maria Morelos sur la route du chicle, la gomme qui était extraite du chicozapote. A José Maria Morelos nous seront accueillis par Alfredo, mon ami Mexicain de longue date (maitre de stage puis amis et collègue) et Silvia sa copine qui travaille à l'université interculturelle en tourisme rural.
 
 Nous aurons la chance de partager une journée ensemble pour connaitre la route de la <a href="https://fr.wikipedia.org/wiki/Guerre_des_castes">guerre des castes</a>, la rébellion des mayas contre le joug espagnol qui commença en 1846 et termina formellement en 1902.
@@ -140,3 +141,4 @@ Les moto taxi attendent les fidèles
 &nbsp;
 
 &nbsp;
+

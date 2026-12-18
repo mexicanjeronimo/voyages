@@ -3,6 +3,7 @@ title: "Oxcutzcab et Maní, Yucatán"
 date: 2017-10-10
 ---
 
+
 Après les villes coloniales, nous inversons la vapeur pour connaître les petits villages du Yucatan, attirés notamment par l'école d'agroécologie U YITS KA'AN de Maní.
 
 Nous visitons sur la route Oxcutzcab et son marché où se concentre toute la diversité de fruits, légumes et herbes diverses de la région. C'est la période de récolte des avocats, énormes de près de 700 g chacuns, et des agrumes (limes, oranges et citrons). Nous mangerons un délicieux Poc Chuck, plat traditionnel de porc cuit à la braise accompagné de salade et d'avocat, dans le fameux restaurant "Principe Tutul-Xiu".
@@ -68,3 +69,4 @@ Eduardo Galeano, fameux écrivain latino qui a notamment écrit le livre "las ve
 Pour les hispano je vous laisse cette présentation du centre:
 
 https://youtu.be/1i9mkonjRBU
+
