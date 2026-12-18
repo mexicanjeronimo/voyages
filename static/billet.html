@@ -19,16 +19,16 @@
   input[type=text], input[type=date], textarea, select {
     width:100%; padding:.6rem; border:1px solid #ccc; border-radius:8px;
     font-size:1rem; font-family:inherit; background:#fff; }
-  textarea { min-height:8rem; resize:vertical; }
+  textarea { min-height:5rem; resize:vertical; }
   button { background:var(--accent); color:#fff; border:0; border-radius:10px;
            padding:.75rem 1.2rem; font-size:1rem; margin-top:1rem; cursor:pointer; }
   button.secondary { background:#fff; color:var(--accent); border:2px solid var(--accent); padding:.6rem 1rem; }
   button.mini { background:#eee; color:var(--ink); border:0; border-radius:6px;
-               padding:.3rem .55rem; font-size:.9rem; margin:0; }
+               padding:.3rem .55rem; font-size:.9rem; margin:.2rem .2rem 0 0; }
   button:disabled { background:#bbb; cursor:default; }
   .hint { font-size:.8rem; color:var(--muted); margin-top:.3rem; }
-  #log, #elog { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; }
-  #log .ok, #elog .ok { color:var(--ok); } #log .err, #elog .err { color:var(--err); }
+  #log { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; }
+  #log .ok { color:var(--ok); } #log .err { color:var(--err); }
   details { margin-top:1.2rem; background:#fff; border:1px solid #eee; border-radius:8px; padding:.6rem .9rem; }
   summary { cursor:pointer; font-weight:600; }
   #settings input { width:100%; padding:.5rem; margin:.3rem 0; border:1px solid #ccc; border-radius:8px; }
@@ -41,14 +41,16 @@
   .blk.warn { border:2px solid var(--err); }
   .warnmsg { color:var(--err); font-size:.85rem; margin:.3rem 0; }
   select.fix { width:auto; max-width:12rem; }
+  .newbadge { display:inline-block; background:var(--ok); color:#fff; font-size:.7rem;
+              border-radius:6px; padding:.1rem .4rem; margin-bottom:.3rem; }
 </style>
 </head>
 <body>
 <h1>Carnet de voyage <span>· billet</span></h1>
 
 <div class="tabs">
-  <button class="tab active" id="tab-new" onclick="showTab('new')">➕ Nouveau billet</button>
-  <button class="tab" id="tab-edit" onclick="showTab('edit')">✏️ Modifier un billet</button>
+  <button class="tab active" id="tab-new" onclick="setMode('new')">➕ Nouveau billet</button>
+  <button class="tab" id="tab-edit" onclick="setMode('edit')">✏️ Modifier un billet</button>
 </div>
 
 <div id="settings-box">
@@ -65,78 +67,66 @@
   </details>
 </div>
 
-<!-- ==================== NOUVEAU BILLET ==================== -->
-<section id="pane-new">
-<label>Titre du billet</label>
-<input type="text" id="title" placeholder="Oaxaca, première semaine">
-<label>Date</label>
-<input type="date" id="date">
-<label>Texte (facultatif, vous pouvez juste envoyer des photos)</label>
-<textarea id="body" placeholder="Aujourd'hui, marché de Tlacolula…"></textarea>
-<label>Photos (choisies dans votre galerie)</label>
-<input type="file" id="files" accept="image/*" multiple>
-<p class="hint">Redimensionnées automatiquement à 1920 px (~400 Ko) avant l'envoi.
-Utilisez ↑ ↓ sous chaque photo pour choisir l'ordre dans l'article, et la légende si vous voulez.</p>
-<div id="thumbs"></div>
-
-<button id="publish" onclick="publish()">Publier</button>
-<p class="hint">Republier : gardez exactement le même titre et la même date, l'article existant sera remplacé.</p>
-<div id="log"></div>
-<div id="result"></div>
+<section id="pick-row" hidden>
+  <label>Article à modifier</label>
+  <select id="article"><option value="">— choisissez un article —</option></select>
+  <button class="secondary" onclick="loadArticle()">Ouvrir cet article</button>
 </section>
 
-<!-- ==================== MODIFIER ==================== -->
-<section id="pane-edit" hidden>
-<label>Article à modifier</label>
-<select id="article"><option value="">— choisissez un article —</option></select>
-<button class="secondary" onclick="loadArticle()">Ouvrir cet article</button>
-
-<div id="editor" hidden>
-  <label>Titre</label>
-  <input type="text" id="etitle">
+<section id="editor">
+  <label>Titre du billet</label>
+  <input type="text" id="title" placeholder="Oaxaca, première semaine">
   <label>Date</label>
-  <input type="date" id="edate">
+  <input type="date" id="date">
 
-  <label>Contenu (bloc par bloc)</label>
+  <label>Contenu : une succession de blocs de texte et de photos, dans l'ordre choisi</label>
   <div id="blocks"></div>
-  <div>
-    <button class="secondary" onclick="document.getElementById('efiles').click()">+ Ajouter une photo</button>
-    <input type="file" id="efiles" accept="image/*" multiple hidden>
+  <div class="tools">
+    <button class="secondary" onclick="addTextBlock()">+ Texte</button>
+    <button class="secondary" onclick="document.getElementById('pfiles').click()">+ Photo</button>
+    <input type="file" id="pfiles" accept="image/*" multiple hidden>
   </div>
+  <p class="hint">Utilisez ↑ ↓ pour déplacer un bloc, ✖ pour le supprimer.
+Les photos sont redimensionnées à 1920 px avant l'envoi.</p>
 
-  <button id="esave" onclick="saveArticle()">Enregistrer les modifications</button>
+  <button id="save" onclick="save()">Publier</button>
+  <p class="hint" id="repub-hint"></p>
 
-  <details id="rawbox">
+  <details id="rawbox" hidden>
     <summary>Mode texte brut (avancé)</summary>
-    <p class="hint">Le texte complet de l'article, tel quel. Enregistrer ici remplace tout le contenu.</p>
+    <p class="hint">Le contenu complet de l'article, tel quel. Enregistrer ici remplace tout.</p>
     <textarea id="raw" style="min-height:16rem"></textarea>
     <button class="secondary" onclick="saveRaw()">Enregistrer tel quel</button>
   </details>
-</div>
-
-<div id="elog"></div>
-<div id="eresult"></div>
 </section>
+
+<div id="log"></div>
+<div id="result"></div>
 
 <script>
 "use strict";
 var $ = function(id){ return document.getElementById(id); };
-var PHOTOS = [];      /* onglet Nouveau : photos du billet */
-var CUR = { folder:null, fm:"", blocks:[], files:[], title:"", date:"" };
+var MODE = "new";   /* "new" ou "edit" */
+var CUR = { folder:null, fm:"", blocks:[], files:[] };
+
+window.addEventListener("error", function(e){
+  log("Erreur du script : " + e.message, "err");
+});
 
 function log(msg, cls){
   var d = document.createElement("div");
   d.textContent = msg;
   if (cls) d.className = cls;
-  $("elog").appendChild(d);
-}
-function nlog(msg, cls){
-  var d = document.createElement("div");
-  d.textContent = msg;
-  if (cls) d.className = cls;
   $("log").appendChild(d);
 }
-
+function S(){
+  var s = localStorage.getItem("blog-settings");
+  return s ? JSON.parse(s) : null;
+}
+function siteBase(){
+  var s = S();
+  return "https://" + s.user + ".github.io/" + s.repo + "/";
+}
 function loadSettings(){
   var s = localStorage.getItem("blog-settings");
   if (s) { s = JSON.parse(s); $("user").value = s.user || ""; $("repo").value = s.repo || ""; $("token").value = s.token || ""; }
@@ -147,24 +137,35 @@ function saveSettings(){
     user: $("user").value.trim(), repo: $("repo").value.trim(), token: $("token").value.trim()
   }));
   $("settings").open = false;
-  nlog("Réglages enregistrés sur ce téléphone.", "ok");
   log("Réglages enregistrés sur ce téléphone.", "ok");
 }
-function S(){
-  var s = localStorage.getItem("blog-settings");
-  return s ? JSON.parse(s) : null;
-}
-function siteBase(){
+function haveSettings(){
   var s = S();
-  return "https://" + s.user + ".github.io/" + s.repo + "/";
+  return !!(s && s.user && s.repo && s.token);
 }
 
-function showTab(t){
-  $("tab-new").classList.toggle("active", t === "new");
-  $("tab-edit").classList.toggle("active", t === "edit");
-  $("pane-new").hidden = (t !== "new");
-  $("pane-edit").hidden = (t !== "edit");
-  if (t === "edit" && $("article").options.length <= 1) listArticles();
+/* ---------- Onglets ---------- */
+function setMode(m){
+  MODE = m;
+  $("tab-new").classList.toggle("active", m === "new");
+  $("tab-edit").classList.toggle("active", m === "edit");
+  $("pick-row").hidden = (m !== "edit");
+  $("rawbox").hidden = (m !== "edit");
+  $("save").textContent = (m === "new") ? "Publier" : "Enregistrer les modifications";
+  $("repub-hint").textContent = (m === "new")
+    ? "Republier le même billet : gardez exactement le même titre et la même date, l'article sera remplacé."
+    : "";
+  $("log").innerHTML = ""; $("result").innerHTML = "";
+  if (m === "new"){
+    CUR = { folder:null, fm:"", blocks:[], files:[] };
+    $("title").value = ""; $("date").value = new Date().toISOString().slice(0,10);
+    CUR.blocks = [{ type:"text", text:"" }];
+    renderBlocks();
+  } else {
+    CUR = { folder:null, fm:"", blocks:[], files:[] };
+    renderBlocks();
+    if ($("article").options.length <= 1) listArticles();
+  }
 }
 
 /* ---------- API GitHub ---------- */
@@ -177,7 +178,6 @@ function apiGet(path){
     return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
   });
 }
-/* Envoi d'un fichier ; si le fichier existe déjà, on récupère son "sha" pour le remplacer */
 function put(path, content, msg, isBase64){
   var s = S();
   return apiGet(path).then(function(j){ return j.sha; }, function(){ return null; })
@@ -195,7 +195,7 @@ function put(path, content, msg, isBase64){
   });
 }
 
-/* ---------- Redimensionnement photo ---------- */
+/* ---------- Photos ---------- */
 function resize(file){
   return new Promise(function(resolve, reject){
     var img = new Image();
@@ -215,51 +215,29 @@ function resize(file){
 }
 function dataUrlToBase64(d){ return d.split(",")[1]; }
 
-/* ---------- NOUVEAU BILLET ---------- */
-function slug(){
-  var t = $("title").value.trim();
-  t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-         .replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase();
-  if (!t) t = "billet";
-  return $("date").value.slice(0,7) + "-" + t;
-}
-
-$("files").addEventListener("change", function(){
+$("pfiles").addEventListener("change", function(){
   var list = Array.prototype.slice.call(this.files);
-  $("thumbs").innerHTML = "";
-  PHOTOS = [];
+  this.value = "";
   var chain = Promise.resolve();
   list.forEach(function(f){
     chain = chain.then(function(){
       return resize(f).then(function(d){
-        PHOTOS.push({ data: d, caption: "" });
-        renderNewThumbs();
+        CUR.blocks.push({ type:"img", data: d, src: null, caption: "" });
+        renderBlocks();
       });
     });
   });
-  chain.then(function(){ nlog(list.length + " photo(s) prête(s).", "ok"); });
+  chain.then(function(){ log(list.length + " photo(s) ajoutée(s) à la fin. Déplacez-les avec ↑ ↓.", "ok"); });
+  chain.catch(function(e){ log("ÉCHEC : " + e.message, "err"); });
 });
 
-function renderNewThumbs(){
-  var c = $("thumbs");
-  c.innerHTML = "";
-  PHOTOS.forEach(function(p, i){
-    var div = document.createElement("div");
-    div.className = "blk";
-    var img = document.createElement("img");
-    img.src = p.data;
-    var cap = document.createElement("input");
-    cap.type = "text"; cap.placeholder = "Légende (facultative)…"; cap.value = p.caption;
-    cap.oninput = function(){ PHOTOS[i].caption = this.value; };
-    var tools = document.createElement("div");
-    tools.className = "tools";
-    var up = mkMini("↑", function(){ move(PHOTOS, i, i-1); renderNewThumbs(); });
-    var down = mkMini("↓", function(){ move(PHOTOS, i, i+1); renderNewThumbs(); });
-    var del = mkMini("✖", function(){ PHOTOS.splice(i,1); renderNewThumbs(); });
-    tools.appendChild(up); tools.appendChild(down); tools.appendChild(del);
-    div.appendChild(img); div.appendChild(cap); div.appendChild(tools);
-    c.appendChild(div);
-  });
+/* ---------- Blocs ---------- */
+function addTextBlock(){
+  CUR.blocks.push({ type:"text", text:"" });
+  renderBlocks();
+  var c = $("blocks");
+  var last = c.children[c.children.length - 1];
+  if (last) last.querySelector("textarea").focus();
 }
 function move(arr, a, b){
   if (b < 0 || b >= arr.length) return;
@@ -270,185 +248,87 @@ function mkMini(txt, fn){
   b.className = "mini"; b.textContent = txt; b.onclick = fn;
   return b;
 }
-
+function imgPreview(b){
+  if (b.data) return b.data;
+  if (/^https?:/.test(b.src)) return b.src;
+  return siteBase() + "posts/" + CUR.folder + "/" + b.src;
+}
 function escCap(c){
   return c.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
-function photoMd(name, caption){
-  var c = (caption || "").trim();
-  if (c) return "\n<figure><img src=\"" + name + "\" alt=\"" + escCap(c) + "\"><figcaption>" + escCap(c) + "</figcaption></figure>\n";
-  return "\n![](" + name + ")\n";
-}
-
-function publish(){
-  $("log").innerHTML = ""; $("result").innerHTML = ""; $("publish").disabled = true;
-  var s = S();
-  if (!s || !s.user || !s.repo || !s.token){ nlog("Complétez les réglages d'abord.", "err"); $("publish").disabled = false; return; }
-  if (!$("title").value.trim()){ nlog("Donnez un titre à votre billet.", "err"); $("publish").disabled = false; return; }
-
-  var folder = "content/posts/" + slug();
-  var done = 0;
-  var chain = Promise.resolve();
-  PHOTOS.forEach(function(p, i){
-    var name = "photo-" + (i+1) + ".jpg";
-    chain = chain.then(function(){
-      return put(folder + "/" + name, dataUrlToBase64(p.data), "Photo " + name, true)
-        .then(function(){ done++; nlog("Photo " + done + "/" + PHOTOS.length + " envoyée.", "ok"); });
-    });
-  });
-
-  chain.then(function(){
-    var md = "---\ntitle: \"" + $("title").value.trim().replace(/"/g, '\\"') + "\"\n" +
-             "date: " + $("date").value + "\n" +
-             "---\n\n" + ($("body").value.trim() || "") + "\n";
-    PHOTOS.forEach(function(p, i){ md += photoMd("photo-" + (i+1) + ".jpg", p.caption); });
-    return put(folder + "/index.md", md, "Billet : " + $("title").value.trim())
-      .then(function(){
-        nlog("Billet publié ! Le site se met à jour dans 1-2 minutes.", "ok");
-        $("result").innerHTML = '<div class="done">Publié ✔<br>' +
-          '<a href="' + siteBase() + '">Voir le blog</a> — ' +
-          '<a href="' + siteBase() + 'posts/' + slug() + '/">Voir cet article</a></div>';
-        $("title").value = ""; $("body").value = ""; $("files").value = "";
-        PHOTOS = []; $("thumbs").innerHTML = "";
-      });
-  }).catch(function(e){
-    nlog("ÉCHEC : " + e.message, "err");
-  }).finally(function(){
-    $("publish").disabled = false;
-  });
-}
-
-/* ---------- MODIFIER ---------- */
-function listArticles(){
-  $("elog").innerHTML = "";
-  apiGet("content/posts").then(function(list){
-    var sel = $("article");
-    sel.innerHTML = "";
-    var names = list.map(function(e){ return e.name; }).sort().reverse();
-    names.forEach(function(n){
-      var o = document.createElement("option");
-      o.value = n; o.textContent = n;
-      sel.appendChild(o);
-    });
-  }).catch(function(e){ log("Impossible de lister les articles : " + e.message, "err"); });
-}
-
-function loadArticle(){
-  $("elog").innerHTML = ""; $("eresult").innerHTML = "";
-  CUR.folder = $("article").value;
-  if (!CUR.folder){ log("Choisissez d'abord un article dans la liste.", "err"); return; }
-  Promise.all([
-    apiGet("content/posts/" + CUR.folder + "/index.md").then(function(j){
-      return fetch(j.download_url || (j.url + "?ref=main"), { headers: { "Accept": "application/vnd.github.raw" } })
-        .then(function(r){ return r.text(); })
-        .catch(function(){ return decodeURIComponent(escape(atob(j.content))); });
-    }),
-    apiGet("content/posts/" + CUR.folder).then(function(list){
-      return list.map(function(e){ return e.name; }).filter(function(n){ return n !== "index.md"; });
-    })
-  ]).then(function(res){
-    parseArticle(res[0]);
-    CUR.files = res[1];
-    $("etitle").value = CUR.title;
-    $("edate").value = CUR.date;
-    $("editor").hidden = false;
-    renderBlocks();
-    log("Article chargé : " + CUR.blocks.length + " bloc(s). " + CUR.files.length + " fichier(s) photo dans le dossier.", "ok");
-  }).catch(function(e){ log("ÉCHEC du chargement : " + e.message, "err"); });
-}
-
-function parseArticle(text){
-  var m = text.match(/^---\n([\s\S]*?)\n---\n?/);
-  CUR.fm = m ? m[1] : "";
-  var body = m ? text.slice(m[0].length) : text;
-  var t = CUR.fm.match(/title:\s*"(.*)"/) || CUR.fm.match(/title:\s*(\S.*)/);
-  CUR.title = t ? t[1] : "";
-  var d = CUR.fm.match(/date:\s*(\S+)/);
-  CUR.date = d ? d[1] : "";
-  CUR.blocks = bodyToBlocks(body);
-}
-
-function bodyToBlocks(body){
-  var parts = body.split(/(<figure>[\s\S]*?<\/figure>|!\[[^\]]*\]\([^)]*\))/);
-  var blocks = [];
-  parts.forEach(function(p){
-    if (!p || !p.trim()) return;
-    var fig = p.match(/^<figure>\s*<img[^>]*src="([^"]+)"[^>]*>([\s\S]*?)<\/figure>$/);
-    if (fig){
-      var cap = "";
-      var fc = p.match(/<figcaption>([\s\S]*?)<\/figcaption>/);
-      if (fc) cap = fc[1].trim();
-      blocks.push({ type:"img", src: fig[1], caption: cap });
-      return;
-    }
-    var md = p.match(/^!\[[^\]]*\]\(([^)]+)\)$/);
-    if (md){ blocks.push({ type:"img", src: md[1], caption: "" }); return; }
-    blocks.push({ type:"text", text: p });
-  });
-  return blocks;
-}
-
-function imgPreview(src){
-  if (/^https?:/.test(src)) return src;
-  return siteBase() + "posts/" + CUR.folder + "/" + src;
-}
-function imgMissing(b){
-  if (/^https?:/.test(srcOf(b))) return false;      /* lien externe : géré à part */
-  return CUR.files.indexOf(b.src) < 0;
-}
-function srcOf(b){ return b.src; }
 
 function renderBlocks(){
   var c = $("blocks");
   c.innerHTML = "";
+  if (!CUR.blocks.length){
+    var p = document.createElement("p");
+    p.className = "hint";
+    p.textContent = "Aucun bloc. Ajoutez du texte ou des photos avec les boutons ci-dessous.";
+    c.appendChild(p);
+    return;
+  }
   CUR.blocks.forEach(function(b, i){
     var div = document.createElement("div");
     div.className = "blk";
     if (b.type === "text"){
       var ta = document.createElement("textarea");
       ta.value = b.text;
-      ta.style.minHeight = "5rem";
+      ta.placeholder = "Texte du billet…";
       ta.oninput = function(){ CUR.blocks[i].text = this.value; };
       div.appendChild(ta);
     } else {
+      if (b.data){
+        var badge = document.createElement("span");
+        badge.className = "newbadge";
+        badge.textContent = "nouvelle photo";
+        div.appendChild(badge);
+      }
       var img = document.createElement("img");
-      img.src = imgPreview(b.src);
-      img.onerror = function(){ div.classList.add("warn"); warn("Cette photo ne s'affiche pas sur le site (fichier introuvable)."); };
+      img.src = imgPreview(b);
+      img.onerror = function(){
+        div.classList.add("warn");
+        addWarn(div, "Cette photo ne s'affiche pas (fichier introuvable sur le site).");
+        addFix(div, i);
+      };
       div.appendChild(img);
       var cap = document.createElement("input");
       cap.type = "text"; cap.placeholder = "Légende (facultative)…"; cap.value = b.caption || "";
       cap.oninput = function(){ CUR.blocks[i].caption = this.value; };
       div.appendChild(cap);
-      if (/^https?:/.test(b.src)){
+      if (b.src && /^https?:/.test(b.src)){
         div.classList.add("warn");
-        warn("Cette photo vient d'un site externe (ancien blog). Utilisez « Corriger » pour la remplacer par un fichier du dossier.");
-      } else if (CUR.files.indexOf(b.src) < 0){
+        addWarn(div, "Cette photo vient d'un site externe (ancien blog). « Corriger » la remplace par un fichier du dossier.");
+        addFix(div, i);
+      } else if (b.src && MODE === "edit" && CUR.files.indexOf(b.src) < 0){
         div.classList.add("warn");
-        warn("Fichier introuvable dans le dossier de l'article (" + b.src + ").");
+        addWarn(div, "Fichier introuvable dans le dossier de l'article (" + b.src + ").");
+        addFix(div, i);
       }
     }
     var tools = document.createElement("div");
     tools.className = "tools";
     tools.appendChild(mkMini("↑", function(){ move(CUR.blocks, i, i-1); renderBlocks(); }));
     tools.appendChild(mkMini("↓", function(){ move(CUR.blocks, i, i+1); renderBlocks(); }));
-    tools.appendChild(mkMini("✖ Supprimer", function(){ if (confirm("Supprimer ce bloc de l'article ?")){ CUR.blocks.splice(i,1); renderBlocks(); } }));
-    if (b.type === "img" && (/^https?:/.test(b.src) || CUR.files.indexOf(b.src) < 0)){
-      var fix = mkMini("Corriger", function(){ fixBlock(i, div); });
-      tools.appendChild(fix);
-    }
+    tools.appendChild(mkMini("✖ Supprimer", function(){
+      if (confirm("Supprimer ce bloc de l'article ?")){ CUR.blocks.splice(i,1); renderBlocks(); }
+    }));
     div.appendChild(tools);
     c.appendChild(div);
   });
-  function warn(msg){
-    var w = document.createElement("div");
-    w.className = "warnmsg";
-    w.textContent = "⚠ " + msg;
-    div.insertBefore(w, div.firstChild);
-  }
 }
-
+function addWarn(div, msg){
+  var w = document.createElement("div");
+  w.className = "warnmsg";
+  w.textContent = "⚠ " + msg;
+  div.insertBefore(w, div.firstChild);
+}
+function addFix(div, i){
+  if (MODE !== "edit") return;
+  if (!CUR.files.length) return;
+  var fix = mkMini("Corriger", function(){ fixBlock(i, div); });
+  div.appendChild(fix);
+}
 function fixBlock(i, div){
-  if (!CUR.files.length){ log("Aucune photo dans le dossier de cet article : ajoutez-en une avec « + Ajouter une photo » d'abord.", "err"); return; }
   var sel = document.createElement("select");
   sel.className = "fix";
   CUR.files.forEach(function(f){
@@ -465,82 +345,175 @@ function fixBlock(i, div){
   div.appendChild(ok);
 }
 
-$("efiles").addEventListener("change", function(){
-  var list = Array.prototype.slice.call(this.files);
-  this.value = "";
-  var chain = Promise.resolve();
-  list.forEach(function(f){
-    chain = chain.then(function(){
-      return resize(f).then(function(d){
-        var n = 1, name;
-        do { name = "photo-" + n + ".jpg"; n++; } while (CUR.files.indexOf(name) >= 0);
-        return put("content/posts/" + CUR.folder + "/" + name, dataUrlToBase64(d), "Photo " + name, true)
-          .then(function(){
-            CUR.files.push(name);
-            CUR.blocks.push({ type:"img", src: name, caption: "" });
-            renderBlocks();
-            log("Photo " + name + " envoyée et ajoutée à la fin de l'article.", "ok");
-          });
-      });
-    });
-  });
-  chain.catch(function(e){ log("ÉCHEC de l'envoi de la photo : " + e.message, "err"); });
-});
-
-function buildMd(){
-  var fm = CUR.fm;
-  var t = $("etitle").value.trim().replace(/"/g, '\\"');
-  fm = fm.replace(/title:.*/, 'title: "' + t + '"');
-  if ($("edate").value) fm = fm.replace(/date:.*/, "date: " + $("edate").value);
-  var md = "---\n" + fm + "\n---\n\n";
+/* ---------- Markdown ---------- */
+function photoMd(name, caption){
+  var c = (caption || "").trim();
+  if (c) return "\n<figure><img src=\"" + name + "\" alt=\"" + escCap(c) + "\"><figcaption>" + escCap(c) + "</figcaption></figure>\n";
+  return "\n![](" + name + ")\n";
+}
+function buildBody(){
+  var md = "";
   CUR.blocks.forEach(function(b){
     if (b.type === "text"){
       var txt = (b.text || "").trim();
       if (txt) md += txt + "\n";
-    } else {
+    } else if (b.src || b.data) {
       md += photoMd(b.src, b.caption);
     }
   });
   return md;
 }
-
-function saveArticle(){
-  $("elog").innerHTML = ""; $("eresult").innerHTML = ""; $("esave").disabled = true;
-  put("content/posts/" + CUR.folder + "/index.md", buildMd(), "Modification : " + CUR.folder)
-    .then(function(){
-      log("Modifications enregistrées ✔ Le site se met à jour dans 1-2 minutes.", "ok");
-      $("eresult").innerHTML = '<div class="done">Enregistré ✔ <a href="' + siteBase() + "posts/" + CUR.folder + '/?v=' + Date.now() + '">Voir l'article</a></div>';
-      var sel = $("article");
-      var o = sel.options[sel.selectedIndex];
-      if (o) o.textContent = slugOf();
-    })
-    .catch(function(e){ log("ÉCHEC : " + e.message, "err"); })
-    .finally(function(){ $("esave").disabled = false; });
+function buildMd(){
+  var title = $("title").value.trim().replace(/"/g, '\\"');
+  var date = $("date").value;
+  var fm;
+  if (MODE === "new" || !CUR.fm){
+    fm = 'title: "' + title + '"\ndate: ' + date;
+  } else {
+    fm = CUR.fm.replace(/title:.*/, 'title: "' + title + '"');
+    if (date) fm = fm.replace(/date:.*/, 'date: ' + date);
+  }
+  return "---\n" + fm + "\n---\n\n" + buildBody();
 }
-function slugOf(){
-  var d = $("edate").value || CUR.date;
-  var t = $("etitle").value.trim();
+function slug(){
+  var t = $("title").value.trim();
   t = t.normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-        .replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase();
+         .replace(/[^a-zA-Z0-9]+/g, "-").replace(/^-+|-+$/g, "").toLowerCase();
   if (!t) t = "billet";
-  return d.slice(0,7) + "-" + t;
+  return $("date").value.slice(0,7) + "-" + t;
 }
 
+/* ---------- Modifier : chargement ---------- */
+function listArticles(){
+  apiGet("content/posts").then(function(list){
+    var sel = $("article");
+    sel.innerHTML = '<option value="">— choisissez un article —</option>';
+    list.map(function(e){ return e.name; }).sort().reverse().forEach(function(n){
+      var o = document.createElement("option");
+      o.value = n; o.textContent = n;
+      sel.appendChild(o);
+    });
+  }).catch(function(e){ log("Impossible de lister les articles : " + e.message, "err"); });
+}
+
+function loadArticle(){
+  $("log").innerHTML = ""; $("result").innerHTML = "";
+  var folder = $("article").value;
+  if (!folder){ log("Choisissez d'abord un article dans la liste.", "err"); return; }
+  Promise.all([
+    apiGet("content/posts/" + folder + "/index.md").then(function(j){
+      if (j.download_url) return fetch(j.download_url).then(function(r){ return r.text(); });
+      return decodeURIComponent(escape(atob(j.content)));
+    }),
+    apiGet("content/posts/" + folder).then(function(list){
+      return list.map(function(e){ return e.name; }).filter(function(n){ return n !== "index.md"; });
+    })
+  ]).then(function(res){
+    var text = res[0];
+    var m = text.match(/^---\n([\s\S]*?)\n---\n?/);
+    CUR.folder = folder;
+    CUR.fm = m ? m[1] : "";
+    var body = m ? text.slice(m[0].length) : text;
+    CUR.files = res[1];
+    CUR.blocks = bodyToBlocks(body);
+    var t = CUR.fm.match(/title:\s*"(.*)"/) || CUR.fm.match(/title:\s*(\S.*)/);
+    $("title").value = t ? t[1] : "";
+    var d = CUR.fm.match(/date:\s*(\S+)/);
+    $("date").value = d ? d[1] : "";
+    renderBlocks();
+    log("Article chargé : " + CUR.blocks.length + " bloc(s), " + CUR.files.length + " photo(s) dans le dossier.", "ok");
+  }).catch(function(e){ log("ÉCHEC du chargement : " + e.message, "err"); });
+}
+
+function bodyToBlocks(body){
+  var parts = body.split(/(<figure>[\s\S]*?<\/figure>|!\[[^\]]*\]\([^)]*\))/);
+  var blocks = [];
+  parts.forEach(function(p){
+    if (!p || !p.trim()) return;
+    var fig = p.match(/^<figure>\s*<img[^>]*src="([^"]+)"[\s\S]*?<\/figure>$/);
+    if (fig){
+      var cap = "";
+      var fc = p.match(/<figcaption>([\s\S]*?)<\/figcaption>/);
+      if (fc) cap = fc[1].trim();
+      blocks.push({ type:"img", src: fig[1], data: null, caption: cap });
+      return;
+    }
+    var md = p.match(/^!\[[^\]]*\]\(([^)]+)\)$/);
+    if (md){ blocks.push({ type:"img", src: md[1], data: null, caption: "" }); return; }
+    blocks.push({ type:"text", text: p });
+  });
+  return blocks;
+}
+
+/* ---------- Enregistrement ---------- */
+function save(){
+  $("log").innerHTML = ""; $("result").innerHTML = ""; $("save").disabled = true;
+  if (!haveSettings()){ log("Complétez d'abord les réglages (pseudo, dépôt, jeton).", "err"); $("save").disabled = false; return; }
+  if (!$("title").value.trim()){ log("Donnez un titre à votre billet.", "err"); $("save").disabled = false; return; }
+  if (!$("date").value){ log("Indiquez la date du billet.", "err"); $("save").disabled = false; return; }
+  if (!CUR.blocks.length){ log("Ajoutez au moins un bloc de texte ou une photo.", "err"); $("save").disabled = false; return; }
+
+  var folder = (MODE === "edit" && CUR.folder) ? CUR.folder : slug();
+  var taken = CUR.files.slice();
+  CUR.blocks.forEach(function(b){
+    if (b.type === "img" && b.src) taken.push(b.src);
+  });
+
+  var chain = Promise.resolve();
+  var fresh = 0, freshTotal = 0;
+  CUR.blocks.forEach(function(b){
+    if (b.type === "img" && b.data) freshTotal++;
+  });
+  CUR.blocks.forEach(function(b, i){
+    if (b.type !== "img" || !b.data) return;
+    chain = chain.then(function(){
+      var n = 1, name;
+      do { name = "photo-" + n + ".jpg"; n++; } while (taken.indexOf(name) >= 0);
+      taken.push(name);
+      var data = b.data;
+      return put("content/posts/" + folder + "/" + name, dataUrlToBase64(data), "Photo " + name, true)
+        .then(function(){
+          fresh++;
+          CUR.blocks[i].data = null;
+          CUR.blocks[i].src = name;
+          CUR.files.push(name);
+          log("Photo " + fresh + "/" + freshTotal + " envoyée (" + name + ").", "ok");
+        });
+    });
+  });
+
+  chain.then(function(){
+    return put("content/posts/" + folder + "/index.md", buildMd(),
+               (MODE === "edit" ? "Modification : " : "Billet : ") + folder)
+      .then(function(){
+        log(MODE === "edit" ? "Modifications enregistrées ✔" : "Billet publié ✔", "ok");
+        log("Le site se met à jour dans 1 à 2 minutes.", "ok");
+        var artUrl = siteBase() + "posts/" + folder + "/?v=" + Date.now();
+        $("result").innerHTML = "<div class='done'>" +
+          (MODE === "edit" ? "Enregistré ✔" : "Publié ✔") + "<br>" +
+          "<a href='" + siteBase() + "'>Voir le blog</a> — " +
+          "<a href='" + artUrl + "'>Voir cet article</a></div>";
+      });
+  }).catch(function(e){
+    log("ÉCHEC : " + e.message, "err");
+  }).finally(function(){
+    $("save").disabled = false;
+  });
+}
+
+/* ---------- Mode texte brut (modification) ---------- */
 $("rawbox").addEventListener("toggle", function(){
-  if ($("rawbox").open) $("raw").value = buildMd();
+  if ($("rawbox").open && CUR.folder) $("raw").value = buildMd();
 });
 function saveRaw(){
+  if (!CUR.folder){ log("Ouvrez d'abord un article.", "err"); return; }
   put("content/posts/" + CUR.folder + "/index.md", $("raw").value, "Modification (texte brut) : " + CUR.folder)
-    .then(function(){
-      log("Texte brut enregistré ✔", "ok");
-      parseArticle($("raw").value);
-      $("etitle").value = CUR.title; $("edate").value = CUR.date;
-      renderBlocks();
-    })
+    .then(function(){ log("Texte brut enregistré ✔", "ok"); })
     .catch(function(e){ log("ÉCHEC : " + e.message, "err"); });
 }
 
 loadSettings();
+setMode("new");
 </script>
 </body>
 </html>
