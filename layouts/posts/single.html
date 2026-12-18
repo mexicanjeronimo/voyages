@@ -3,6 +3,8 @@
 <article>
   <h1>{{ .Title }}</h1>
   <time>{{ .Date.Format "02/01/2006" }}</time>
+  {{ with .GetTerms "voyages" }}<p class="meta">Voyage : {{ range . }}<a class="more" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> {{ end }}</p>{{ end }}
+  {{ with .GetTerms "lieux" }}<p class="meta">{{ range . }}<a class="badge" href="{{ .RelPermalink }}">📍 {{ .LinkTitle }}</a> {{ end }}</p>{{ end }}
   {{ .Content }}
   <p><a class="more" href="{{ site.Home.RelPermalink }}">← Tous les voyages</a></p>
 </article>

@@ -1,6 +1,8 @@
 ---
 title: "Départ : l'avion Paris - Toronto - Cancun"
 date: 2026-12-12
+voyages:
+  - "Mexique 2026"
 cover: photo-4.jpg
 ---
 

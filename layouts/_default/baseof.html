@@ -17,6 +17,8 @@
   header.site h1 { margin:0; font-size:1.5rem; }
   header.site h1 a { color:var(--ink); text-decoration:none; }
   header.site p { margin:.2rem 0 0; color:var(--muted); }
+  header.site nav { margin-top:.4rem; font-size:.95rem; }
+  header.site nav a { color:var(--accent); text-decoration:none; margin-right:.8rem; }
   article.preview { margin-bottom:2.5rem; }
   article.preview h2 { margin:0 0 .2rem; }
   article.preview h2 a { color:var(--accent); text-decoration:none; }
@@ -32,6 +34,9 @@
   }
   .cover { display:block; margin:.8rem 0; }
   .more { color:var(--accent); }
+  .meta { margin:.2rem 0 .5rem; font-size:.9rem; }
+  .badge { display:inline-block; background:#f2e8de; border-radius:999px; padding:.15rem .6rem;
+           margin:.1rem .25rem .1rem 0; color:var(--ink); text-decoration:none; font-size:.85rem; }
   figcaption { color:var(--muted); font-size:.85rem; margin-top:.3rem; }
   footer.site { border-top:1px solid #ddd; margin-top:3rem; padding-top:.8rem;
                 color:var(--muted); font-size:.85rem; }
@@ -42,6 +47,11 @@
 <header class="site">
   <h1><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></h1>
   <p>{{ site.Params.description }}</p>
+  <nav>
+    {{ with site.GetPage "/voyages" }}<a href="{{ .RelPermalink }}">Voyages</a>{{ end }}
+    {{ with site.GetPage "/lieux" }}<a href="{{ .RelPermalink }}">Lieux</a>{{ end }}
+    {{ with site.GetPage "/posts" }}<a href="{{ .RelPermalink }}">Archives</a>{{ end }}
+  </nav>
 </header>
 
 {{ block "main" . }}{{ end }}

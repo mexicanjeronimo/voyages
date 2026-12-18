@@ -1,6 +1,10 @@
 ---
 title: "Ville de Mexico, le premier jour"
 date: 2026-12-13
+voyages:
+  - "Mexique 2026"
+lieux:
+  - "Mexico"
 cover: photo-14.jpg
 ---
 

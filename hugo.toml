@@ -1,7 +1,10 @@
 baseURL = "https://mexicanjeronimo.github.io/voyages/"
 languageCode = "fr-fr"
 title = "Nuestros viajes"
-disableKinds = ["taxonomy", "term"]
+
+[taxonomies]
+  voyages = "voyages"
+  lieux = "lieux"
 
 [markup.goldmark.renderer]
   unsafe = true

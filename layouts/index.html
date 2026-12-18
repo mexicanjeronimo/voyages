@@ -5,12 +5,15 @@
   <article class="preview">
     <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
     <time>{{ .Date.Format "02/01/2006" }}</time>
+    {{ with .GetTerms "voyages" }}<p class="meta">Voyage : {{ range . }}<a class="more" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> {{ end }}</p>{{ end }}
+    {{ with .GetTerms "lieux" }}<p class="meta">{{ range . }}<a class="badge" href="{{ .RelPermalink }}">📍 {{ .LinkTitle }}</a> {{ end }}</p>{{ end }}
     <p>{{ .Summary | plainify }}</p>
     <p><a class="more" href="{{ .RelPermalink }}">Lire la suite…</a></p>
   </article>
 {{ else }}
   <p>Aucun voyage publié pour l'instant.</p>
 {{ end }}
+<p class="archives-link"><a href="{{ (site.GetPage "/voyages").RelPermalink }}">Tous les voyages →</a></p>
 <p class="archives-link"><a href="{{ (index (where site.RegularPages "Type" "posts") 0).Parent.RelPermalink }}">Toutes les archives, année par année →</a></p>
 </main>
 {{ end }}

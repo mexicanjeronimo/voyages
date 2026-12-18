@@ -1,0 +1,14 @@
+{{ define "main" }}
+<main>
+<h1>{{ .Title }}</h1>
+{{ range .Pages.ByDate.Reverse }}
+  <article class="preview">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <time>{{ .Date.Format "02/01/2006" }}</time>
+  </article>
+{{ else }}
+  <p>Aucun billet pour l'instant.</p>
+{{ end }}
+<p><a class="more" href="{{ .Parent.RelPermalink }}">← Retour</a></p>
+</main>
+{{ end }}

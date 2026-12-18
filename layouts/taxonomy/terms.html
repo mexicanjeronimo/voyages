@@ -1,0 +1,11 @@
+{{ define "main" }}
+<main>
+<h1>{{ .Title }}</h1>
+{{ range .Data.Terms.ByCount }}
+  <article class="preview">
+    <h2><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a></h2>
+    <p>{{ .Count }} billet{{ if gt .Count 1 }}s{{ end }}</p>
+  </article>
+{{ end }}
+</main>
+{{ end }}

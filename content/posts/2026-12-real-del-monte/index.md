@@ -1,6 +1,10 @@
 ---
 title: "Real del Monte"
 date: 2026-12-14
+voyages:
+  - "Mexique 2026"
+lieux:
+  - "Real del Monte"
 cover: 1000007595.jpg
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: "On a fini les travaux avant le départ !"
 date: 2026-12-06
+voyages:
+  - "Mexique 2026"
 cover: photo-1.jpg
 ---
 

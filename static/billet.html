@@ -79,6 +79,12 @@
   <label>Date</label>
   <input type="date" id="date">
 
+  <label>Voyage (ex. : Mexique 2026 — regroupe les billets d'un même voyage)</label>
+  <input type="text" id="trip" list="trips" placeholder="Mexique 2026">
+  <datalist id="trips"></datalist>
+  <label>Lieux (séparés par des virgules, ex. : Real del Monte, Pachuca)</label>
+  <input type="text" id="places" placeholder="Real del Monte, Pachuca">
+
   <label>Contenu : une succession de blocs de texte et de photos, dans l'ordre choisi</label>
   <div id="blocks"></div>
   <div class="tools">
@@ -132,6 +138,12 @@ function loadSettings(){
   if (s) { s = JSON.parse(s); $("user").value = s.user || ""; $("repo").value = s.repo || ""; $("token").value = s.token || ""; }
   $("date").value = new Date().toISOString().slice(0,10);
 }
+function fillTrips(){
+  var tl = JSON.parse(localStorage.getItem("blog-trips") || "[]");
+  var dl = $("trips");
+  dl.innerHTML = "";
+  tl.forEach(function(t){ var o = document.createElement("option"); o.value = t; dl.appendChild(o); });
+}
 function saveSettings(){
   localStorage.setItem("blog-settings", JSON.stringify({
     user: $("user").value.trim(), repo: $("repo").value.trim(), token: $("token").value.trim()
@@ -159,6 +171,7 @@ function setMode(m){
   if (m === "new"){
     CUR = { folder:null, fm:"", blocks:[], files:[] };
     $("title").value = ""; $("date").value = new Date().toISOString().slice(0,10);
+    $("trip").value = ""; $("places").value = "";
     CUR.blocks = [{ type:"text", text:"" }];
     renderBlocks();
   } else {
@@ -363,15 +376,42 @@ function buildBody(){
   });
   return md;
 }
+function fmList(key){
+  var out = [], inList = false;
+  (CUR.fm || "").split("\n").forEach(function(line){
+    if (line.indexOf(key + ":") === 0){ inList = true; return; }
+    if (inList && /^\s*-\s/.test(line)){ out.push(line.replace(/^\s*-\s*/, "").replace(/"/g, "").trim()); return; }
+    inList = false;
+  });
+  return out;
+}
+function fmStrip(fm){
+  var out = [], mode = 0;
+  fm.split("\n").forEach(function(l){
+    if (l.indexOf("voyages:") === 0 || l.indexOf("lieux:") === 0){ mode = 1; return; }
+    if (mode && /^\s*-\s/.test(l)) return;
+    mode = 0; out.push(l);
+  });
+  return out.join("\n");
+}
 function buildMd(){
   var title = $("title").value.trim().replace(/"/g, '\\"');
   var date = $("date").value;
+  var trip = $("trip").value.trim().replace(/"/g, "'");
+  var places = $("places").value.split(",").map(function(s){ return s.trim().replace(/"/g, "'"); }).filter(Boolean);
   var fm;
   if (MODE === "new" || !CUR.fm){
     fm = 'title: "' + title + '"\ndate: ' + date;
   } else {
-    fm = CUR.fm.replace(/title:.*/, 'title: "' + title + '"');
+    fm = fmStrip(CUR.fm);
+    fm = fm.replace(/title:.*/, 'title: "' + title + '"');
     if (date) fm = fm.replace(/date:.*/, 'date: ' + date);
+    fm = fm.trim();
+  }
+  if (trip) fm += '\nvoyages:\n  - "' + trip + '"';
+  if (places.length){
+    fm += '\nlieux:';
+    places.forEach(function(p){ fm += '\n  - "' + p + '"'; });
   }
   return "---\n" + fm + "\n---\n\n" + buildBody();
 }
@@ -420,6 +460,8 @@ function loadArticle(){
     $("title").value = t ? t[1] : "";
     var d = CUR.fm.match(/date:\s*(\S+)/);
     $("date").value = d ? d[1] : "";
+    $("trip").value = fmList("voyages")[0] || "";
+    $("places").value = fmList("lieux").join(", ");
     renderBlocks();
     log("Article chargé : " + CUR.blocks.length + " bloc(s), " + CUR.files.length + " photo(s) dans le dossier.", "ok");
   }).catch(function(e){ log("ÉCHEC du chargement : " + e.message, "err"); });
@@ -488,6 +530,12 @@ function save(){
     return put("content/posts/" + folder + "/index.md", buildMd(),
                (MODE === "edit" ? "Modification : " : "Billet : ") + folder)
       .then(function(){
+        var tr = $("trip").value.trim();
+        if (tr){
+          var tl = JSON.parse(localStorage.getItem("blog-trips") || "[]");
+          if (tl.indexOf(tr) < 0){ tl.push(tr); localStorage.setItem("blog-trips", JSON.stringify(tl)); }
+          fillTrips();
+        }
         log(MODE === "edit" ? "Modifications enregistrées ✔" : "Billet publié ✔", "ok");
         log("Le site se met à jour dans 1 à 2 minutes.", "ok");
         var artUrl = siteBase() + "posts/" + folder + "/?v=" + Date.now();

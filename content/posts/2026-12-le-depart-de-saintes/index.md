@@ -1,6 +1,10 @@
 ---
 title: "Le départ de Saintes"
 date: 2026-12-11
+voyages:
+  - "Mexique 2026"
+lieux:
+  - "Saintes"
 cover: 1000005605.jpg
 ---
 
