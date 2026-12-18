@@ -3,6 +3,7 @@ title: "1750 kilomètres, une petite rétrospective"
 date: 2017-09-23
 ---
 
+
 Entre La Rochelle et Carthagene, j'aurais parcourus un peu plus de 1750 kilomètres à une vitesse moyenne de 15 kilomètres par heures, soit 116 heures sur la selle (dure) de mon vélo.
 
 J'aurais mis 23 jours, dont &nbsp;6 journées de repos, soit 17 jours de pédalage avec entre 60 et 150 kilomètres de vélo par jour.
@@ -10,14 +11,23 @@ J'aurais mis 23 jours, dont &nbsp;6 journées de repos, soit 17 jours de pédala
 Voici la composition de la route:
 
 60% du chemin sur des pistes cyclables et voies vertes.
+
 <ul>
+
 	<li>500 kilomètres sur la&nbsp;<a href="https://www.lavelodyssee.com/">Vélodyssée</a>, ou&nbsp;<a href="http://www.eurovelo.com">Eurovelo</a>&nbsp;1&nbsp;entre La Rochelle et Hendaye.</li>
+
 	<li>40 kilomètres sur la&nbsp;<a href="http://www.viasverdes.com/itinerarios/itinerario.asp?id=92">Voie Verte Bidasoa</a>&nbsp;(nombre de la&nbsp;rivière) entre Hendaye et Sanesteban.</li>
+
 	<li>90 kilomètres le long du&nbsp;<a href="https://es.m.wikipedia.org/wiki/Canal_Imperial_de_Arag%C3%B3n">canal Impérial de Aragon</a>&nbsp; entre Tudela&nbsp;et Saragosse.</li>
+
 	<li>Environ 80 kilomètres le long du&nbsp;<a href="http://www.caminodelcid.org/">chemin du Cid</a>.</li>
+
 	<li>150 kilomètres sur la&nbsp;<a href="http://viasverdes.com/itinerarios/itinerario.asp?id=46">Voie Verte Ojos Negros</a>&nbsp;entre Teruel et&nbsp;Valence.</li>
+
 	<li>Et pas mal de pistes cyclables aux abords des agglomérations sur la côte (Valence, Alicante, Santa Pola, Alcázares...).</li>
+
 </ul>
+
 30% du chemin sur des chemins agricoles ou routes secondaires assez sécurisés.
 
 10% sur quels tronçons de nationales assez transitées.
@@ -43,3 +53,4 @@ Voici mon vélo nettoyé, dégraissé, huilé et rangé chez mon ami pour les pr
 Merci à tous d'avoir suivi cette virée. La suite à venir sera sûrement moins régulière.&nbsp;
 
 Écrire et savoir que certains me lisaient m'a apporté une satisfaction dans ce périple solitaire&nbsp;
+

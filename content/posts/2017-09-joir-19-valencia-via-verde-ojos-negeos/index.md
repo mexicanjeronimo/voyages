@@ -3,6 +3,7 @@ title: "Jour 19 Valencia - via verde ojos negros"
 date: 2017-09-18
 ---
 
+
 124 km à 19 km/h de moyenne pour cette belle journée de vélo avant de retrouver mon ami Mathieu, Marjo et Alice.
 
 Au départ d'Albentosa, après une petite nuit dans le gymnase avec les passionnés de l'armée, je retrouve les bénévoles de la mairie pour faire des bocadillos au jambon d'Albentosa, le meilleur d'Espagne, séché et raffiné par les vents incessants qui passent par cette commune. Je me suis vraiment fait adopter.
@@ -52,3 +53,4 @@ Et là je me dis que, à vélo, j'ai joint l'Atlantique à la Méditerranée !
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-18146312.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-18146312.jpg" alt="" class="wp-image-702 alignnone size-full" width="2000" height="1500"></a>
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-867858943.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-867858943.jpg" alt="" class="wp-image-698 alignnone size-full" width="2000" height="1500"></a>
+

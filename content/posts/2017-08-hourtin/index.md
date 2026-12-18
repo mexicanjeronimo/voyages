@@ -3,6 +3,7 @@ title: "Jour 2 Hourtin - Vélodyssée"
 date: 2017-08-31
 ---
 
+
 Et voilà le deuxième jour. J'ai un peu forcé, 103 km cette fois ci. Jour un peu pluvieux.&nbsp;
 
 J'ai tout d'abord fait le tronçon côtier jusque Royan, pris le ferry jusqu'au Verdon et tracé ma route sur une magnifique piste cyclable qui ferait pâlir un hollandais, avec le vent dans le dos en prime.
@@ -28,3 +29,4 @@ Une trouvaille en plein forêt
 Et une autre...
 
 Le camping de Hourtin étant hors de prix (40 euros la nuit!!) J'ai opté pour le camping sauvage entre les pins avec les bruits magnifiques de la forêt et ses petites bestioles.
+
