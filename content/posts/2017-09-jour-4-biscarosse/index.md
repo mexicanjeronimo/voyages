@@ -3,6 +3,7 @@ title: "Jour 4 Biscarosse - Vélodyssée"
 date: 2017-09-01
 ---
 
+
 68 km aujourd'hui et trempé comme tout le matin avec une belle averse, mais aussi une lumière magnifique d'orage le long du cap Ferret.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1454628345.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1454628345.jpg" alt="" class="wp-image-413 alignnone size-full" width="1920" height="2560"></a>
@@ -26,3 +27,4 @@ J'ai longé la dune du Pyla, absolument impressionnante. J'ai ensuite continué 
 La bonne surprise finale fut le camping de l'écureuil au bord du lac avec un tarif tout à fait exceptionnel spécial vélodyssée. Jacusi, piscine et douche chaude ont été le point final inespérés de cette journée. Pas que je sois fan de jacusi, mais après une bonne journée de vélo, c'est quand même royal.
 
 À bientôt les loulous, allez me détestez pas trop por favor ;-).
+

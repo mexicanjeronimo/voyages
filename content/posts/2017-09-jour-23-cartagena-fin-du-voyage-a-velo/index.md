@@ -3,6 +3,7 @@ title: "Jour 23 Cartagena fin du voyage à vélo"
 date: 2017-09-23
 ---
 
+
 85 km pour finir le voyage à vélo. Je savoure mon dernier café du matin, aux aurores, bivouac oblige, devant le levé de soleil sur la Méditerranée après une excellente nuit entre les pins dans les dunes.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2011206533.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2011206533.jpg" alt="" class="wp-image-743 alignnone size-full" width="2000" height="1500"></a>
@@ -68,3 +69,4 @@ Le soir, je serais interpellé par des gens déguisés en Romains pour voir une 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-367425845.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-367425845.jpg" alt="" class="wp-image-761 alignnone size-full" width="2000" height="2667"></a>
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1111489034.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1111489034.jpg" alt="" class="wp-image-762 alignnone size-full" width="2000" height="1500"></a>
+

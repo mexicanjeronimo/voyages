@@ -3,6 +3,7 @@ title: "Jour 16 Baguena - Camino del Cid"
 date: 2017-09-13
 ---
 
+
 Difficile de faire le choix des photos tellement j'en ai eu plein les mirettes aujourd'hui.
 
 Déjà la nuit, j'ai sortis la tête de ma tente un moment, emmitouflée dans mon duvet, pour voir un ciel étoilé sans lune. Un bien joli moment je vous dit.
@@ -84,3 +85,4 @@ La tour musulmane, à été construite au 16ième siècle, par des Arabes conver
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2028255264.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2028255264.jpg" alt="" class="wp-image-592 alignnone size-full" width="2000" height="1500"></a>
 
 Fin del día.
+

@@ -3,6 +3,7 @@ title: "Jour 21 Beniborm"
 date: 2017-09-20
 ---
 
+
 Arrêter le voyage? Quand on est au sommet de la forme ? Il y a quelque chose de sainement addictif dans ce genre d'expérience.
 
 Comme mes amis travaillent cette semaine, et que théoriquement je devais arriver le 22, je me suis dit, pourquoi ne pas continuer plus au sud.&nbsp;
@@ -50,3 +51,4 @@ Beniborm est digne d'Ibiza, casinos, clubs et discothèques, plein d'anglais. Le
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-756406979.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-756406979.jpg" alt="" class="wp-image-722 alignnone size-full" width="2000" height="1500"></a>
 
 J'aurais &nbsp;fait 151 km en 9h à une vitesse moyenne de 20 km/h jusqu'à Gandie, sur du plat, puis beaucoup moins aux abords montagneux de Beniborm avec au total 600 mètres de montée et autant de descente.
+

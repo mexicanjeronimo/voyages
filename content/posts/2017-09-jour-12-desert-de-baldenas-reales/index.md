@@ -3,6 +3,7 @@ title: "Jour 12 désert de Baldenas Reales"
 date: 2017-09-10
 ---
 
+
 Pas mécontent d'avoir quitté la ville et son ritme, ses bruits. Même si Pampelune est magnifique. Ce doit être le fait d'être habitué à voyager en solitaire. La reprise du vélo me démangeait.
 
 Je profite de ma petite pause café du matin avec des croquetas pour écrire ce petit mot. Hier j'aurais traversé les pueblos espagnol typiques, avec des ferias pour établir mon campement à quelques encabrures de la réserve naturelle de Balderas. J'aurais pu traverser cette portion par des chemins de terre aménagés mais je n'ai pris connaissance de cette possibilité qu'une fois sur place. Dommage.
@@ -56,3 +57,4 @@ Vent dans le dos et de gros nuages qui m'ont poursuivi toute la journée, je n'a
 J'aurais fait 106 km en 6h30 avec une moyenne de 16 km/h et des pointes à 55km/h.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-309733193.png"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-309733193.png" alt="" class="wp-image-515 alignnone size-full" width="720" height="1280"></a>
+

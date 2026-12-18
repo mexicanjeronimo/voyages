@@ -3,6 +3,7 @@ title: "Jour 15 Cosuenda"
 date: 2017-09-13
 ---
 
+
 Sortie de Saragosse, je traverse plein de petits villages agricoles. Dans pas mal de petits détails on retrouve l'architecture du Mexique : routes en ciment, maisons au toit plats...
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-870376798.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-870376798.jpg" alt="" class="wp-image-542 alignnone size-full" width="2000" height="1500"></a>
@@ -58,3 +59,4 @@ La découverte du jour, grâce à ma rencontre avec les cyclorandonneurs d'hier,
 Les petits bonheurs du chemin...
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-461149137.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-461149137.jpg" alt="" class="wp-image-566 alignnone size-full" width="2000" height="2667"></a>
+

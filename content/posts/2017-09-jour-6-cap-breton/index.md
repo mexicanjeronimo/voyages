@@ -3,6 +3,7 @@ title: "Jour 6 Cap Breton - Vélodyssée"
 date: 2017-09-04
 ---
 
+
 Partis de bon matin avec mon double expresso allongé dans le bide, je suis en forme. Et pour cause aujourd'hui ce seront 133 km que je parcourerais sans broncher avec une vitesse moyenne plutôt bonne de 17,5 km/h jusqu'à capbreton.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1288483893.png"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1288483893.png" alt="" class="wp-image-428 alignnone size-full" width="720" height="1280"></a>
@@ -18,3 +19,4 @@ Donc aujourd'hui, pins, un peu de route, de belles autoroutes cyclables et deux 
 J'ai invité deux autres cyclotouristes à boire une bière mais ils sont allés se coucher de bonne heure.
 
 C'est rigolo d'entendre la nuit les gens s'exclamer devant la petitesse de ma tente. J'ai pu entendre la réflexion du papa qui disait à sa fille que c'était une tente pour l'intendance, que personne ne pouvait dormir dedans. 😂
+

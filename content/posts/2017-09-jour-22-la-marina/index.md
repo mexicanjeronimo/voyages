@@ -3,6 +3,7 @@ title: "Jour 22 La Marina"
 date: 2017-09-21
 ---
 
+
 Je quitterai mon petit coin près du fort où j'ai passé la nuit à la belle étoile, aux aurores.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1591298795.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1591298795.jpg" alt="" class="wp-image-729 alignnone size-full" width="2000" height="1500"></a>
@@ -34,3 +35,4 @@ Je parcourerais quand même 97 km jusqu'à la Marina, un petit village en bord d
 À l'arrivé sur la plage, je prendrais une petite bière puis je choisirais un bivouac dans les dunes entre les pins avec un doux resac au loin et du sable confortable pour dormir.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-962205146.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-962205146.jpg" alt="" class="wp-image-736 alignnone size-full" width="2000" height="1500"></a>
+

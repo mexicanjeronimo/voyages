@@ -3,6 +3,7 @@ title: "Jour 18 Albentosa -Via verde ojos negros"
 date: 2017-09-16
 ---
 
+
 Le départ d'Albarracín au petit matin s'est fait réveillé par les agriculteurs du coin qui m'ont salués gentiment et amusés alors que je prenais mon café.
 
 J'ai parcouru ensuite 35 km jusqu'à Teruel le long de la nationale, avec mon maillot orange pour être vu des automobilistes, maillot ingénieusement confectionné à partir du cabat Norabio bien flashi.&nbsp;
@@ -78,3 +79,4 @@ Leve tôt, je me suis enrôlé pour faire les bocadillos le matin. Les gens du v
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1069134960.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1069134960.jpg" alt="" class="wp-image-683 alignnone size-full" width="2000" height="1500"></a>
 
 87 km dont 40 sur la voie verte en descente avec le vent dans le dos. J'avais la sensation d'être conducteur de mon train vélo, il ne me manquait plus que mon sifflet.
+
