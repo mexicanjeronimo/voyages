@@ -3,6 +3,7 @@ title: "Tuxtla Gutiérrez Cañón del Sumidero et Lagunas de Montebello"
 date: 2017-10-02
 ---
 
+
 En France, Wendolin avait aidé une mexicaine, Bety, dans les démarches administratives. Nous avons vite rencontrés Adriana, l'amie de Bety qui était venu la voir. Bety vient de terminer un doctorat en mécanique, Adriana dans l'hôtellerie. Toutes les deux sont de Tuxtla Gutiérrez. Et elles nous ont reçu avec toute la générosité et l'amitié mexicaine ce WE.
 
 Tuxtla Gutiérrez est la capitale économique du Chiapas. À 500 mètres d'altitude et au niveau des tropiques, avec un climat chaud et humide.
@@ -68,3 +69,4 @@ Lagunas de Montebello
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171001_1801414661888282034.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171001_1801414661888282034.jpg" alt="" class="wp-image-852 alignnone size-full" width="2000" height="1500"></a>
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171001_181017524-1900459769.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171001_181017524-1900459769.jpg" alt="" class="wp-image-853 alignnone size-full" width="2000" height="1500"></a>
+

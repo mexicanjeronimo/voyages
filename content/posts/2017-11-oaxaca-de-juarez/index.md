@@ -3,6 +3,7 @@ title: "Oaxaca de Juarez"
 date: 2017-11-19
 ---
 
+
 Il ne faut pas toujours prévoir les choses au Mexique, sinon on passe à côté des opportunités qui se présentent. Lors de la Feria du maïs, nos amis nous ont invités à la ville de Oaxaca, capitale de l'état de Oaxaca, à 4 heures de voiture au sud de Puebla. Et comme on dit ici, "tu dis grenouille et je saute" : ni une ni deux, on a dit oui!
 
 📍 <a href="https://www.google.com/maps/search/?api=1&query=co" target="_blank" rel="noopener">Google Maps</a>
@@ -26,3 +27,4 @@ La vie dans la rue, à la tombée de la nuit, avec les pierres qui irradient la 
 Les chats, chez nos amis. Iztayana profite à chaque fois des animaux de compagnie...
 
 <img class="alignnone size-full wp-image-1820" src="imgp0081.jpg" alt="IMGP0081" width="795" height="1200" />
+

@@ -3,6 +3,7 @@ title: "Ixmiquilpan - balneario \"Las Cuevitas\""
 date: 2017-11-06
 ---
 
+
 L'état d'Hidalgo présente un nombre impressionnant de sources d'eaux chaudes, appelés ici bain thermaux. En essayant en vain d'aller à Tolantongo, par manque de temps, d'argent et de transports disponibles, nous nous sommes rabattus sur le site "Las Cuevitas", qui a priori est certifié "<em>Paraiso Indigena</em>". Je n'ai pas encore saisi toute la teneur de cette certification, mais effectivement, le site a l'air d'être géré par plusieurs familles qui habitent autour du site et vendent un peu de tout (nourriture, vêtements, bouées...).
 
 📍 <a href="https://www.google.com/maps/search/?api=1&query=Ixmiquilpan%2C%20Estado%20de%20Hidalgo%2C%20M%C3%A9xico" target="_blank" rel="noopener">Google Maps</a>
@@ -20,3 +21,4 @@ Attention tout de même, les actes "immoraux" sont interdis (ils y vont fort sur
 <figure><img class="alignnone size-full wp-image-1694" src="rimg3510-large.jpg" alt="RIMG3510 (Large)" width="1072" height="1440" /><figcaption>Cuit comme un homard</figcaption></figure>
 
 &nbsp;
+

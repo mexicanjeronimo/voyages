@@ -3,6 +3,7 @@ title: "El Platanar, Cohetzala, Puebla"
 date: 2017-11-11
 ---
 
+
 Situé à 30 Km de l'épicentre du séisme du 19 septembre qui a fait d'énormes dégâts à Puebla, Morelos et dans la ville de Mexico, le village El Platanar est fortement affecté: sur 100 familles, 40 ont souffert de la destruction partielle ou totale de leur maison.
 
 C'est là que je serais invité par un ami de travail, Abel, pour réaliser un diagnostic avec les étudiants d'une université de Puebla, l'Ibero, et une ONG, Ayuda en Accion.
@@ -30,3 +31,4 @@ Les dégâts sont en effets importants, mais je trouve que les gens sont soudés
 <figure><img class="alignnone size-full wp-image-1731" src="img_20171111_192212574_hdr-large.jpg" alt="IMG_20171111_192212574_HDR (Large)" width="1080" height="1440" /><figcaption>L’hiver arrive et ce chien errant à trouvé une solution.</figcaption></figure>
 
 &nbsp;
+

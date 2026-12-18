@@ -3,6 +3,7 @@ title: "San Cristóbal de las Casas"
 date: 2017-10-05
 ---
 
+
 San Cristóbal estado fondée au 16ème siècle par le jésuite Bartolomé. C'est une ville coloniale au climat tempéré à 2100 mètres d'altitude.
 
 Nous arriverons vers 13h sous une belle averse. Nous mangerons dans une petite cuisine économique aux abords d'un marché.&nbsp;
@@ -22,3 +23,4 @@ La fabrication du posh, un alcool de maïs et de canne à sucre.
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171002_195814862-1012814680.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171002_195814862-1012814680.jpg" alt="" class="wp-image-886 alignnone size-full" width="2000" height="2667"></a>
 
 <span id="img_container_476" class="img_container"><img src="/storage/emulated/0/Android/data/org.wordpress.android/cache/IMG_20171002_211613623.jpg" alt="" class="uploading"></span>
+

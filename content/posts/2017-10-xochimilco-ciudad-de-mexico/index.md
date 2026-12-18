@@ -3,22 +3,35 @@ title: "Xochimilco, Ciudad de Mexico"
 date: 2017-10-18
 ---
 
+
 De retour de notre périple dans le sud, nous passons trois jours à Mexico avant de repartir pour le nord du pays cette fois ci, à Monterrey. C'est l'occasion de passer un peu de temps avec la tante Berta, Axel et Eric. Par internet je m'informe de l'existence d'une rencontre sur la production biologique au Mexique : "Cinquième rencontre de producteurs et expérimentateurs en production Biologique Alternative" organisé par l'Université Autonome Métropolitaine (UAM) de Xochimilco.
 
 <img class="alignnone size-full wp-image-490" src="https://chinampayolo.files.wordpress.com/2017/10/copia-de-cartel-del-v-encuentro-0409-final.jpg" alt="Cartel del V encuentro 0409 final" />
 
 L'évènement sur 3 jours, les 16, 17 et 18 octobre, avec une journée de terrain sera très intéressant pour mettre en avant les aspects suivants de la production bio au Mexique :
+
 <ul>
+
 	<li>la Bio au Mexique est principalement lié aux production d'exportation pour les marchés Nord Américain et Européens (90% de la production)</li>
+
 	<li>elle fonctionne comme en France avec un cadre légal (SAGARPA-SENASICA) et 14 organismes de certification privés</li>
+
 	<li>22000 producteurs et 520 000 ha sont certifiés (sur 1 million de Km2, c'est pas énorme)</li>
+
 	<li>la certification Bio classique est vu par les petits producteurs, comme une contrainte issue des pays développés, en lien avec les produits d'exportation: café, cacao, vanille, avocat, canne à sucre...</li>
+
 	<li>une <a href="http://www.uaslp.mx/Paginas/Noticias/2016/septiembre/Mercado-Macuilli-Teotzin-recibi%C3%B3-certificaci%C3%B3n-del-Senasica.aspx">certification participative</a> a été développée pour s'adapter aux contraintes des petits producteurs, notamment celle de réduire le coût prohibitif de la certification</li>
+
 	<li>aucune aide du gouvernement n'est donnée au petits producteurs pour se certifier</li>
+
 	<li>certains producteurs questionnent l'intérêt d'une certification bio pour le marché national, étant donné qu'il n'existe pas une demande de masse, et que le contact direct producteur-consommateur peut être suffisant pour créer un lien de confiance</li>
+
 	<li>il y a une discussion autour de la notion de "Bio", normatif et celle de l'agroécologie qui comprend beaucoup plus de considérations écologiques</li>
+
 	<li>j'ai fait la remarque qu'il existe beaucoup d'expériences locales intéressantes (marchés de producteurs, organisations collectives de producteurs agroécologiques...), mais peu de lien entre eux et peu de visibilité au niveau national de toutes ces expériences et du marché Bio qui pourrait en découler.</li>
+
 </ul>
+
 Le jour de la sortie, nous sommes allé voir des Chinamperos organicos à Xochimilco, une zone de marais préhispaniques, les <a href="https://en.wikipedia.org/wiki/Chinampa">Chinampas</a>, où les paysans cultivent sur des portions de terre asséchés, crées il y a presque 1000 ans. Les boues collectées a l'aide de grandes épuisettes servent à ramener des limons riches pour amender les terres.
 
 Seule une poignée d'agriculteurs existent encore à Xochimilco et les Chinampas on tendance à disparaitre alors qu'elles jouent un rôle écologique indéniable: filtration naturelle des eaux polluées, rôle de réservoir (eau, biodiversité)... Mais la pression urbaine est très forte et il ne reste presque plus de zones humides à Mexico.
@@ -26,13 +39,21 @@ Seule une poignée d'agriculteurs existent encore à Xochimilco et les Chinampas
 <img class="detail__media__img-highres  js-detail-img  js-detail-img-high" src="https://images.duckduckgo.com/iu/?u=http%3A%2F%2Fergaro.com%2Fhumedales%2Fwp-content%2Fuploads%2F2013%2F07%2Fla-cuenca.png&amp;f=1" alt="Humedales | Humedales" />
 
 Durant notre visite nous verrons Tonio des Chinampayolos et Javier de Olintlalli. Les Chinampayolos ont une activité de production biologique couplé à des cours pour les petits et les grands le week-end et des visites organisés (<a href="https://chinampayolo.wordpress.com/">voir sur leur site</a>). Javier travaille avec son frère et est beaucoup plus axé production. Toutes les parcelles visités présentent une diversité étonnante, des techniques agricoles de faible impact extrêmement intéressantes et ont d'étonnantes similitudes avec les Hortillonages d'Amiens:
+
 <ul>
+
 	<li>Ph du sol basique et beaucoup de matière organique,</li>
+
 	<li>présence de prêles (aux vertus phytosanitaires étonnantes de part leur forte concentration en silice),</li>
+
 	<li>les systèmes de rétention du sol (par des saules),</li>
+
 	<li>utilisation des boues des canaux pour fertiliser le sol avec un outil le Xokimali, opération qui se nomme Clastoka (une couche de boue et d'algues sur le sol)</li>
+
 	<li>une grande diversité de plantes cultivées : une variété de maïs qui résistent aux inondations , des asperges, de l'amarante, du piment, des tomates et des miltomates, des carottes, choux, courges, radis, épinard...</li>
+
 </ul>
+
 Les produits des Chinampas organiques sont vendues notamment aux restaurants <a href="http://www.losdanzantes.com/"> Los "Danzantes" </a>et "<a href="http://www.alipus.com/mezcalerias/condesa/">Alipus"</a>. Ils sont également fournisseurs de certains produits de la pulqueria "<a href="https://www.facebook.com/ElTemploDeDiana?rf=186355041474131">Templo de Diana</a>" dont le Pulque au cempazuchi est fortement recommandé (la fleur utilisé lors de la fête des morts).
 
 A Xochimilco, on trouve des Axolotes, une salamendre unique et endémique, qui a la capacité notamment de se reproduire à l'état larvaire (et de rester dans cet état) et de se régénérer, même le cœur. Les Chinamperos aiment ce petit animal et le protègent.
@@ -92,3 +113,4 @@ https://www.youtube.com/watch?v=sL_LPmrEvLQ
 &nbsp;
 
 &nbsp;
+

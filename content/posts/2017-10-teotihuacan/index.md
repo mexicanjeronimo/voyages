@@ -3,6 +3,7 @@ title: "Teotihuacan"
 date: 2017-10-01
 ---
 
+
 Deuxième jour au Mexique et nous en avons déjà plein les mirettes. Aujourd'hui nous sommes allés à <a href="https://fr.wikipedia.org/wiki/Teotihuacan">Teotihuacan</a>, une citée préhispanique, construite il y a 2000 ans par les Teotihuacanos, une civilisation antérieure aux Aztèques (Otomis, Nahuas et Totonaques).
 
 Ivan et Germain étaient motivés pour nous accompagner et se sont organisés pour terminer plus tôt leur travail.

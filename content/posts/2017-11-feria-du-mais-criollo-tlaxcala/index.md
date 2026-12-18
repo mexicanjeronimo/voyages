@@ -3,10 +3,13 @@ title: "Feria du maïs \"criollo\" Tlaxcala"
 date: 2017-11-17
 ---
 
+
 Je me souviens du ton moqueur des céréaliers de Picardie quand je leur expliquait toute la diversité de maïs, en couleurs, saveurs et d'usages au Mexique.
 
 Tlaxcala est un des états du Mexique qui s'est opposé au niveau régional aux OGM et prononcé en faveur de la protection du maïs paysan (<em>criollo</em>), à l'instar d'autres états mexicains. En 2011, Tlaxcala a voté la loi suivante, dont le titre parle de lui même:
+
 <blockquote>Loi pour la promotion et protection du maïs "<em>criollo</em>" (traditionnel), patrimoine originel, en diversification constante, et alimentaire de l'état de Tlaxcala.</blockquote>
+
 Et ce n'est pas un hasard si Tlaxcala est si orienté pour le maïs criollo car c'est le berceau de la culture de cette plante.
 
 Le 17 novembre nous sommes allé à une foire au Maïs paysan, avec une amie du Colegio de Postgraduados et son compagnon. Une belle occasion de voir toutes ces belles semences et soutenir cette initiative. Les paysans eux en profitent pour échanger des variétés de maïs. Ce sont les semenciers qui ne sont pas contents.
@@ -20,6 +23,7 @@ En allant à l'évènement le matin, le Popocatepetl a fait son petit pet comme 
 <img class="alignnone size-full wp-image-1782" src="imgp0025.jpg" alt="IMGP0025" width="1400" height="927" />
 
 Le centre ville de Tlaxcala et les peintures du courant "muraliste" mexicain de <span class="st"> Diego Rivera, David Alfaro Siqueiros, José Clemente Orozco et Desiderio Hernández. J'en ai choisi une sur le thème du maïs.
+
 </span>
 
 <img class="alignnone size-full wp-image-1792" src="imgp0076.jpg" alt="IMGP0076" width="1400" height="927" /><img class="alignnone size-full wp-image-1791" src="imgp0074.jpg" alt="IMGP0074" width="1400" height="927" /><img class="alignnone size-full wp-image-1783" src="imgp0030.jpg" alt="IMGP0030" width="1400" height="927" />
@@ -27,3 +31,4 @@ Le centre ville de Tlaxcala et les peintures du courant "muraliste" mexicain de 
 Et pour Itzayana, il y avait même une exposition Playmobil avec des scènes préhispaniques au musé municipal!
 
 <img class="alignnone size-full wp-image-1790" src="imgp0061.jpg" alt="IMGP0061" width="795" height="1200" />
+

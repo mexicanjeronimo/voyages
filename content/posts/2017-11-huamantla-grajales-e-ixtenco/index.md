@@ -3,6 +3,7 @@ title: "Huamantla, Grajales et Ixtenco"
 date: 2017-11-10
 ---
 
+
 Après quelques jours passés à la Ciudad de Mexico auprès de la famille et les amis, nous décidons de partir à Huamantla dans l'état de Tlaxcalan pour voir la famille de Wendolin côté paternel et réaliser quelques démarches administratives.
 
 📍 <a href="https://www.google.com/maps/search/?api=1&query=Huamantla%2C%20Tlaxcala%2C%20M%C3%A9xico" target="_blank" rel="noopener">Google Maps</a>
@@ -26,3 +27,4 @@ A Ixtenco, on ira cherche la tombe de la maman de Wen, en vain car elle ne se so
 Enfin, malgré tout il y a aussi un peu d'humour dans les rues, surement pour alléger les choses.
 
 <figure><img class="alignnone size-full wp-image-1713" src="img_20171113_125202161-large1.jpg" alt="IMG_20171113_125202161 (Large)" width="1080" height="1440" /><figcaption>Licorne perdue, si tu la vois, arrête les drogues!</figcaption></figure>
+

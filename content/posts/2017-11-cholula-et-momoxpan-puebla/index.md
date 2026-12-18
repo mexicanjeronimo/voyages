@@ -3,6 +3,7 @@ title: "Cholula et Momoxpan, Puebla"
 date: 2017-11-16
 ---
 
+
 Cholula est une ville de 130 000 habitants situé à 7 km à l'ouest de Puebla. Cette ville préhispanique importante a été occupée depuis très longtemps (1200 Av.JC). Aujourd'hui elle est liée à Puebla.
 
 J'ai vécu 2 ans et demis à Momoxpan, un petit village pris en étaux entre Puebla et Cholula, durant mes études en développement agricole au Colegio de Postgraduados.
@@ -18,3 +19,4 @@ Dans les photos ci-dessous, on aperçois dans les dernières, les <em>Voladores 
 Et le petit extra de photos pour la fin...
 
 <img class="alignnone size-full wp-image-1777" src="img_20171116_094744906_hdr.jpg" alt="IMG_20171116_094744906_HDR" width="1400" height="1050" /><img class="alignnone size-full wp-image-1778" src="img_20171116_145127296.jpg" alt="IMG_20171116_145127296" width="900" height="1200" /><img class="alignnone size-full wp-image-1779" src="imgp9888.jpg" alt="IMGP9888" width="1400" height="927" /><img class="alignnone size-full wp-image-1780" src="imgp9890.jpg" alt="IMGP9890" width="1400" height="927" />
+

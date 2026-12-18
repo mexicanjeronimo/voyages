@@ -3,6 +3,7 @@ title: "Sian Ka'an Bakhalal - Quintana Roo"
 date: 2017-10-14
 ---
 
+
 En Maya, Sian Ka'an veut dire né du ciel et Bakhalal, entouré de roseaux. Les Itzaes mayas habiterons cette localité entre 415 et 495 après JC. Ce n'est qu'en 1461 que différents Caciques mayas fragmentés s'étableront à Bakhalal : les <a title="Ekab" href="https://es.wikipedia.org/wiki/Ekab">Ekab</a>, <a class="mw-redirect" title="Tazes" href="https://es.wikipedia.org/wiki/Tazes">Tazes</a>, <a title="Uaymil" href="https://es.wikipedia.org/wiki/Uaymil">Uaymil</a> y partiellement les <a title="Chactemal" href="https://es.wikipedia.org/wiki/Chactemal">Chactemal</a>, <a title="Cochuah" href="https://es.wikipedia.org/wiki/Cochuah">Cochuah</a>, <a class="mw-redirect" title="Cupul" href="https://es.wikipedia.org/wiki/Cupul">Cupul</a> et <a title="Chikinchel" href="https://es.wikipedia.org/wiki/Chikinchel">Chikinchel</a>. Les espagnols profiterons de cette fragmentation pour conquérir la région et la batiseront Salamanca de Bacalar en 1545, aujourd'hui connue sous le nom de Bacalar.
 
 📍 <a href="https://www.google.com/maps/search/?api=1&query=Bacalar%2C%20Quintana%20Roo%2C%20Mexique" target="_blank" rel="noopener">Google Maps</a>
@@ -100,3 +101,4 @@ Les stromatolites
 &nbsp;
 
 &nbsp;
+

@@ -3,6 +3,7 @@ title: "Popocatépetl, Paso de Cortés"
 date: 2017-11-14
 ---
 
+
 Le Popocatepetl est un volcan situé entre les villes de Puebla à l'ouest (43 km), Mexico au sud-est (70 km). En Nahuatl, Popocatepetl signifie montagne qui fume. Le Popocatepetl est lié à l'Iztacihuatl, un autre volcan éteins, au nord par un col qui se nomme Paso de Cortés, accessible au grand public. Il est âgé de 730 000 ans et son altitude est de 5500 mètres.
 
 <img class="alignnone size-full wp-image-1739" src="https://wejeros.wordpress.com/wp-content/uploads/2017/11/map1.png" alt="map.png" width="1349" height="635" />
@@ -26,3 +27,4 @@ Si toute la zone autour du volcan est peuplée (26 millions d'habitants), ce n'e
 <figure><img class="alignnone size-full wp-image-1755" src="imgp9855-large.jpg" alt="IMGP9855 (Large)" width="1631" height="1080" /><figcaption>Les cendres du Popocatepetl</figcaption></figure>
 
 <img class="alignnone size-full wp-image-1751" src="imgp9824-large.jpg" alt="IMGP9824 (Large)" width="1631" height="1080" />
+
