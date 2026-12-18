@@ -26,6 +26,7 @@
   button.mini { background:#eee; color:var(--ink); border:0; border-radius:6px;
                padding:.3rem .55rem; font-size:.9rem; margin:.2rem .2rem 0 0; }
   button:disabled { background:#bbb; cursor:default; }
+  button.danger { background:var(--err); }
   .hint { font-size:.8rem; color:var(--muted); margin-top:.3rem; }
   #log { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; }
   #log .ok { color:var(--ok); } #log .err { color:var(--err); }
@@ -96,6 +97,7 @@
 Les photos sont redimensionnées à 1920 px avant l'envoi.</p>
 
   <button id="save" onclick="save()">Publier</button>
+  <button id="delpost" class="danger" onclick="delArticle()" hidden>🗑 Supprimer cet article</button>
   <p class="hint" id="repub-hint"></p>
 
   <details id="rawbox" hidden>
@@ -164,6 +166,7 @@ function setMode(m){
   $("pick-row").hidden = (m !== "edit");
   $("rawbox").hidden = (m !== "edit");
   $("save").textContent = (m === "new") ? "Publier" : "Enregistrer les modifications";
+  $("delpost").hidden = (m !== "edit");
   $("repub-hint").textContent = (m === "new")
     ? "Republier le même billet : gardez exactement le même titre et la même date, l'article sera remplacé."
     : "";
@@ -205,6 +208,21 @@ function put(path, content, msg, isBase64){
   }).then(function(r){
     if (r.status === 201 || r.status === 200) return r.json();
     return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
+  });
+}
+
+function apiDelete(path, msg){
+  var s = S();
+  return apiGet(path).catch(function(){ return null; }).then(function(j){
+    if (!j) return null;
+    return fetch("https://api.github.com/repos/" + s.user + "/" + s.repo + "/contents/" + path, {
+      method: "DELETE",
+      headers: { "Authorization": "Bearer " + s.token, "Accept": "application/vnd.github+json" },
+      body: JSON.stringify({ message: msg, sha: j.sha })
+    }).then(function(r){
+      if (r.status === 200) return r.json();
+      return r.json().then(function(e){ throw new Error((e.message || "Erreur") + " (HTTP " + r.status + ")"); });
+    });
   });
 }
 
@@ -487,6 +505,38 @@ function bodyToBlocks(body){
     });
   });
   return blocks;
+}
+
+function delArticle(){
+  if (MODE !== "edit") return;
+  if (!CUR.folder){ log("Ouvrez d'abord l'article à supprimer dans la liste.", "err"); return; }
+  var folder = CUR.folder;
+  if (!confirm("Supprimer définitivement cet article (« " + $("title").value + " ») ET ses " + CUR.files.length + " photo(s) du site ?")) return;
+  if (!confirm("Dernière confirmation : la suppression est DÉFINITIVE. Le site se mettra à jour dans 1 à 2 minutes. Continuer ?")) return;
+  $("delpost").disabled = true;
+  var n = 0;
+  var chain = Promise.resolve();
+  CUR.files.forEach(function(f){
+    chain = chain.then(function(){
+      return apiDelete("content/posts/" + folder + "/" + f, "Suppression : " + folder + "/" + f)
+        .then(function(){ n++; });
+    });
+  });
+  chain.then(function(){
+    return apiDelete("content/posts/" + folder + "/index.md", "Suppression article : " + folder);
+  }).then(function(){
+    log("Article supprimé ✔ (" + n + " photo(s) + texte). Le site se met à jour dans 1 à 2 minutes.", "ok");
+    $("result").innerHTML = "<div class='done'>Article supprimé ✔<br><a href='" + siteBase() + "'>Voir le blog</a></div>";
+    CUR = { folder:null, fm:"", blocks:[], files:[] };
+    $("title").value = ""; $("trip").value = ""; $("places").value = "";
+    $("date").value = new Date().toISOString().slice(0,10);
+    renderBlocks();
+    listArticles();
+  }).catch(function(e){
+    log("ÉCHEC : " + e.message, "err");
+  }).finally(function(){
+    $("delpost").disabled = false;
+  });
 }
 
 /* ---------- Enregistrement ---------- */
