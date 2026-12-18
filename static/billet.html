@@ -276,7 +276,7 @@ function escCap(c){
 }
 function photoMd(name, caption){
   var c = (caption || "").trim();
-  if (c) return "\n<figure><img src=\"" + name + "\" alt=\"" + escCap(c) + "\<figcaption>" + escCap(c) + "</figcaption></figure>\n";
+  if (c) return "\n<figure><img src=\"" + name + "\" alt=\"" + escCap(c) + "\"><figcaption>" + escCap(c) + "</figcaption></figure>\n";
   return "\n![](" + name + ")\n";
 }
 
