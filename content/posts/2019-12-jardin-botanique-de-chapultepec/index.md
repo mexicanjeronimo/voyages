@@ -1,18 +1,22 @@
 ---
 title: "Jardin Botanique de Chapultepec"
 date: 2019-12-18
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>Pour échapper un peu au brouhaha de la grande ville, nous sommes allé au parc de Chapultepec. C'est un poumon de Mexico, qui occupe 500 hectares autour d'une colline d'où s'érrige le Château de Chapultepec où vécu l'empereur Maximilien et l'impératrice Carlota. Autour du parc on trouve le musée national d'anthropologie, un petit joyau que nous connaissons bien et où il est toujours intéressant de revenir.</p>
+<p>Pour échapper un peu au brouhaha de la grande ville, nous sommes allés au parc de Chapultepec. C'est un poumon de Mexico, qui occupe 500 hectares autour d'une colline d'où s'érige le Château de Chapultepec où vécut l'empereur Maximilien et l'impératrice Carlota. Autour du parc on trouve le musée national d'anthropologie, un petit joyau que nous connaissons bien et où il est toujours intéressant de revenir.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Nous choisissons de passer au jardin botanique où il y a 800 ans, Nezahualcóyotl planta des ahuehuetes, un ciprés qui peut atteindre des tailles gigantesques et qui aime bien l'eau.</p>
+<p>Nous choisissons de passer au jardin botanique où il y a 800 ans, Nezahualcóyotl planta des ahuehuetes, un cyprès qui peut atteindre des tailles gigantesques et qui aime bien l'eau.</p>
 
 <!-- /wp:paragraph -->
 
@@ -48,7 +52,7 @@ date: 2019-12-18
 
 <!-- wp:paragraph -->
 
-<p>Certaines espèces d'arbres comme la ceïba des zones plus chaudes du sud du Mexique (le Yucatan) commencent à s'implanter à Mexico, à 2000 mètres d'altitude, preuve du changement climatique.</p>
+<p>Certaines espèces d'arbres comme la ceiba des zones plus chaudes du sud du Mexique (le Yucatan) commencent à s'implanter à Mexico, à 2000 mètres d'altitude, preuve du changement climatique.</p>
 
 <!-- /wp:paragraph -->
 
