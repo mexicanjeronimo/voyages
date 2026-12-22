@@ -7,8 +7,8 @@ lieux:
   - "Ciudad de Mexico"
 ---
 
-De retour de Mineral el Chico chez la tia Berta mercredi, nous profiterons d'un agréable après-midi ensoleillé pour visiter avec le cousin Eric. Je l'ai connu il y a 17 ans il avait 5 ans... ça ne rajeunit pas. Maintenant il nous guide et prends soin de nous.
-Il a rapidement laissé les étude pour être opérateur téléphérique pour une entreprise américaine. L'emploi est dur et il fait une pose en se demandant s'il va lancer un petit commerce de tshirt serigraphiés.
+De retour de Mineral el Chico chez la tia Berta mercredi, nous avons profité d'un agréable après-midi ensoleillé pour visiter avec le cousin Eric. Je l'ai connu il y a 17 ans il avait 5 ans... ça ne rajeunit pas. Maintenant il nous guide et prend soin de nous.
+Il a rapidement laissé les études pour être opérateur téléphérique pour une entreprise américaine. L'emploi est dur et il fait une pause en se demandant s'il va lancer un petit commerce de t-shirts sérigraphiés.
 
 
 <figure><img src="photo-1.jpg" alt="Sur la route entre Pachuca et CDMX"><figcaption>Sur la route entre Pachuca et CDMX</figcaption></figure>
@@ -21,7 +21,7 @@ Il a rapidement laissé les étude pour être opérateur téléphérique pour un
 
 <figure><img src="photo-5.jpg" alt="Station de Métro Zocalo et murs végétaux"><figcaption>Station de Métro Zocalo et murs végétaux</figcaption></figure>
 Visite du musée d'art moderne:
-On aura la chance de voir différentes oeuvres importantes comme les 2 Fridas, très connu, ou la gallerie de Remedios Varos, Siqueiros, Orozco ou Diego Rivera entre autres. Le musée en lui-même est de forme organique et intégré à la nature environnante du parc de Chapultepec.
+On aura la chance de voir différentes œuvres importantes comme les 2 Fridas, très connues, ou la galerie de Remedios Varo, Siqueiros, Orozco ou Diego Rivera entre autres. Le musée en lui-même est de forme organique et intégré à la nature environnante du parc de Chapultepec.
 
 
 <figure><img src="photo-6.jpg" alt="Siqueiros"><figcaption>Siqueiros</figcaption></figure>
@@ -30,7 +30,7 @@ On aura la chance de voir différentes oeuvres importantes comme les 2 Fridas, t
 
 <figure><img src="photo-8.jpg" alt="Les 2 Fridas"><figcaption>Les 2 Fridas</figcaption></figure>
 Visite du musée d'art populaire du centre historique :
-Un musée très complet où de nombreuses oeuvres actuelles de l'art mexican traditionnel et artisanal sont représentés avec plein de variations et d'œuvres assez singulières : arboles de vida, alebrijes, huipiles et autres textiles traditionnels...
+Un musée très complet où de nombreuses œuvres actuelles de l'art mexicain traditionnel et artisanal sont représentées avec plein de variations et d'œuvres assez singulières : arboles de vida, alebrijes, huipiles et autres textiles traditionnels...
 
 
 <figure><img src="photo-9.jpg" alt="Magnifique 'bocho' ou coccinelle en perles à la façon des Huitcholes"><figcaption>Magnifique 'bocho' ou coccinelle en perles à la façon des Huitcholes</figcaption></figure>
@@ -45,7 +45,7 @@ Un musée très complet où de nombreuses oeuvres actuelles de l'art mexican tra
 
 <figure><img src="photo-14.jpg" alt="Nopales"><figcaption>Nopales</figcaption></figure>
 La taqueria :
-Impossible de passer à côté des classiques tacos al pastor ou de arachera remplis de coriandre, oignons et sauces pimentées.
+Impossible de passer à côté des classiques tacos al pastor ou de arrachera remplis de coriandre, oignons et sauces pimentées.
 
 
 ![](photo-15.jpg)
@@ -72,7 +72,7 @@ Une peinture murale nous rappelle de grandes vérités de notre monde moderne et
 
 ![](photo-24.jpg)
 Le restaurant Ecosentli :
-Daniel, anthropologue reconvertis, s'est mis à mettre en avant le maïs dans une des rues de Coyoacan. La nourriture y est excellente, les tortillas de maïs criollo (paysans) parfaitement cuisinées et le café délicieux. La nourriture traditionnelle est mis en avant avec des qualités de chef. Excellent endroit qui nous change des puestos de tacos de rue, délicieux également mais souvent trop gras.
+Daniel, anthropologue reconverti, s'est mis à mettre en avant le maïs dans une des rues de Coyoacan. La nourriture y est excellente, les tortillas de maïs criollo (paysans) parfaitement cuisinées et le café délicieux. La nourriture traditionnelle est mise en avant avec des qualités de chef. Excellent endroit qui nous change des puestos de tacos de rue, délicieux également mais souvent trop gras.
 
 Ecosentli
 Calle Presidente Venustiano Carranza 138, Coyoacán, Mexico City
@@ -83,14 +83,14 @@ Calle Presidente Venustiano Carranza 138, Coyoacán, Mexico City
 ![](photo-26.jpg)
 Boutique de groupes d'artisans de Chiapas (Yolotl) et Tabasco :
 Une excellente rencontre avec les 2 filles qui tiennent ce magasin. 
-Yolotl propose les produit d'un groupe d'une cinquantaine de femmes qui tissent et bordent de magnifiques vêtements. Chouette de voir ce type d'initiative vivre en plein centre de la grande capitale.
+Yolotl propose les produits d'un groupe d'une cinquantaine de femmes qui tissent et brodent de magnifiques vêtements. Chouette de voir ce type d'initiative vivre en plein centre de la grande capitale.
 
 Alameda, Calle Dr Mora 9, Colonia Centro, Cuahautemoc, Ciudad de Mexico
 
 Bibliothèque Vasconcellos:
-Impressionnante bibliothèque Vasconcelos, proche du marché el Chopo et le la place de las 3 culturas. Cet edifice magnifique, regroupe jusqu'à 1,5 millions de livres et est entouré d'un jardin botanique. Elle est l'œuvre de l'architecte Alberto Kalach et fut inauguré en 2006.
-L'hommage est rendu à Vasconselo, homme politique, educateur et philosophe actif dans la révolution mexicaine et la lutte contre la dictature de Porfirio Diaz.
-La représentation par Orozco d'un squelette de baleine prends sa place dans la nèphe du milieu.
+Impressionnante bibliothèque Vasconcelos, proche du marché el Chopo et la place de las 3 culturas. Cet édifice magnifique, regroupe jusqu'à 1,5 millions de livres et est entouré d'un jardin botanique. Elle est l'œuvre de l'architecte Alberto Kalach et fut inauguré en 2006.
+L'hommage est rendu à Vasconcelos, homme politique, éducateur et philosophe actif dans la révolution mexicaine et la lutte contre la dictature de Porfirio Díaz.
+La représentation par Orozco d'un squelette de baleine prend sa place dans la nef du milieu.
 L'espace peut accueillir 5000 personnes et est pensé comme un véritable lieu de vie.
 
 
