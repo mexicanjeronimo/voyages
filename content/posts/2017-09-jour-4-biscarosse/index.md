@@ -1,6 +1,11 @@
 ---
 title: "Jour 4 Biscarosse - Vélodyssée"
 date: 2017-09-01
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Biscarrosse"
+  - "Dune du Pilat"
 ---
 
 
@@ -8,7 +13,7 @@ date: 2017-09-01
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1454628345.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1454628345.jpg" alt="" class="wp-image-413 alignnone size-full" width="1920" height="2560"></a>
 
-J'ai ensuite pris le ferry jusqu'au Pyla. Le soleil est heureusement revenu ce qui m'a permis de me secher.
+J'ai ensuite pris le ferry jusqu'au Pyla. Le soleil est heureusement revenu ce qui m'a permis de me sécher.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-936578906.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-936578906.jpg" alt="" class="wp-image-417 alignnone size-full" width="3000" height="2250"></a>
 
@@ -24,7 +29,7 @@ J'ai longé la dune du Pyla, absolument impressionnante. J'ai ensuite continué 
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-476868471.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-476868471.jpg" alt="" class="wp-image-414 alignnone size-full" width="3000" height="2250"></a>
 
-La bonne surprise finale fut le camping de l'écureuil au bord du lac avec un tarif tout à fait exceptionnel spécial vélodyssée. Jacusi, piscine et douche chaude ont été le point final inespérés de cette journée. Pas que je sois fan de jacusi, mais après une bonne journée de vélo, c'est quand même royal.
+La bonne surprise finale fut le camping de l'écureuil au bord du lac avec un tarif tout à fait exceptionnel spécial vélodyssée. Jacuzzi, piscine et douche chaude ont été le point final inespéré de cette journée. Pas que je sois fan de jacuzzi, mais après une bonne journée de vélo, c'est quand même royal.
 
 À bientôt les loulous, allez me détestez pas trop por favor ;-).
 
