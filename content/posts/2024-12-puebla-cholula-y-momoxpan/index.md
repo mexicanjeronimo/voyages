@@ -1,6 +1,12 @@
 ---
 title: "Puebla, Cholula y Momoxpan"
 date: 2024-12-30
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Puebla"
+  - "Cholula"
+  - "Momoxpan"
 ---
 
 
@@ -12,13 +18,13 @@ date: 2024-12-30
 
 <!-- wp:paragraph -->
 
-<p>Itzayana et Gwen sont toujours bien malades, nous sommes contraints de changer nos plans de voyage et d’annuler notre passage par Morelia et San Miguel de Allende et finalement San Miguel de Allende. Le Mexique est toujours un pays où le lâcher prise est important, chose pas forcément facile pour moi, mais j’ai toujours pensé que ce sont ces épreuves qui nous aident à devenir meilleur et ne pas sombrer dans les tréfonds de nos travers mentaux.</p>
+<p>Itzayana et Gwen sont toujours bien malades, nous sommes contraints de changer nos plans de voyage et d’annuler notre passage par Morelia et, finalement, San Miguel de Allende. Le Mexique est toujours un pays où le lâcher prise est important, chose pas forcément facile pour moi, mais j’ai toujours pensé que ce sont ces épreuves qui nous aident à devenir meilleur et ne pas sombrer dans les tréfonds de nos travers mentaux.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>N’étant pas moi-même hors service, je laisse mes petites femmes entre de bonnes mains, avec la <em>tia</em> Berta et ses enfants. Je prends la direction du sud de Mexico, Puebla pour revoir mes amis et quasi famille, Fernando, Mela, Irene et Ando à Momoxpan, également Abel un ami en lien avec mes thématiques du «&nbsp;campo&nbsp;» (el campo, le champ, terminologie pour englober le monde agricole). Je retourne sur les lieux où il y a 20 ans, j’étudiais mon mastère en stratégie de développement agricole dans l’excellent Colegio de Postraduado, campus Puebla.</p>
+<p>N’étant pas moi-même hors service, je laisse mes petites femmes entre de bonnes mains, avec la <em>tia</em> Berta et ses enfants. Je prends la direction du sud de Mexico, Puebla pour revoir mes amis et quasi famille, Fernando, Mela, Irene et Ando à Momoxpan, également Abel un ami en lien avec mes thématiques du «&nbsp;campo&nbsp;» (el campo, le champ, terminologie pour englober le monde agricole). Je retourne sur les lieux où il y a 20 ans, j’étudiais mon mastère en stratégie de développement agricole dans l’excellent Colegio de Postgraduados, campus Puebla.</p>
 
 <!-- /wp:paragraph -->
 
@@ -42,7 +48,7 @@ date: 2024-12-30
 
 <!-- wp:paragraph -->
 
-<p>Je prends le temps de vaguer dans le <em>pueblo</em> de Momoxpan qui lie la mégapole de Puebla à Cholula (qui était la principale ville préhispanique de cette région avant l’arrivée des espagnols). Momoxpan reste pour autant toujours autant ancré dans la vie de village, comme Cholula (qui pourtant fait la taille d’une ville avec ses 300 000 habitants). Les fêtes religieuses se succèdent avec tout le syncrétisme chrétien et préhispanique qui se retrouve tant au Mexique&nbsp;: réveils à 5 h du matin par des lancés de «&nbsp;cohetes», les feux d’artifices et pétards, fêtes du village avec des bandes traditionnelles (<a href="https://youtu.be/Zb9gfdGf1BE">écouter ici mon enregistrement</a>)…</p>
+<p>Je prends le temps de vadrouiller dans le <em>pueblo</em> de Momoxpan qui lie la mégapole de Puebla à Cholula (qui était la principale ville préhispanique de cette région avant l’arrivée des Espagnols). Momoxpan reste pour autant toujours autant ancré dans la vie de village, comme Cholula (qui pourtant fait la taille d’une ville avec ses 300 000 habitants). Les fêtes religieuses se succèdent avec tout le syncrétisme chrétien et préhispanique qui se retrouve tant au Mexique&nbsp;: réveils à 5 h du matin par des lancés de «&nbsp;cohetes», les feux d’artifices et pétards, fêtes du village avec des bandes traditionnelles (<a href="https://youtu.be/Zb9gfdGf1BE">écouter ici mon enregistrement</a>)…</p>
 
 <!-- /wp:paragraph -->
 
@@ -54,7 +60,7 @@ date: 2024-12-30
 
 <!-- wp:paragraph -->
 
-<p>Le dimanche matin, nous irons manger une <em>rica barbacoa</em> en famille, un plat de fête qui demande une préparation laborieuse et donc couteuse. Summum du summu, les tortillas faites "<em>a mano</em>" sont de maïs bleu <em>criollo</em>.</p>
+<p>Le dimanche matin, nous irons manger una <em>rica barbacoa</em> en famille, un plat de fête qui demande une préparation laborieuse et donc coûteuse. Summum du summum, les tortillas faites "<em>a mano</em>" sont de maïs bleu <em>criollo</em>.</p>
 
 <!-- /wp:paragraph -->
 
@@ -154,7 +160,7 @@ date: 2024-12-30
 
 <!-- wp:paragraph -->
 
-<p>Une diversité de représentations de l'humain impresionnante.</p>
+<p>Une diversité de représentations de l'humain impressionnante.</p>
 
 <!-- /wp:paragraph -->
 
