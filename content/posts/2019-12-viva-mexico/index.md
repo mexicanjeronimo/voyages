@@ -1,12 +1,17 @@
 ---
 title: "Viva México!"
 date: 2019-12-14
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Saintes"
+  - "Paris"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>C'est le début du voyage pour México. Comme dit Itzayana ça va être long! Je vous laisse son "schéma" du trajet que nous allons réaliser. C'est incroyable car elle à imaginé d'elle même cette représentation, à partir de l'observation des plans de bus. J'avoue avoir une mémoire visuelle et utiliser beaucoup ce mode là. </p>
+<p>C'est le début du voyage pour México. Comme dit Itzayana ça va être long ! Je vous laisse son "schéma" du trajet que nous allons réaliser. C'est incroyable car elle a imaginé d'elle-même cette représentation, à partir de l'observation des plans de bus. J'avoue avoir une mémoire visuelle et utiliser beaucoup ce mode-là. </p>
 
 <!-- /wp:paragraph -->
 
