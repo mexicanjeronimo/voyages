@@ -1,12 +1,16 @@
 ---
 title: "La boda"
 date: 2019-12-19
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Oaxaca"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>Notre venue à Oaxaca est motivé par le mariage de deux amis dont mon ancien colocataire et collègue Oaxaqueño. </p>
+<p>Notre venue à Oaxaca est motivée par le mariage de deux amis dont mon ancien colocataire et collègue Oaxaqueño. </p>
 
 <!-- /wp:paragraph -->
 
