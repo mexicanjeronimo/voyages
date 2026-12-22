@@ -1,18 +1,22 @@
 ---
 title: "Centro historico"
 date: 2024-12-16
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>Aujourd'hui nous avons flanné au <em>centro</em> historique de la ville de Mexico. Un bon bain de foule alors que le Mexique entre dans le "<em>Guadalupe reyes</em>", période entre la célébration de la vierge miraculeuse de Guadalupe, Noël et les rois mages. Le Mexique n'est pas fait pour ceux qui n'aiment pas le bruit et la multitude.</p>
+<p>Aujourd'hui nous avons flâné au <em>centro</em> historique de la ville de Mexico. Un bon bain de foule alors que le Mexique entre dans le "<em>Guadalupe reyes</em>", période entre la célébration de la vierge miraculeuse de Guadalupe, Noël et les rois mages. Le Mexique n'est pas fait pour ceux qui n'aiment pas le bruit et la multitude.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Premier passage par "Bellas Artes", entre le parque Alameda et la Torre Latino (qui a résisté aux différents tremblements de terre de la ville depuis sa construction en 1956 malgré sa hauteur honorable de 182 mètres). Le palais des beaux arts est un monument construit entre 1904 et 1934 (en pleine révolution mexicaine) et qui mélange les styles Art Nouveau, Néo-Classique et Art Déco. Ce bâtiment sert de salle de spectacle pour des opérats et des ballets.</p>
+<p>Premier passage par "Bellas Artes", entre le parque Alameda et la Torre Latino (qui a résisté aux différents tremblements de terre de la ville depuis sa construction en 1956 malgré sa hauteur honorable de 182 mètres). Le palais des beaux arts est un monument construit entre 1904 et 1934 (en pleine révolution mexicaine) et qui mélange les styles Art Nouveau, Néo-Classique et Art Déco. Ce bâtiment sert de salle de spectacle pour des opéras et des ballets.</p>
 
 <!-- /wp:paragraph -->
 
@@ -42,7 +46,7 @@ date: 2024-12-16
 
 <!-- wp:paragraph -->
 
-<p>A une encablure de Bellas Artes en allant vers le zocalo, nous sommes passés par la Casa de los Azulejos qui abrite une chaîne de magasin où nous avons pris un almuerzo (un petit déjeuner costaud typique du Mexique) avec un tamal de cochinita pibil.</p>
+<p>À une encablure de Bellas Artes en allant vers le zocalo, nous sommes passés par la Casa de los Azulejos qui abrite une chaîne de magasin où nous avons pris un almuerzo (un petit déjeuner costaud typique du Mexique) avec un tamal de cochinita pibil.</p>
 
 <!-- /wp:paragraph -->
 
