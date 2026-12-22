@@ -1,14 +1,16 @@
 ---
 title: "1750 kilomètres, une petite rétrospective"
 date: 2017-09-23
+voyages:
+  - "France-Espagne à vélo 2017"
 ---
 
 
-Entre La Rochelle et Carthagene, j'aurais parcourus un peu plus de 1750 kilomètres à une vitesse moyenne de 15 kilomètres par heures, soit 116 heures sur la selle (dure) de mon vélo.
+Entre La Rochelle et Carthagène, j'ai parcouru un peu plus de 1750 kilomètres à une vitesse moyenne de 15 kilomètres par heure, soit 116 heures sur la selle (dure) de mon vélo.
 
 J'aurais mis 23 jours, dont &nbsp;6 journées de repos, soit 17 jours de pédalage avec entre 60 et 150 kilomètres de vélo par jour.
 
-Voici la composition de la route:
+Voici la composition de la route :
 
 60% du chemin sur des pistes cyclables et voies vertes.
 
@@ -30,13 +32,13 @@ Voici la composition de la route:
 
 30% du chemin sur des chemins agricoles ou routes secondaires assez sécurisés.
 
-10% sur quels tronçons de nationales assez transitées.
+10% sur quelques tronçons de nationales assez transitées.
 
 Un Vélo simple, un VTC en acier, confortable, chargé avec l'essentiel (matériel de bivouac), mon GPS avec le téléphone et quelques accessoires auront bien facilité les choses.
 
-Les crevaisons auraient pu être évités avec des pneus plus fiables.
+Les crevaisons auraient pu être évitées avec des pneus plus fiables.
 
-Je le suis senti un peu seul, surtout au début. D'une part j'étais en France au moment du retour au travail. Et là tu te dis "yes", je suis en vacance. D'autre part, plus on avance moins j'ai eu peur d'aborder les autres. On apprécie une simple discussion sur le temps qu'il fait. De plus, les Espagnols sont plus spontanés et curieux. Et je pense qu'on réapprend aussi à vivre avec soi même.
+Je me suis senti un peu seul, surtout au début. D'une part j'étais en France au moment du retour au travail. Et là tu te dis "yes", je suis en vacances. D'autre part, plus on avance moins j'ai eu peur d'aborder les autres. On apprécie une simple discussion sur le temps qu'il fait. De plus, les Espagnols sont plus spontanés et curieux. Et je pense qu'on réapprend aussi à vivre avec soi même.
 
 J'ai perdu plusieurs kilogrammes et je retrouve une forme qui me va bien. Maintenant, je vais essayer de la garder ce qui est une autre paire de manche.
 
