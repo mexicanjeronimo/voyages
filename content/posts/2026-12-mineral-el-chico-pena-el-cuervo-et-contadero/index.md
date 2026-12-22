@@ -26,7 +26,7 @@ Rien de mieux qu'une randonnée pour parcourir le parc naturel. Afin de rejoindr
 
 Visite du pueblo mágico :
 
-Au moment du déjeuner (en vrai, nous n'avons pas faim vu le copieux petit déjeuner que nous avons pris), nous irons nous promener dans le pueblo mágico (dénomination des plus beaux villages du Mexique), et manger des quesadillas. Nous sommes tombés sur les quesadillas les plus grosses que nous n'ayons jamais vues (et mangées) : près de 70 cm de long ! Heureusement que je n'avais pas faim et que je n'en avais commandé qu'une. Le huitlacoche qui garnit ma quesadilla (donc une tortilla avec du fromage) n'est autre que la maladie des graines de maïs, le charbon, un champignon, qui pour les Mexicains est un mets fameux.
+Au moment du déjeuner (en vrai, nous n'avons pas faim vu le copieux petit déjeuner que nous avons pris), nous irons nous promener dans le pueblo mágico (dénomination des plus beaux villages du Mexique), et manger des quesadillas. Nous sommes tombés sur les quesadillas les plus grosses que nous ayons jamais vues (et mangées) : près de 70 cm de long ! Heureusement que je n'avais pas faim et que je n'en avais commandé qu'une. Le huitlacoche qui garnit ma quesadilla (donc une tortilla avec du fromage) n'est autre que la maladie des graines de maïs, le charbon, un champignon, qui pour les Mexicains est un mets fameux.
 
 ![](photo-5.jpg)
 
