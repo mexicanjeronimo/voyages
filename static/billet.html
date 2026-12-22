@@ -287,6 +287,9 @@ function imgPreview(b){
 function escCap(c){
   return c.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
+function unescCap(c){
+  return c.replace(/&quot;/g, String.fromCharCode(34)).replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#39;/g, String.fromCharCode(39)).replace(/&amp;/g, "&");
+}
 
 function renderBlocks(){
   var c = $("blocks");
@@ -494,7 +497,7 @@ function bodyToBlocks(body){
     if (fig){
       var cap = "";
       var fc = p.match(/<figcaption>([\s\S]*?)<\/figcaption>/);
-      if (fc) cap = fc[1].trim();
+      if (fc) cap = unescCap(fc[1].trim());
       blocks.push({ type:"img", src: fig[1], data: null, caption: cap });
       return;
     }
