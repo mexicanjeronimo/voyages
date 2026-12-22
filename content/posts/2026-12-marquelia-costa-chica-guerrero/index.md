@@ -21,9 +21,9 @@ Nous attendons la famille qui arrive des 4 coins du Mexique pour l'anniversaire 
 Les retrouvaillent le soir sont émouvantes mais "zou", au lit pas trop tard car la fête commence demain.
 
 
-<figure><img src="photo-1.jpg" alt="Gwen &amp;quot;disfrutando&amp;quot; le hamac."><figcaption>Gwen &amp;quot;disfrutando&amp;quot; le hamac.</figcaption></figure>
+<figure><img src="photo-1.jpg" alt="Gwen &quot;disfrutando&quot; le hamac."><figcaption>Gwen &quot;disfrutando&quot; le hamac.</figcaption></figure>
 
-<figure><img src="photo-2.jpg" alt="Il est 7-8h du matin, les pêcheurs reviennent avec les prises qui servirons aux petits restaurants &amp;quot;palapas&amp;quot;, constructions éphémères en bords de plage qui laissent la côte sans perturbation bétonnées massives comme dans d'autres endroits."><figcaption>Il est 7-8h du matin, les pêcheurs reviennent avec les prises qui servirons aux petits restaurants &amp;quot;palapas&amp;quot;, constructions éphémères en bords de plage qui laissent la côte sans perturbation bétonnées massives comme dans d'autres endroits.</figcaption></figure>
+<figure><img src="photo-2.jpg" alt="Il est 7-8h du matin, les pêcheurs reviennent avec les prises qui servirons aux petits restaurants &quot;palapas&quot;, constructions éphémères en bords de plage qui laissent la côte sans perturbation bétonnées massives comme dans d'autres endroits."><figcaption>Il est 7-8h du matin, les pêcheurs reviennent avec les prises qui servirons aux petits restaurants &quot;palapas&quot;, constructions éphémères en bords de plage qui laissent la côte sans perturbation bétonnées massives comme dans d'autres endroits.</figcaption></figure>
 
 <figure><img src="photo-3.jpg" alt="La vie dans le hamac au bord de la plage... on mets un bon coup de frein au rythme un peu efreinné depuis notre arrivée."><figcaption>La vie dans le hamac au bord de la plage... on mets un bon coup de frein au rythme un peu efreinné depuis notre arrivée.</figcaption></figure>
 
