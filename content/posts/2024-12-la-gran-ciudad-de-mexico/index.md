@@ -1,6 +1,10 @@
 ---
 title: "La gran ciudad de Mexico"
 date: 2024-12-14
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
@@ -12,13 +16,13 @@ date: 2024-12-14
 
 <!-- wp:paragraph -->
 
-<p>Tiling tiling tiling... ce son résonne dans la rue pour indiquer que les éboueurs sont là. Que de souvenir de ces années passées au mexique où il fallait courrir pour ne pas perdre l'opportunité d'évacuer les "basuras". C'est toute une institution et l'organisation qu'il y a derrière, en grande partie informelle pour ce qui est du recyclage, est absolument extraordinaire quand on met en perspective la taille incroyable de cette grande ville.</p>
+<p>Tiling tiling tiling... ce son résonne dans la rue pour indiquer que les éboueurs sont là. Que de souvenirs de ces années passées au Mexique où il fallait courir pour ne pas perdre l'occasion d'évacuer les "basuras". C'est toute une institution et l'organisation qu'il y a derrière, en grande partie informelle pour ce qui est du recyclage, est absolument extraordinaire quand on met en perspective la taille incroyable de cette grande ville.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Les contrastes sont là, toutes les personnes n'ont pas la même vie. C'est toujours essentiel de s'en rappeller pour repenser notre quotidient.</p>
+<p>Les contrastes sont là, toutes les personnes n'ont pas la même vie. C'est toujours essentiel de s'en rappeler pour repenser notre quotidien.</p>
 
 <!-- /wp:paragraph -->
 
@@ -30,7 +34,7 @@ date: 2024-12-14
 
 <!-- wp:paragraph -->
 
-<p>Les tortillas sont là. Ici un moulin de nixtamal qui produit des tonnes de pates pour la fabrication de tortillas dans les tortillerias de la ville. Au dessus de cette pièce, un silo de maïs, lien intime avec la central de abasto (marché de gros) où les paysans de tout le pays viennent livrer leurs marchandises.</p>
+<p>Les tortillas sont là. Ici un moulin de nixtamal qui produit des tonnes de pâtes pour la fabrication de tortillas dans les tortillerias de la ville. Au dessus de cette pièce, un silo de maïs, lien intime avec la central de abasto (marché de gros) où les paysans de tout le pays viennent livrer leurs marchandises.</p>
 
 <!-- /wp:paragraph -->
 
@@ -42,7 +46,7 @@ date: 2024-12-14
 
 <!-- wp:paragraph -->
 
-<p>Au fond, on observe un bougainvillier immence et une "nochebuena" ou poinsettia (arbre rouge). Dans le même quartier, en plein centre ville, dans la colonia "Ninos heroes", on trouve un avocatier et un citronnier.</p>
+<p>Au fond, on observe un bougainvillier immense et une "nochebuena" ou poinsettia (arbre rouge). Dans le même quartier, en plein centre-ville, dans la colonia "Ninos heroes", on trouve un avocatier et un citronnier.</p>
 
 <!-- /wp:paragraph -->
 
@@ -54,13 +58,13 @@ date: 2024-12-14
 
 <!-- wp:paragraph -->
 
-<p>La ville de Mexico évolue avec une utilisation de plus en plus généralisée du vélo (une vraie politique publique qui à inicié il y a quelques années).</p>
+<p>La ville de Mexico évolue avec une utilisation de plus en plus généralisée du vélo (une vraie politique publique qui a été initié il y a quelques années).</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Une bonne partie de nos amis et famille qui vivent dans la ciudad utilisent activement ce moyen de transport "mas rapido" que le métro, le bus ou même le taxi.</p>
+<p>Une bonne partie de nos amis et famille qui vivent dans la ciudad utilisent activement ce moyen de transport plus rapide que le métro, le bus ou même le taxi.</p>
 
 <!-- /wp:paragraph -->
 
@@ -72,7 +76,7 @@ date: 2024-12-14
 
 <!-- wp:paragraph -->
 
-<p>El paseo, ou promenade en famille en cette première journée de voyage est si agréable. Climat tempéré, soleil, multiples postes de nouriture dans la rue. Les gens sont tous plutôt aimables et agréables. Ce bonheur de vie est propre au mexique, peut être une obligation pour supporter le rythme de ces grandes villes, de la précarité également. Je suis toujours impressionné par la résilience des gens dans ce pays.</p>
+<p>El paseo, ou promenade en famille en cette première journée de voyage est si agréable. Climat tempéré, soleil, multiples postes de nourriture dans la rue. Les gens sont tous plutôt aimables et agréables. Ce bonheur de vie est propre au Mexique, peut-être une obligation pour supporter le rythme de ces grandes villes, de la précarité également. Je suis toujours impressionné par la résilience des gens dans ce pays.</p>
 
 <!-- /wp:paragraph -->
 
@@ -84,7 +88,7 @@ date: 2024-12-14
 
 <!-- wp:paragraph -->
 
-<p>Dans la rue, au pied des immeubles, les riverains balaient devant leur porte et agrémentent du mieux qu'ils peuvent les petits terres plein existants dans cette mer de béton. Chaque quartier possède son parc et ce sont des endroits souvent très animés et apréciés par tout le monde.</p>
+<p>Dans la rue, au pied des immeubles, les riverains balaient devant leur porte et agrémentent du mieux qu'ils peuvent les petits terre-pleins existants dans cette mer de béton. Chaque quartier possède son parc et ce sont des endroits souvent très animés et appréciés par tout le monde.</p>
 
 <!-- /wp:paragraph -->
 
@@ -102,7 +106,7 @@ date: 2024-12-14
 
 <!-- wp:paragraph -->
 
-<p>Je ne sais pas si vous êtes au courant mais Trosky a été réfugié politique au Mexique et y est mort d'un assassinat. Un musée a été crée dans sa maison. Trosky cotoyais Frida Calo, Diego Rivera et d'autres penseur de cette époque riche culturellement du mexique dans les années 40.</p>
+<p>Je ne sais pas si vous êtes au courant mais Trotski a été réfugié politique au Mexique et y est mort d'un assassinat. Un musée a été créé dans sa maison. Trotski côtoyait Frida Kahlo, Diego Rivera et d'autres penseurs de cette époque riche culturellement du Mexique dans les années 40.</p>
 
 <!-- /wp:paragraph -->
 
