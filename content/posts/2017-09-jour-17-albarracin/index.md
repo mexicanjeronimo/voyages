@@ -1,12 +1,16 @@
 ---
 title: "Jour 17 Albarracín - Camino del Cid"
 date: 2017-09-15
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Albarracín"
 ---
 
 
-<span id="img_container_216" class="img_container failed">J'ai passé la journée a traverser un plateau à une altitude à 1000 mètres, le long de petits chemins de terre balisés chemin du Cid et quelques routes agricoles secondaires. La traversée permet d'apprécier au rythme du vélo, les petits pueblos agricoles ancrés dans une autre page de l'histoire. Même si l'exode rural est fort, il reste de la vie, des fêtes, de l'activité.</span>L'infrastructures agricole est aussi d'un autre âge mais sert encore aujourd'hui, avec beaucoup de canaux d'irrigation par gravité et des terrasses supportées par des murs de pierre. Les champs sont fertiles, malgré le désert environnant.
+<span id="img_container_216" class="img_container failed">J'ai passé la journée à traverser un plateau à une altitude de 1000 mètres, le long de petits chemins de terre balisés chemin du Cid et quelques routes agricoles secondaires. La traversée permet d'apprécier au rythme du vélo, les petits pueblos agricoles ancrés dans une autre page de l'histoire. Même si l'exode rural est fort, il reste de la vie, des fêtes, de l'activité.</span>L'infrastructure agricole est aussi d'un autre âge mais sert encore aujourd'hui, avec beaucoup de canaux d'irrigation par gravité et des terrasses supportées par des murs de pierre. Les champs sont fertiles, malgré le désert environnant.
 
-J'avais une bonne vitesse moyenne avec un bon vent de Nord ouest dans le dos.
+J'avais une bonne vitesse moyenne avec un bon vent de nord-ouest dans le dos.
 
 Départ de l'auberge de Baguena
 
@@ -44,9 +48,9 @@ Le paysage est ensuite devenu plus montagneux et j'ai eu droit à 300 mètres de
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1950863207.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1950863207.jpg" alt="" class="wp-image-607 alignnone size-full" width="2000" height="1500"></a>
 
-Albarracín est un village mudejar ancré dans la colline, protégée par d'imposantes murailles et tours de protection.
+Albarracín est un village mudejar ancré dans la colline, protégé par d'imposantes murailles et tours de protection.
 
-Une fête du village se préparait je l'ai quitté à contre coeur pour aller établir mon petit bivouac au dehors de la ville entre un champ de luzerne et la rivière Turia, la même qui se jette à Valence quelques kilomètres plus bas. La nuit était froide mais mon duvet bien chaud.
+Une fête du village se préparait je l'ai quitté à contre-cœur pour aller établir mon petit bivouac en dehors de la ville entre un champ de luzerne et la rivière Turia, la même qui se jette à Valence quelques kilomètres plus bas. La nuit était froide mais mon duvet bien chaud.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1044115295.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1044115295.jpg" alt="" class="wp-image-611 alignnone size-full" width="2000" height="1500"></a>
 
@@ -66,5 +70,5 @@ Une fête du village se préparait je l'ai quitté à contre coeur pour aller é
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-262395198.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-262395198.jpg" alt="" class="wp-image-614 alignnone size-full" width="2000" height="1500"></a>
 
-Jaurais parcourus 104 km aujourd'hui à une vitesse moyenne de 17 km/h.
+J'ai parcouru 104 km aujourd'hui à une vitesse moyenne de 17 km/h.
 
