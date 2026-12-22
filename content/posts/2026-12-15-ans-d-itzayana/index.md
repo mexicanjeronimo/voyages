@@ -63,12 +63,12 @@ Au programme nous avons fait : le dîner, l'ouverture des cadeaux, concours de p
 
 ![](photo-21.jpg)
 
-<figure><img src="photo-22.jpg" alt="Edgar et Gwen"><figcaption>Edgar et Gwen</figcaption></figure>
+![](photo-22.jpg)
 
-<figure><img src="photo-23.jpg" alt="Ethan"><figcaption>Ethan</figcaption></figure>
+![](photo-23.jpg)
 
-<figure><img src="photo-24.jpg" alt="Piano"><figcaption>Piano</figcaption></figure>
+![](photo-24.jpg)
 
-<figure><img src="photo-25.jpg" alt="Ethan"><figcaption>Ethan</figcaption></figure>
+![](photo-25.jpg)
 
-<figure><img src="photo-26.jpg" alt="Tania"><figcaption>Tania</figcaption></figure>
+![](photo-26.jpg)
