@@ -1,12 +1,16 @@
 ---
 title: "Hierve el Agua"
 date: 2019-12-22
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Oaxaca"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>A environ 50 km au sud de Oaxaca se trouve Hierve el Agua, l'eau qui boue. Il s'agit d'une résurgence d'eau chargé en minéraux, notamment du souffre, en haut d'une falaise ce qui a crée une formation caractéristique qui attire beaucoup de touristes. </p>
+<p>A environ 50 km au sud d'Oaxaca se trouve Hierve el Agua, l'eau qui bout. Il s'agit d'une résurgence d'eau chargée en minéraux, notamment du soufre, en haut d'une falaise ce qui a créé une formation caractéristique qui attire beaucoup de touristes. </p>
 
 <!-- /wp:paragraph -->
 
@@ -30,13 +34,13 @@ date: 2019-12-22
 
 <!-- wp:paragraph -->
 
-<p>L'entrée est payante, l'argent est géré par le pueblo et on paye aussi un droit de passage au village précèdent sur la route qui mène à ce lieu. Quelques années auparavant il y a eu des affrontements violents entre le village qui possède la mane touristique et les autres. Et pour cause, il y a rarement une redistribution juste des richesses, que ce soit au niveau des strates sociales qu'entre personnes des mêmes groupes.</p>
+<p>L'entrée est payante, l'argent est géré par le pueblo et on paye aussi un droit de passage au village précédent sur la route qui mène à ce lieu. Quelques années auparavant il y a eu des affrontements violents entre le village qui possède la manne touristique et les autres. Et pour cause, il y a rarement une redistribution juste des richesses, que ce soit au niveau des strates sociales qu'entre personnes des mêmes groupes.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>La route qui mène à Hierve el Agua está en assez mauvais état. Et je ne pense pas que ce soit dû au manque de ressources, qu'ils soient du gouvernement où de la localité, mais plus pour des intérêts spécifiques.</p>
+<p>La route qui mène à Hierve el Agua est en assez mauvais état. Et je ne pense pas que ce soit dû au manque de ressources, qu'elles soient du gouvernement ou de la localité, mais plus pour des intérêts spécifiques.</p>
 
 <!-- /wp:paragraph -->
 
@@ -66,7 +70,7 @@ date: 2019-12-22
 
 <!-- wp:paragraph -->
 
-<p>Retour au niveau de l'entrée du site: c'est quand même organisé de bric et de broc. Disons que ça a son charme dépaysant.</p>
+<p>Retour au niveau de l'entrée du site : c'est quand même organisé de bric et de broc. Disons que ça a son charme dépaysant.</p>
 
 <!-- /wp:paragraph -->
 
