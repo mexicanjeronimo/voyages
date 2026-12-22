@@ -1,6 +1,10 @@
 ---
 title: "UNAM"
 date: 2019-12-16
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
@@ -12,7 +16,7 @@ date: 2019-12-16
 
 <!-- wp:paragraph -->
 
-<p>L'université Nationale Autonome de Mexico fut fondée en 1910, au moment de la révolution Mexicaine. Elle compte 300 000 étudiants, un système de transport interne propre, et figure parmis les meilleures universités du monde.</p>
+<p>L'université nationale autonome de Mexico fut fondée en 1910, au moment de la révolution Mexicaine. Elle compte 300 000 étudiants, un système de transport interne propre, et figure parmi les meilleures universités du monde.</p>
 
 <!-- /wp:paragraph -->
 
