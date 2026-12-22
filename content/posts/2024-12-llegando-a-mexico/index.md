@@ -1,12 +1,16 @@
 ---
 title: "Llegando a Mexico"
 date: 2024-12-13
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>L'arrivée en avion à la ville de mexico ne laisse jamais indifférente. L'immensité de la ville semble inhumaine. On imagine des villes dans la ville, une sorte de diversité de réalités qui donne le vertige. Rien que la ciudad universitaria compte 370 000 et 40 000 professeurs ! Je vous laisse comparer avec la taille de votre village ou ville. Pour nous c'est 10 fois la ville de Saintes de purs étudiants !</p>
+<p>L'arrivée en avion à la ville de Mexico ne laisse jamais indifférente. L'immensité de la ville semble inhumaine. On imagine des villes dans la ville, une sorte de diversité de réalités qui donne le vertige. Rien que la ciudad universitaria compte 370 000 étudiants et 40 000 professeurs ! Je vous laisse comparer avec la taille de votre village ou ville. Pour nous c'est 10 fois la ville de Saintes de purs étudiants !</p>
 
 <!-- /wp:paragraph -->
 
