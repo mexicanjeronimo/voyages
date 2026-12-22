@@ -1,12 +1,16 @@
 ---
-title: "Jour 12 désert de Baldenas Reales"
+title: "Jour 12 désert de Bardenas Reales"
 date: 2017-09-10
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Bardenas Reales"
 ---
 
 
 Pas mécontent d'avoir quitté la ville et son ritme, ses bruits. Même si Pampelune est magnifique. Ce doit être le fait d'être habitué à voyager en solitaire. La reprise du vélo me démangeait.
 
-Je profite de ma petite pause café du matin avec des croquetas pour écrire ce petit mot. Hier j'aurais traversé les pueblos espagnol typiques, avec des ferias pour établir mon campement à quelques encabrures de la réserve naturelle de Balderas. J'aurais pu traverser cette portion par des chemins de terre aménagés mais je n'ai pris connaissance de cette possibilité qu'une fois sur place. Dommage.
+Je profite de ma petite pause café du matin avec des croquetas pour écrire ce petit mot. Hier j'aurais traversé les pueblos espagnols typiques, avec des ferias pour établir mon campement à quelques encablures de la réserve naturelle des Bardenas. J'aurais pu traverser cette portion par des chemins de terre aménagés mais je n'ai pris connaissance de cette possibilité qu'une fois sur place. Dommage.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1889743191.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1889743191.jpg" alt="" class="wp-image-498 alignnone size-full" width="2000" height="1500"></a>
 
@@ -54,7 +58,7 @@ J'ai traversé une zone assez importante de vignes et de champs de tomates avec 
 
 Vent dans le dos et de gros nuages qui m'ont poursuivi toute la journée, je n'ai pas eu chaud. J'ai eu la chance de passer entre les gouttes.
 
-J'aurais fait 106 km en 6h30 avec une moyenne de 16 km/h et des pointes à 55km/h.
+J'ai fait 106 km en 6h30 avec une moyenne de 16 km/h et des pointes à 55km/h.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-309733193.png"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-309733193.png" alt="" class="wp-image-515 alignnone size-full" width="720" height="1280"></a>
 
