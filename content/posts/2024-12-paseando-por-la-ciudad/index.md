@@ -1,6 +1,10 @@
 ---
 title: "Paseando por la ciudad"
 date: 2024-12-15
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
@@ -12,7 +16,7 @@ date: 2024-12-15
 
 <!-- wp:paragraph -->
 
-<p>Casa de la colonia Niños heroes, splendide demeure probablement d'inspiration française du 19ème siècle (Hausmanienne) avec bien sûr des fusions des différentes cultures qui ont influencés ce pays.</p>
+<p>Casa de la colonia Niños heroes, splendide demeure probablement d'inspiration française du 19ème siècle (haussmannienne) avec bien sûr des fusions des différentes cultures qui ont influencé ce pays.</p>
 
 <!-- /wp:paragraph -->
 
