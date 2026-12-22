@@ -1,16 +1,21 @@
 ---
 title: "Jour 13 Saragosse - Canal Impérial"
 date: 2017-09-11
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Tudela"
+  - "Zaragoza"
 ---
 
 
-Avec un bon vent dans le dos, j'ai fait un magnifique itinéraire aujourd'hui en allant du désert de Baldenas, vía Arguedas puis la petite ville de Tudela (30 km) et 90 km le long du canal Impérial jusqu'à Zaragoza. Le tout à une vitesse moyenne de 19 km/h ce qui est plutôt pas mal. J'avais en tête d'arriver au camping municipal avant la nuit donc j'ai mis les bouchées doubles quand j'ai découvert à Tudela m, vers 14h00 la possibilité de faire le canal impérial.
+Avec un bon vent dans le dos, j'ai fait un magnifique itinéraire aujourd'hui en allant du désert des Bardenas, via Arguedas puis la petite ville de Tudela (30 km) et 90 km le long du canal Impérial jusqu'à Zaragoza. Le tout à une vitesse moyenne de 19 km/h ce qui est plutôt pas mal. J'avais en tête d'arriver au camping municipal avant la nuit donc j'ai mis les bouchées doubles quand j'ai découvert à Tudela, vers 14h00 la possibilité de faire le canal impérial.
 
-J'aurais croisé très peu de monde le long du canal avec une piste de graviers. Ce canal impressionnant construit au XVIII siècle avait plusieurs usages qui sont encore aujourd'hui valables: drainage, transport, irrigation des terres agricoles céréalières et aujourd'hui, hydroélectricité. Par endroits, le canal passe au dessus de routes ou d'une rivière.
+J'ai croisé très peu de monde le long du canal avec une piste de graviers. Ce canal impressionnant construit au XVIIIe siècle avait plusieurs usages qui sont encore aujourd'hui valables : drainage, transport, irrigation des terres agricoles céréalières et aujourd'hui, hydroélectricité. Par endroits, le canal passe au-dessus de routes ou d'une rivière.
 
 J'ai fait ma première chute dans une flaque d'eau beaucoup plus profonde qu'elle n'en avait l'air. Rien de grave mais je me suis retrouvé tout mouillé car je n'ai pas réussi à enlever mes pieds des cales pieds du vélo. Vive les sacoches étanches !
 
-Sur la droite j'avais le magnifique paysage des Baldenas, avec ses collines ocres dénudées par l'érosion.
+Sur la droite j'avais le magnifique paysage des Bardenas, avec ses collines ocres dénudées par l'érosion.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-263724943.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-263724943.jpg" alt="" class="wp-image-518 alignnone size-full" width="2000" height="1500"></a>
 
@@ -38,7 +43,7 @@ Itinéraire le long du canal Impérial, sur le chemin Impérial attention
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1635733485.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1635733485.jpg" alt="" class="wp-image-526 alignnone size-full" width="2000" height="1500"></a>
 
-L'arrivée, la récompense et ma tambouille typique du soir: pâtes, tomate, chorizo, oignon.
+L'arrivée, la récompense et ma tambouille typique du soir : pâtes, tomate, chorizo, oignon.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-329366680.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-329366680.jpg" alt="" class="wp-image-528 alignnone size-full" width="2000" height="2667"></a>
 
