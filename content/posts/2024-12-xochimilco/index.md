@@ -1,6 +1,10 @@
 ---
 title: "Xochimilco"
 date: 2024-12-15
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Xochimilco"
 ---
 
 
@@ -42,13 +46,13 @@ date: 2024-12-15
 
 <!-- wp:paragraph -->
 
-<p>Certains habitants comme Alejandro, notre bateleur, et sa famille s'évertuent de faire perpétrer les traditions, les histoires, contes et légendes. Là encore, la société civile fait preuve d'une organisation souvent plus efficace que les institutions publiques, qui font aussi des efforts pour restaurer cet eco agro système. A la différence près que la société civile est aussi moins sujette aux injonctions contradictoires de la modernité et la croissance.</p>
+<p>Certains habitants comme Alejandro, notre bateleur, et sa famille s'évertuent de faire perpétuer les traditions, les histoires, contes et légendes. Là encore, la société civile fait preuve d'une organisation souvent plus efficace que les institutions publiques, qui font aussi des efforts pour restaurer cet eco agro système. À la différence près que la société civile est aussi moins sujette aux injonctions contradictoires de la modernité et la croissance.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>A ce titre, la famille d'Alejandro reproduit et préserve l'axolotl, salamandre qui reste toujours à l'état juvenile et qui a la capacité de régénérer ses membres s'ils sont amputés. La polution et l'arrivée d'espèces invasives ont eu raison de lui dans le milieu naturel, seuls des exemplaires en captivité subsistent aujourd'hui.</p>
+<p>À ce titre, la famille d'Alejandro reproduit et préserve l'axolotl, salamandre qui reste toujours à l'état juvénile et qui a la capacité de régénérer ses membres s'ils sont amputés. La pollution et l'arrivée d'espèces invasives ont eu raison de lui dans le milieu naturel, seuls des exemplaires en captivité subsistent aujourd'hui.</p>
 
 <!-- /wp:paragraph -->
 
