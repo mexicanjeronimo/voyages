@@ -1,18 +1,23 @@
 ---
 title: "Jour 16 Baguena - Camino del Cid"
 date: 2017-09-13
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Daroca"
+  - "Baguena"
 ---
 
 
 Difficile de faire le choix des photos tellement j'en ai eu plein les mirettes aujourd'hui.
 
-Déjà la nuit, j'ai sortis la tête de ma tente un moment, emmitouflée dans mon duvet, pour voir un ciel étoilé sans lune. Un bien joli moment je vous dit.
+Déjà la nuit, j'ai sorti la tête de ma tente un moment, emmitouflée dans mon duvet, pour voir un ciel étoilé sans lune. Un bien joli moment, je vous dis.
 
-Depuis le bivouac du matin à Cosuenda, je suis descendu dans le village prendre un café et me connecter au Wifi du centre social très animé de bonne heure. Javier, le tenancier du bureau de tabac du coin qui livrait le pain ( ils sont multitâches dans les pueblos) &nbsp;ma tenu la causette un bon moment et ma donné plein de bons conseils d'itinéraires et coins à visiter.
+Depuis le bivouac du matin à Cosuenda, je suis descendu dans le village prendre un café et me connecter au Wifi du centre social très animé de bonne heure. Javier, le tenancier du bureau de tabac du coin qui livrait le pain ( ils sont multitâches dans les pueblos) &nbsp;m'a tenu la causette un bon moment et m'a donné plein de bons conseils d'itinéraires et coins à visiter.
 
-La première partie de la journée (50 km) sera de la route nationale, en montée (1000 mètres positifs), puis 15 km de descente pour arriver au village maure de Dacora. L'après midi, j'embrayerais sur le caminó del Cid Campeador* sur 15 km. J'aurais fait 65 km au total avec des pauses dans chaqués pueblos et une chaleur de plus de 30 degrés qui m'aura fait boire beaucoup d'eau, mais sans souffrir pour autant.&nbsp;
+La première partie de la journée (50 km) sera de la route nationale, en montée (1000 mètres positifs), puis 15 km de descente pour arriver au village maure de Daroca. L'après-midi, j'embrayerai sur le caminó del Cid Campeador* sur 15 km. J'ai fait 65 km au total avec des pauses dans chaque pueblo et une chaleur de plus de 30 degrés qui m'aura fait boire beaucoup d'eau, mais sans souffrir pour autant.&nbsp;
 
-*: Le Cid Campeador : figure historique espagnole du 11ème siècle, qui incarne la reconquête espagnole contre les Maures. Mais c'est un personnage complexe et qui a combattu aussi les Espagnols de l'époque. C'était avant tout un mercenaire qui cherchait son propre bénéfice. Mais sa bravoure l'erige comme un héros. Il fini sa vie à Valence qu'il a pris aux maures.
+*: Le Cid Campeador : figure historique espagnole du 11ème siècle, qui incarne la reconquête espagnole contre les Maures. Mais c'est un personnage complexe et qui a combattu aussi les Espagnols de l'époque. C'était avant tout un mercenaire qui cherchait son propre bénéfice. Mais sa bravoure l'érige comme un héros. Il finit sa vie à Valence qu'il a prise aux Maures.
 
 Arrivée à Baguena, je demande pour l'auberge rurale, recommandé dans le pueblo précédent par Raquel la pharmacienne. Et au vu du tarif, 12 € la nuit, je laisserai l'idée d'un 2éme jour de bivouac dans un coin de nature pour une bonne douche, un repas préparé et un lit bien urbain.
 
