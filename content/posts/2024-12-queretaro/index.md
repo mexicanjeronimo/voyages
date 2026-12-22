@@ -1,12 +1,16 @@
 ---
 title: "Queretaro"
 date: 2024-12-21
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Querétaro"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>A l'occasion des fête, nous regroupons la belle famille dans une maison loué dans cette ville que nous ne connaissons pas. Sa localisation est plutôt pratique pour regrouper tout le monde. Comme toujours le climat est agréable, soleil, température douce...</p>
+<p>À l'occasion des fêtes, nous regroupons la belle famille dans une maison louée dans cette ville que nous ne connaissons pas. Sa localisation est plutôt pratique pour regrouper tout le monde. Comme toujours le climat est agréable, soleil, température douce...</p>
 
 <!-- /wp:paragraph -->
 
@@ -24,7 +28,7 @@ date: 2024-12-21
 
 <!-- wp:paragraph -->
 
-<p>La modernité (ville importante au niveau de aérospatial, voitures américaine de luxe, grand hôtels, cliniques médicale ultra modernes (et chères comme nous avons pu le vivre en emmenant notre fille qui était malade) côtoie des quotidiens plus modestes.</p>
+<p>La modernité (ville importante au niveau de l'aérospatial, voitures américaines de luxe, grands hôtels, cliniques médicales ultra modernes (et chères comme nous avons pu le vivre en emmenant notre fille qui était malade) côtoie des quotidiens plus modestes.</p>
 
 <!-- /wp:paragraph -->
 
@@ -48,7 +52,7 @@ date: 2024-12-21
 
 <!-- wp:paragraph -->
 
-<p>Comme toute ville coloniale, les monuments historiques reflètent un passé riche : route de l'argent, manufactures notamment textiles. La ville a été marqué par différents évènements historiques.</p>
+<p>Comme toute ville coloniale, les monuments historiques reflètent un passé riche : route de l'argent, manufactures notamment textiles. La ville a été marquée par différents évènements historiques.</p>
 
 <!-- /wp:paragraph -->
 
@@ -88,7 +92,7 @@ date: 2024-12-21
 
 <!-- wp:paragraph -->
 
-<p>Couvent de la Santa Cruz où un moine aurait planté un baton de pélerin qui se serait développé en arbre avec des épines qui présentent une déformation, elles forment des croix.</p>
+<p>Couvent de Santa Cruz où un moine aurait planté un bâton de pèlerin qui se serait développé en arbre avec des épines qui présentent une déformation, elles forment des croix.</p>
 
 <!-- /wp:paragraph -->
 
@@ -96,7 +100,7 @@ date: 2024-12-21
 
 <blockquote class="wp-block-quote"><!-- wp:paragraph -->
 
-<p>Le Couvent de Santa Cruz à Querétaro, au Mexique, est un site historique riche en culture et en spiritualité. Fondé en 1654, ce couvent franciscain est associé à un événement clé de l'histoire locale : la victoire des Espagnols et des Otomís sur les Chichimèques en 1531. Selon la légende, une croix lumineuse serait apparue dans le ciel pendant la bataille, convainquant les Chichimèques de se rendre et de se convertir au christianisme.</p>
+<p>Le Couvent de Santa Cruz à Querétaro, au Mexique, est un site historique riche en culture et en spiritualité. Fondé en 1654, ce couvent franciscain est associé à un événement clé de l'histoire locale : la victoire des Espagnols et des Otomís sur les Chichimèques en 1531. Selon la légende, une croix lumineuse serait apparue dans le ciel pendant la bataille, convaincant les Chichimèques de se rendre et de se convertir au christianisme.</p>
 
 <!-- /wp:paragraph -->
 
@@ -146,7 +150,7 @@ date: 2024-12-21
 
 <!-- wp:paragraph -->
 
-<p>Les "vochos" ou coccinelles sont toujours présentent dans les rues mexicaines, beaucoup moins que dans les années 2000, où j'ai commencé à connaître, ce pays car elles ne sont plus en production.</p>
+<p>Les "vochos" ou coccinelles sont toujours présentes dans les rues mexicaines, beaucoup moins que dans les années 2000, où j'ai commencé à connaître ce pays car elles ne sont plus en production.</p>
 
 <!-- /wp:paragraph -->
 
@@ -186,7 +190,7 @@ date: 2024-12-21
 
 <!-- wp:paragraph -->
 
-<p>Les feux de passage piéton représentent la fameuse poupée de chiffon Mexicaine, originaire de Queretaro.</p>
+<p>Les feux de passage piéton représentent la fameuse poupée de chiffon mexicaine, originaire de Querétaro.</p>
 
 <!-- /wp:paragraph -->
 
@@ -198,7 +202,7 @@ date: 2024-12-21
 
 <!-- wp:paragraph -->
 
-<p>Visite du musé régional de Querretaro</p>
+<p>Visite du musée régional de Querétaro</p>
 
 <!-- /wp:paragraph -->
 
@@ -222,7 +226,7 @@ date: 2024-12-21
 
 <!-- wp:paragraph -->
 
-<p><em>Paseo</em> de contes animés dans les <em>haciendas</em> de Queretaro, racontant les légendes, ici le très classique compte de la <em>llorona</em>, une femme qui par chagrin d'amour aurait tué ses enfants avant de s'enlever la vie et qui hanterais par ses cries de désespoir certaines nuits dans (toutes) les villes du Mexique.</p>
+<p><em>Paseo</em> de contes animés dans les <em>haciendas</em> de Queretaro, racontant les légendes, ici le très classique conte de la <em>llorona</em>, une femme qui par chagrin d'amour aurait tué ses enfants avant de s'enlever la vie et qui hanterait par ses cris de désespoir certaines nuits dans (toutes) les villes du Mexique.</p>
 
 <!-- /wp:paragraph -->
 
