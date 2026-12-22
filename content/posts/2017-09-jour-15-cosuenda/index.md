@@ -1,14 +1,18 @@
 ---
 title: "Jour 15 Cosuenda"
 date: 2017-09-13
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Cosuenda"
 ---
 
 
-Sortie de Saragosse, je traverse plein de petits villages agricoles. Dans pas mal de petits détails on retrouve l'architecture du Mexique : routes en ciment, maisons au toit plats...
+Sortie de Saragosse, je traverse plein de petits villages agricoles. Dans pas mal de petits détails on retrouve l'architecture du Mexique : routes en ciment, maisons aux toits plats...
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-870376798.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-870376798.jpg" alt="" class="wp-image-542 alignnone size-full" width="2000" height="1500"></a>
 
-Mon gilet orange fait avec un cabat de mon ancien travail... On devient inventif quand il faut. J'ai aussi recousu mes chaussures.
+Mon gilet orange fait avec un cabas de mon ancien travail... On devient inventif quand il faut. J'ai aussi recousu mes chaussures.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-242535378.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-242535378.jpg" alt="" class="wp-image-548 alignnone size-full" width="0" height="0"></a>
 
@@ -18,7 +22,7 @@ Mon gilet orange fait avec un cabat de mon ancien travail... On devient inventif
 
 <span class="img_container"><a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1284099640.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1284099640.jpg" alt="" class="wp-image-560 alignnone size-full" width="2000" height="1500"></a></span>
 
-Alfamen, pueblo de travailleurs agricoles. Pruniers, pommiers, vignes et oliviers. Beaucoup d'étrangers, dont deux rencontrés, l'un du Gana, l'autre de Cote d'Ivoire. Une bonne discussion avec les pépés du coin autour d'un café. Impressionnés par mon aventure.
+Alfamen, pueblo de travailleurs agricoles. Pruniers, pommiers, vignes et oliviers. Beaucoup d'étrangers, dont deux rencontrés, l'un du Ghana, l'autre de Côte d'Ivoire. Une bonne discussion avec les pépés du coin autour d'un café. Impressionnés par mon aventure.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1119789124.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1119789124.jpg" alt="" class="wp-image-541 alignnone size-full" width="2000" height="1500"></a>
 
@@ -30,13 +34,13 @@ Alfamen, pueblo de travailleurs agricoles. Pruniers, pommiers, vignes et olivier
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1687592583.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1687592583.jpg" alt="" class="wp-image-565 alignnone size-full" width="2000" height="1500"></a>
 
-Une découverte au milieux de nulle part, ces bornes avec le message : "le champ n'est pas fait pour travailler, mais pour profiter". Toute une discussion philosophique en perspective !
+Une découverte au milieu de nulle part, ces bornes avec le message : "le champ n'est pas fait pour travailler, mais pour profiter". Toute une discussion philosophique en perspective !
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1555954192.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1555954192.jpg" alt="" class="wp-image-551 alignnone size-full" width="2000" height="1500"></a>
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1131793269.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1131793269.jpg" alt="" class="wp-image-552 alignnone size-full" width="2000" height="1500"></a>
 
-Almonacid de la sierra : jeu de torros par équipes puis par dextérité à l'esquive.
+Almonacid de la sierra : jeu de toros par équipes puis par dextérité à l'esquive.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-903068376.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-903068376.jpg" alt="" class="wp-image-553 alignnone size-full" width="2000" height="1500"></a>
 
