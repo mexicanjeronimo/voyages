@@ -1,12 +1,17 @@
 ---
 title: "L'arbre du Tule"
 date: 2019-12-21
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Santa María del Tule"
+  - "Oaxaca"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>L'arbre du Tule, à Santa Maria del Tule est un cyprès de Montezuma, ahuehuete en Nahuatl, âgé de plus de 2000 ans. Il mesure 42 mètres de haut, pèse 600 tonnes et à un tronc au diamètre démesuré. </p>
+<p>L'arbre du Tule, à Santa María del Tule est un cyprès de Montezuma, ahuehuete en Nahuatl, âgé de plus de 2000 ans. Il mesure 42 mètres de haut, pèse 600 tonnes et a un tronc au diamètre démesuré. </p>
 
 <!-- /wp:paragraph -->
 
@@ -18,7 +23,7 @@ date: 2019-12-21
 
 <!-- wp:paragraph -->
 
-<p>Il force le respect. Actuellement il est choyé par les Mexicains qui y ont installé un système d'irrigation souterrain. Et pour cause, c'est un arbre des marais, il a besoin de beaucoup d'eau.</p>
+<p>Il force le respect. Actuellement il est choyé par les Mexicains qui y ont installé un système d'irrigation souterraine. Et pour cause, c'est un arbre des marais, il a besoin de beaucoup d'eau.</p>
 
 <!-- /wp:paragraph -->
 
