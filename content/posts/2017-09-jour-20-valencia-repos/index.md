@@ -1,6 +1,10 @@
 ---
 title: "Jour 20 Valencia repos"
 date: 2017-09-20
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Valence"
 ---
 
 
