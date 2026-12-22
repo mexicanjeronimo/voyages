@@ -1,12 +1,16 @@
 ---
 title: "Cuicuilco"
 date: 2019-12-16
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>Après un échec pour visiter le jardin botanique d'espèces endémiques de la UNAM nous sommes allé a Cuicuilco une zone archéologique situé sur un volcan éteint Xitle qui s'érrigeait naguère au bord du lac de Texcoco.</p>
+<p>Après un échec pour visiter le jardin botanique d'espèces endémiques de l'UNAM nous sommes allés à Cuicuilco une zone archéologique située sur un volcan éteint Xitle qui s'érigeait naguère au bord du lac de Texcoco.</p>
 
 <!-- /wp:paragraph -->
 
@@ -18,13 +22,13 @@ date: 2019-12-16
 
 <!-- wp:paragraph -->
 
-<p>Cuicuilco est la première ville qui s'est organisée sur les bords du lac Texcoco, vers -700 avant JC, contemporaine aux premières villes Olmèques du sud est du Mexique. Ce fut probablement la ville préhispanique la plus importante du premier millénaire avant JC.</p>
+<p>Cuicuilco est la première ville qui s'est organisée sur les bords du lac Texcoco, vers -700 avant JC, contemporaine aux premières villes Olmèques du sud-est du Mexique. Ce fut probablement la ville préhispanique la plus importante du premier millénaire avant JC.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Le site est enclavé entre l'immense université UNAM et la réserve écologique du pedregal. Un chemin tortueux permet de faire une balade impressionnant de 45 mn entre d'impressionnants figuiers de barbarie, des arbres sans feuilles, des succulentes dans un entrelas de roches volcanique d'un noir profond.</p>
+<p>Le site est enclavé entre l'immense université UNAM et la réserve écologique du pedregal. Un chemin tortueux permet de faire une balade impressionnante de 45 mn entre d'impressionnants figuiers de barbarie, des arbres sans feuilles, des succulentes dans un entrelacs de roches volcaniques d'un noir profond.</p>
 
 <!-- /wp:paragraph -->
 
