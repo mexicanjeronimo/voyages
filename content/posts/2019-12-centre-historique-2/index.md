@@ -1,6 +1,10 @@
 ---
 title: "Centre historique"
 date: 2019-12-18
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
@@ -12,7 +16,7 @@ date: 2019-12-18
 
 <!-- wp:paragraph -->
 
-<p>Nous avons trouvé un petit restaurant bien sympathique, "La Milagrosa", literalmente, la miraculée, avec un accueil très chaleureux et où l'on est loin des bruits de la ville ce qui est reposant.</p>
+<p>Nous avons trouvé un petit restaurant bien sympathique, "La Milagrosa", littéralement, la miraculée, avec un accueil très chaleureux et où l'on est loin des bruits de la ville ce qui est reposant.</p>
 
 <!-- /wp:paragraph -->
 
