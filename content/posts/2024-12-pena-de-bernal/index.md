@@ -1,12 +1,17 @@
 ---
 title: "Peña de bernal"
 date: 2024-12-22
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Bernal"
+  - "Querétaro"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>Petite sortie en famille aux alentours de Queretaro pour découvrir le fameux monolithe de la Peña de bernal, la 3ème plus grosse pierre du monde (340 mètres de haut).</p>
+<p>Petite sortie en famille aux alentours de Querétaro pour découvrir le fameux monolithe de la Peña de bernal, la 3ème plus grosse pierre du monde (340 mètres de haut).</p>
 
 <!-- /wp:paragraph -->
 
@@ -18,7 +23,7 @@ date: 2024-12-22
 
 <!-- wp:paragraph -->
 
-<p>La journée à commencé par un excellent "almuerzo" mexicain (petit déjeuner bien consistant) pour recharger les batteries. Ce fut une dure négociation de ne pas tomber dans les attraits du petit village pittoresque et ses milles boutiques à touristes, pour le garder pour le dessert, après l'ascension du sentier touristique.</p>
+<p>La journée a commencé par un excellent "almuerzo" mexicain (petit déjeuner bien consistant) pour recharger les batteries. Ce fut une dure négociation de ne pas tomber dans les attraits du petit village pittoresque et ses mille boutiques à touristes, pour le garder pour le dessert, après l'ascension du sentier touristique.</p>
 
 <!-- /wp:paragraph -->
 
@@ -44,7 +49,7 @@ date: 2024-12-22
 
 <div class="wp-block-group"><!-- wp:paragraph -->
 
-<p>La montée est rude sous le soleil mais ce n'est pas un gros dénivelé (environ 200 mètres) pour une famille aimante de la montagne. Pour les moins habitués c'est déjà un beau petit exploit. Le lieu est assez concouru par de multiples familles de mexicains, chacun monte à son rythme dans la bonne humeur.</p>
+<p>La montée est rude sous le soleil mais ce n'est pas un gros dénivelé (environ 200 mètres) pour une famille aimante de la montagne. Pour les moins habitués c'est déjà un beau petit exploit. Le lieu est assez couru par de multiples familles de Mexicains, chacun monte à son rythme dans la bonne humeur.</p>
 
 <!-- /wp:paragraph --></div>
 
@@ -78,7 +83,7 @@ date: 2024-12-22
 
 <div class="wp-block-group"><!-- wp:paragraph -->
 
-<p>Les cactus magnifiques ne cessent de m'enchanter: agaves, cactus cierges ainsi qu'une végétation étonnante, adaptée à ce climat sec.</p>
+<p>Les cactus magnifiques ne cessent de m'enchanter : agaves, cactus cierges ainsi qu'une végétation étonnante, adaptée à ce climat sec.</p>
 
 <!-- /wp:paragraph --></div>
 
@@ -92,7 +97,7 @@ date: 2024-12-22
 
 <!-- wp:paragraph -->
 
-<p>Sur le retour, nous sommes allés visiter un producteur industriel de vin, Freixenet non loin de la Pena de Bernal. Tout est très organisé, des visites s'enchainent pour découvrir cette cave adossée à 50 ha de vignes et pas mal de négoce également. La production de vin blanc, rouge et mousseux présentent une bonne qualité avec le prix est un peu élevé compensé par le côté exotique et classieux du vin pour les Mexicains qui en sont friands. </p>
+<p>Sur le retour, nous sommes allés visiter un producteur industriel de vin, Freixenet non loin de la Peña de Bernal. Tout est très organisé, des visites s'enchainent pour découvrir cette cave adossée à 50 ha de vignes et pas mal de négoce également. La production de vin blanc, rouge et mousseux présentent une bonne qualité avec un prix un peu élevé compensé par le côté exotique et classieux du vin pour les Mexicains qui en sont friands. </p>
 
 <!-- /wp:paragraph -->
 
@@ -114,7 +119,7 @@ date: 2024-12-22
 
 <!-- wp:paragraph -->
 
-<p>Pour me faire plaisir, la famille m'octroient un tour par le magnifique jardin botanique de cactus de de Cadereyta de Montes, “Ing. Manuel González de Cosío”. Un régal pour les yeux.</p>
+<p>Pour me faire plaisir, la famille m'octroie un tour par le magnifique jardin botanique de cactus de Cadereyta de Montes, “Ing. Manuel González de Cosío”. Un régal pour les yeux.</p>
 
 <!-- /wp:paragraph -->
 
