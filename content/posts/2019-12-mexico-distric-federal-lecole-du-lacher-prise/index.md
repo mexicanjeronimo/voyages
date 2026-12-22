@@ -1,12 +1,16 @@
 ---
 title: "México Distric Federal : l'école du lâcher prise"
 date: 2019-12-15
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Ciudad de Mexico"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>Premier jour à México chez les tantes de Wen su côté de Tlalpan au sud est de la grande mégapole. Une zone assez éloigné du centre, ancien village sur les bords du lac qui occupait l'actuelle ville de Mexico. L'immense mégapole a phagocyté de nombreux villages comme celui-ci.</p>
+<p>Premier jour à México chez les tantes de Wen du côté de Tlalpan au sud-est de la grande mégapole. Une zone assez éloignée du centre, ancien village sur les bords du lac qui occupait l'actuelle ville de Mexico. L'immense mégapole a phagocyté de nombreux villages comme celui-ci.</p>
 
 <!-- /wp:paragraph -->
 
