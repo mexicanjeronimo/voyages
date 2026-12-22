@@ -8,17 +8,17 @@ lieux:
   - "Guerrero"
 ---
 
-Une grande partie de la famille de Gwen, du côté de sa maman étaient présents pour célébrer les 15 ans de notre fille.
+Une grande partie de la famille de Gwen, du côté de sa maman, était présente pour célébrer les 15 ans de notre fille.
 
-Ce fut un moment de joie et de fête rare, car pas facile de reunir toute la famille. Nous avons bien rigolés.
+Ce fut un moment de joie et de fête rare, car pas facile de réunir toute la famille. Nous avons bien rigolé.
 
-Itza elle aussi à vraiment adoré, malgré son appréhension pour les grands groupes.
+Itza, elle aussi, a vraiment adoré, malgré son appréhension pour les grands groupes.
 
-La maison loué pour l'occasion, avec une grande pergola, une piscine et à 50 mètres de la plage a été vraiment géniale.
+La maison louée pour l'occasion, avec une grande pergola, une piscine et à 50 mètres de la plage a été vraiment géniale.
 
 On est émus de voir notre fille grandir, de voir toute la famille présente pour l'occasion (et qui a aussi beaucoup participé à la préparation), et de voir les liens se tisser entre les jeunes générations : Itza, Ethan, Eric, Camila...
 
-Au programme nous avons fait : le dîner, l'ouverture des cadeaux, concours de pijama, une piñata et un feu de camps.
+Au programme, nous avons fait : le dîner, l'ouverture des cadeaux, concours de pyjama, une piñata et un feu de camp.
 
 
 ![](photo-1.jpg)
