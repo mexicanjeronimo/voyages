@@ -1,6 +1,10 @@
 ---
 title: "Oaxaca de Juarez"
 date: 2019-12-18
+voyages:
+  - "Mexique 2019"
+lieux:
+  - "Oaxaca"
 ---
 
 
@@ -12,7 +16,7 @@ date: 2019-12-18
 
 <!-- wp:paragraph -->
 
-<p>C'est d'ailleurs un peu triste car la ville que j'aime beaucoup et que je connais depuis 20 ans à beaucoup grandi. La planification urbaine y est inexistante et les jeunes des villages alentours s'y aglutinent en recherche d'opportunités.</p>
+<p>C'est d'ailleurs un peu triste car la ville que j'aime beaucoup et que je connais depuis 20 ans a beaucoup grandi. La planification urbaine y est inexistante et les jeunes des villages alentours s'y agglutinent en recherche d'opportunités.</p>
 
 <!-- /wp:paragraph -->
 
