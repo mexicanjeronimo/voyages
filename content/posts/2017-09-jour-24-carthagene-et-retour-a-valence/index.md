@@ -1,12 +1,17 @@
 ---
-title: "Jour 24 Carthagene et retour à Valence"
+title: "Jour 24 Carthagène et retour à Valence"
 date: 2017-09-23
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Carthagène"
+  - "Valence"
 ---
 
 
-Après une nuit agitée, préoccupé par les conséquences du tremblement de terre au Mexique et les nombreuses informations qui fusent sur les réseaux sociaux, je passerais une journée avec la tête ailleurs. Mon voyage me semble assez futile. Les gens sont dans leur monde assez fermé, assez matériel, et ailleurs il y a des synistre. Je suis néanmoins rassuré de savoir &nbsp;que mes deux petites femmes, mes amis et ma famille vont bien.&nbsp;
+Après une nuit agitée, préoccupé par les conséquences du tremblement de terre au Mexique et les nombreuses informations qui fusent sur les réseaux sociaux, je passerai une journée avec la tête ailleurs. Mon voyage me semble assez futile. Les gens sont dans leur monde assez fermé, assez matériel, et ailleurs il y a des sinistres. Je suis néanmoins rassuré de savoir &nbsp;que mes deux petites femmes, mes amis et ma famille vont bien.&nbsp;
 
-Je passerai un peu de temps à vadrouiller avec mon vélo dans la ville, admirant les thermes et arènes romaines puis un père en train d'apprendre à ses deux filles à pêcher. Je prendrais ensuite le bus pour Valence avec mon vélo emballé dans du plastique trouvé dans les poubelles. C'est au long des 4 heures de bus que je me suis rendu compte des distances parcourues, à rythme de ballade, 15-16 kilomètres par heures. Le bus file sur l'autoroute. Ça me change du vélo.
+Je passerai un peu de temps à vadrouiller avec mon vélo dans la ville, admirant les thermes et arènes romaines puis un père en train d'apprendre à ses deux filles à pêcher. Je prendrai ensuite le bus pour Valence avec mon vélo emballé dans du plastique trouvé dans les poubelles. C'est au long des 4 heures de bus que je me suis rendu compte des distances parcourues, au rythme de la balade, 15-16 kilomètres par heure. Le bus file sur l'autoroute. Ça me change du vélo.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-312416349.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-312416349.jpg" alt="" class="wp-image-764 alignnone size-full" width="2000" height="1563"></a>
 
