@@ -8,17 +8,16 @@
 <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} — {{ site.Title }}{{ end }}">
 <meta property="og:type" content="article">
 <meta property="og:description" content="{{ with .Params.description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/allo@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/allo@5/700.css">
 <style>
   :root { --accent:#c2571a; --ink:#222; --muted:#888; }
   * { box-sizing:border-box; }
   body { font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink);
          max-width:44rem; margin:0 auto; padding:1.2rem; line-height:1.65; }
-  header.site { border-bottom:2px solid var(--accent); margin-bottom:2rem; padding-bottom:.8rem; }
-  header.site h1 { margin:0; font-family:"Pixelify Sans",system-ui,sans-serif; font-size:2.6rem; line-height:1.15; }
-  header.site h1 a { color:#444; text-decoration:none; }
+  header.site { border-bottom:2px solid #A19436; margin-bottom:2rem; padding-bottom:.8rem; }
+  header.site h1 { margin:0; font-family:"Allo",system-ui,sans-serif; font-size:2.6rem; line-height:1.15; }
+  header.site h1 a { color:#A19436; text-decoration:none; }
   header.site p { margin:.2rem 0 0; color:var(--muted); }
   header.site nav { margin-top:.4rem; font-size:.95rem; }
   header.site nav a { color:var(--accent); text-decoration:none; margin-right:.8rem; }
