@@ -1,10 +1,14 @@
 ---
 title: "Jour 23 Cartagena fin du voyage à vélo"
 date: 2017-09-23
+voyages:
+  - "France-Espagne à vélo 2017"
+lieux:
+  - "Cartagena"
 ---
 
 
-85 km pour finir le voyage à vélo. Je savoure mon dernier café du matin, aux aurores, bivouac oblige, devant le levé de soleil sur la Méditerranée après une excellente nuit entre les pins dans les dunes.
+85 km pour finir le voyage à vélo. Je savoure mon dernier café du matin, aux aurores, bivouac oblige, devant le lever de soleil sur la Méditerranée après une excellente nuit entre les pins dans les dunes.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2011206533.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-2011206533.jpg" alt="" class="wp-image-743 alignnone size-full" width="2000" height="1500"></a>
 
@@ -14,7 +18,7 @@ Les gens sont curieux, ils me demandent d'où je viens, saluent les kilomètres 
 
 Alors que je regarde le soleil évoluer doucement à l'horizon, je pense au tremblement de terre qui a fait beaucoup plus de dégâts que le premier, au Mexique. Du coup je suis moins impliqué dans le voyage.
 
-Je monterais la côte jusqu'à Alcatraz, moins touristique et selon mois plus authentique que le jour précédent. Neamoins, les pistes cyclables qui sont assez nombreuses sont mal connectés et on sent aussi qu'on est plus dans le sud, c'est moins organisé.
+Je monterai la côte jusqu'à Los Alcázares, moins touristique et selon moi plus authentique que le jour précédent. Néanmoins, les pistes cyclables qui sont assez nombreuses sont mal connectées et on sent aussi qu'on est plus dans le sud, c'est moins organisé.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-252859525.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-252859525.jpg" alt="" class="wp-image-747 alignnone size-full" width="2000" height="2667"></a>
 
@@ -28,7 +32,7 @@ Je monterais la côte jusqu'à Alcatraz, moins touristique et selon mois plus au
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-319397336.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-319397336.jpg" alt="" class="wp-image-749 alignnone size-full" width="2000" height="2667"></a>
 
-Sur les derniers kilomètres je traverserais des champs immenses irrigués et les petites maisons des travailleurs immigrés. Nous sommes proche de l'Algérie et il y a beaucoup de mosquées dans le coin.
+Sur les derniers kilomètres je traverserai des champs immenses irrigués et les petites maisons des travailleurs immigrés. Nous sommes proches de l'Algérie et il y a beaucoup de mosquées dans le coin.
 
 Je remarquais même dans un champ le logo de Florette, marque d'Agrial, la 2ème plus grosse coopérative agricole française qui fait plus de 6 milliards d'euros de chiffre d'affaires.
 
@@ -38,11 +42,11 @@ Il y a aussi beaucoup de plastique et certains champs sont de vraies poubelles d
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-740264215.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-740264215.jpg" alt="" class="wp-image-750 alignnone size-full" width="2000" height="1500"></a>
 
-Le vent du sud me fait face et je n'avance pas, comme s'il me retenais dans mon voyage qui se termine.
+Le vent du sud me fait face et je n'avance pas, comme s'il me retenait dans mon voyage qui se termine.
 
-Je dormirais chez l'habitant à Carthagene, Ricardo, un équatorien en Airbnb et profiterais d'une bonne douche et d'un lit, après 3 jours de vélo depuis Valence.
+Je dormirai chez l'habitant à Carthagène, Ricardo, un équatorien en Airbnb et profiterais d'une bonne douche et d'un lit, après 3 jours de vélo depuis Valence.
 
-Le port de Carthagène présente une partie de plaisance, une zone militaire et commerciale. Un gros bateau de croisière fait tâche dans le port et au loin, on apperçois une centrale thermique avec une grosse tour illuminée.
+Le port de Carthagène présente une partie de plaisance, une zone militaire et commerciale. Un gros bateau de croisière fait tâche dans le port et au loin, on aperçoit une centrale thermique avec une grosse tour illuminée.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-307398193.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-307398193.jpg" alt="" class="wp-image-752 alignnone size-full" width="2000" height="1500"></a>
 
@@ -64,7 +68,7 @@ J'aime beaucoup les énormes ficus qui sont nombreux dans la ville avec leurs ra
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1147101926.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-1147101926.jpg" alt="" class="wp-image-760 alignnone size-full" width="2000" height="2667"></a>
 
-Le soir, je serais interpellé par des gens déguisés en Romains pour voir une pièce de théâtre sur la prise de Carthagene pour vaincre Hannibal. Décidément, la guerre est partout dans les mémoires historiques des populations.
+Le soir, je serai interpellé par des gens déguisés en Romains pour voir une pièce de théâtre sur la prise de Carthagène face à Hannibal. Décidément, la guerre est partout dans les mémoires historiques des populations.
 
 <a href="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-367425845.jpg"><img src="https://wejeros.wordpress.com/wp-content/uploads/2017/09/wp-image-367425845.jpg" alt="" class="wp-image-761 alignnone size-full" width="2000" height="2667"></a>
 
