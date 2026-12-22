@@ -1,12 +1,17 @@
 ---
 title: "Xilitla et alentours, San Luis Potosi"
 date: 2024-12-19
+voyages:
+  - "Mexique 2024"
+lieux:
+  - "Xilitla"
+  - "San Luis Potosí"
 ---
 
 
 <!-- wp:paragraph -->
 
-<p>Il nous faudra 8h de bus tout confort pour atteindre Xilitla, une petite ville enclavée dans la montagne. L'arrivée à 5h du matin pique un peu. Gwen et Itza couvent la maladie et sont particulièrement fatiguées.</p>
+<p>Il nous faudra 8h de bus tout confort pour atteindre Xilitla, une petite ville enclavée dans la montagne. L'arrivée à 5h du matin pique un peu. Gwen et Itza couvrent la maladie et sont particulièrement fatiguées.</p>
 
 <!-- /wp:paragraph -->
 
@@ -18,7 +23,7 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>L'ambiance est nuageuse, brumeuse. Xilitla se situe sur des contreforts montagneux qui reçoivent les courants d'air humides de l'océan Atlantique. Cette humidité se décharge au fur et à mesure de la prise d'altitude (l'air froid à une capacité moindre de rétention de l'eau). Ce sont des zones vertes à la végétation luxuriante dont l'altitude (6 à 800 mètres) permet la production de café arabica et de vanille (et oui, le Mexique est le pays d'Origne de la vanille).</p>
+<p>L'ambiance est nuageuse, brumeuse. Xilitla se situe sur des contreforts montagneux qui reçoivent les courants d'air humides de l'océan Atlantique. Cette humidité se décharge au fur et à mesure de la prise d'altitude (l'air froid a une capacité moindre de rétention de l'eau). Ce sont des zones vertes à la végétation luxuriante dont l'altitude (6 à 800 mètres) permet la production de café arabica et de vanille (et oui, le Mexique est le pays d'origine de la vanille).</p>
 
 <!-- /wp:paragraph -->
 
@@ -42,7 +47,7 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>"Edward James, poète et mécène britannique né en 1907, est surtout connu pour son rôle dans le mouvement surréaliste et sa vision artistique unique. Après avoir soutenu des artistes comme Salvador Dalí et René Magritte en Europe, il s’exile au Mexique dans les années 1940, où il découvre le village de Xilitla, niché dans la jungle luxuriante de la Huasteca Potosina. Fasciné par cet environnement tropical, il y fait construire , avec ses amis Plutarco <em>Las Pozas</em>, un immense jardin surréaliste composé de sculptures monumentales et d'architectures fantastiques, mêlant béton brut et formes organiques. Inspiré par ses rêves et la nature exubérante, James consacre plusieurs décennies et une grande partie de sa fortune à cet ambitieux projet. Il voulait créer un espace transcendant les frontières entre art et nature, où le rêve et la réalité se confondent. Aujourd’hui, <em>Las Pozas</em> reste un témoignage unique de son esprit visionnaire, attirant des visiteurs du monde entier. Xilitla fut pour Edward James bien plus qu'un refuge : ce fut un lieu où son imagination trouva son apogée, laissant un héritage intemporel."</p>
+<p>"Edward James, poète et mécène britannique né en 1907, est surtout connu pour son rôle dans le mouvement surréaliste et sa vision artistique unique. Après avoir soutenu des artistes comme Salvador Dalí et René Magritte en Europe, il s’exile au Mexique dans les années 1940, où il découvre le village de Xilitla, niché dans la jungle luxuriante de la Huasteca Potosina. Fasciné par cet environnement tropical, il y fait construire, avec son ami Plutarco, <em>Las Pozas</em>, un immense jardin surréaliste composé de sculptures monumentales et d'architectures fantastiques, mêlant béton brut et formes organiques. Inspiré par ses rêves et la nature exubérante, James consacre plusieurs décennies et une grande partie de sa fortune à cet ambitieux projet. Il voulait créer un espace transcendant les frontières entre art et nature, où le rêve et la réalité se confondent. Aujourd’hui, <em>Las Pozas</em> reste un témoignage unique de son esprit visionnaire, attirant des visiteurs du monde entier. Xilitla fut pour Edward James bien plus qu'un refuge : ce fut un lieu où son imagination trouva son apogée, laissant un héritage intemporel."</p>
 
 <!-- /wp:paragraph -->
 
@@ -54,7 +59,7 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>J'aime beaucoup ce jardin par le lien crée entre ces structures en béton si bien intégrées dans la nature environnante, qui est si exubérante, qu'on ne sais pas qui a le dessus, si les sculptures délirantes ou les arbres, lianes et autres plantes impressionnantes. C'était le souhait de Edouard James de voir la nature recouvrir et même terminer par détruire son oeuvre. Entrée depuis peu au patrimoine mondial de l'humanité et protégée par différents organismes, il n'est plus possible de se promener librement dans les constructions, comme j'ai pu le faire il y a 20 ans (le temps passe).</p>
+<p>J'aime beaucoup ce jardin par le lien créé entre ces structures en béton si bien intégrées dans la nature environnante, qui est si exubérante, qu'on ne sait pas qui a le dessus, si les sculptures délirantes ou les arbres, lianes et autres plantes impressionnantes. C'était le souhait d'Edouard James de voir la nature recouvrir et même terminer par détruire son œuvre. Entrée depuis peu au patrimoine mondial de l'humanité et protégée par différents organismes, il n'est plus possible de se promener librement dans les constructions, comme j'ai pu le faire il y a 20 ans (le temps passe).</p>
 
 <!-- /wp:paragraph -->
 
@@ -78,7 +83,7 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>Pour cette excursion, je partirai seul, car Wen et Itza sont bien malades les pauvres. Elles restent à l'hôtel pour un repos bien nécessaire. </p>
+<p>Pour cette excursion, je partirai seul, car Gwen et Itza sont bien malades les pauvres. Elles restent à l'hôtel pour un repos bien nécessaire. </p>
 
 <!-- /wp:paragraph -->
 
@@ -96,19 +101,19 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>La Cascada de Tamul, haute de 105 mètres, se trouve dans le municipio d'Aquismón, San Luis Potosí, au Mexique, et est formée par la confluence des rivières Gallinas et Santa María qui forment la rivière Tampaon, lieu où se l'eau casse les montagnes.</p>
+<p>La Cascada de Tamul, haute de 105 mètres, se trouve dans le municipio d'Aquismón, San Luis Potosí, au Mexique, et est formée par la confluence des rivières Gallinas et Santa María qui forment la rivière Tampaon, lieu où l'eau casse les montagnes.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Au fond dans la gorge de 200 à 300 mètres, l'eau est bleue turquoise. Elle s'écoule tantôt comme un torrent, tantôt, elle est calme et étroite, car elle s'engouffre dans un lit profond (plusieurs dizaines de mètres), tantôt son court est lent et large.</p>
+<p>Au fond dans la gorge de 200 à 300 mètres, l'eau est bleue turquoise. Elle s'écoule tantôt comme un torrent, tantôt, elle est calme et étroite, car elle s'engouffre dans un lit profond (plusieurs dizaines de mètres), tantôt son cours est lent et large.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>La nature autour est préservée, les oiseaux et papillons sont nombreux, papillons, monarque, hérons, colibris et toute une diversité d'oiseaux aux couleurs chatoyantes ponctuent notre balade de 4 km sur le fleuve avant d'arriver à la cascade.</p>
+<p>La nature autour est préservée, les oiseaux et papillons sont nombreux, papillons monarque, hérons, colibris et toute une diversité d'oiseaux aux couleurs chatoyantes ponctuent notre balade de 4 km sur le fleuve avant d'arriver à la cascade.</p>
 
 <!-- /wp:paragraph -->
 
@@ -138,7 +143,7 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>Sur le retour du "recorrido" nous avons fait une excursion dans un cenote où nait ressurgis une source d'eau chaude (l'eau est étonnamment tiède et un peu soufrée) à 40 mètres sous la surface dans une grotte magnifique avec quelques stalactites. L'ambiance du groupe est bonne même si au départ, je ne connais personne, on sympathise bien et les blagues fusent tout le long de la journée. C'est un peu ce qui me fait prendre conscience que les 10 années passées au Mexique ont été tellement importantes pour moi, ici, on encourage constamment les gens dans ce qu'ils entreprennent, même quand ce n'est pas parfait. Mon éducation très française et perfectionniste m'a souvent bloqué. J'ai vraiment été complètement décomplexé au Mexique, ce qui m'a permis de grandir humainement.</p>
+<p>Sur le retour du "recorrido" nous avons fait une excursion dans un cenote où ressurgit une source d'eau chaude (l'eau est étonnamment tiède et un peu soufrée) à 40 mètres sous la surface dans une grotte magnifique avec quelques stalactites. L'ambiance du groupe est bonne même si au départ, je ne connais personne, on sympathise bien et les blagues fusent tout le long de la journée. C'est un peu ce qui me fait prendre conscience que les 10 années passées au Mexique ont été tellement importantes pour moi, ici, on encourage constamment les gens dans ce qu'ils entreprennent, même quand ce n'est pas parfait. Mon éducation très française et perfectionniste m'a souvent bloqué. J'ai vraiment été complètement décomplexé au Mexique, ce qui m'a permis de grandir humainement.</p>
 
 <!-- /wp:paragraph -->
 
@@ -156,25 +161,25 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>Après un délicieux déjeuner d'enchiladas huastecas (tortillas cuisinées dans une sauce tomate et piment avec des haricots) au pueblo magico de Aquismon; nous nous dirigeons vers le "sotano" de la huahuas. Il s'agit d'un "aven" immense qui forme deux paliers de presque 300 mètres chacun. Pour s'y rendre, nous sommes guidées par une fille de la communauté le long d'un sentier empierré très commode malgré un relief assez prononcé. La jungle fusionne avec un "cafetal" où du café "criollo" (créole, de reproduction locale, non sélectionné) arabica pousse sous l'ombre de grands arbres, de vanille (originaire du Mexique pour ceux qui pensent qu'elle vient de madagascar).</p>
+<p>Après un délicieux déjeuner d'enchiladas huastecas (tortillas cuisinées dans une sauce tomate et piment avec des haricots) au pueblo magico d'Aquismón ; nous nous dirigeons vers le "sotano" de la huahuas. Il s'agit d'un "aven" immense qui forme deux paliers de presque 300 mètres chacun. Pour s'y rendre, nous sommes guidés par une fille de la communauté le long d'un sentier empierré très commode malgré un relief assez prononcé. La jungle fusionne avec un "cafetal" où du café "criollo" (créole, de reproduction locale, non sélectionné) arabica pousse sous l'ombre de grands arbres, de vanille (originaire du Mexique pour ceux qui pensent qu'elle vient de Madagascar).</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Notre guide semble avoir 13 ans alors qu'elle en a 19 tellement elle est petite. Elle connait bien l'usage de certaines plantes et explique avec une fluidité impressionnante l'environnement de ce gouffre immense.</p>
+<p>Notre guide semble avoir 13 ans alors qu'elle en a 19 tellement elle est petite. Elle connaît bien l'usage de certaines plantes et explique avec une fluidité impressionnante l'environnement de ce gouffre immense.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>Le spectacle tant attendu est celui du retour au crépuscule des venceros de cuello blanco, sortes d'hirondelles, qui volent par vagues successives dans le sotano où elles passeront la nuit. Pour couper les courants d'air, elles tombent en piqué à 200 Km/heure. Le bruit du vent dans les milliers d'oiseaux est impressionnant. D'autres oiseaux vivent dans ce gouffre : des perroquets verts qui se font remarquer ainsi qu'une espèce de rapace que nous aurons eu l'occasion d'entendre au fond du gouffre.</p>
+<p>Le spectacle tant attendu est celui du retour au crépuscule des vencejos de cuello blanco, sortes d'hirondelles, qui volent par vagues successives dans le sotano où elles passeront la nuit. Pour couper les courants d'air, elles tombent en piqué à 200 km/heure. Le bruit du vent dans les milliers d'oiseaux est impressionnant. D'autres oiseaux vivent dans ce gouffre : des perroquets verts qui se font remarquer ainsi qu'une espèce de rapace que nous aurons eu l'occasion d'entendre au fond du gouffre.</p>
 
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
 
-<p>La langue "tenek" est mise en avant par notre guide qui nous fait quelques explication dans cette langue avant de nous le traduire. Les panneaux d'affichage mettent aussi en avant ce dialecte dans un effort pour le préserver.</p>
+<p>La langue "tenek" est mise en avant par notre guide qui nous fait quelques explications dans cette langue avant de nous le traduire. Les panneaux d'affichage mettent aussi en avant ce dialecte dans un effort pour le préserver.</p>
 
 <!-- /wp:paragraph -->
 
@@ -204,7 +209,7 @@ date: 2024-12-19
 
 <!-- wp:paragraph -->
 
-<p>Son arrivée se fait remarquer : un nombre étonnant de policiers, de miliaires et son arrivée en hélicoptère. On ne fait pas les choses à moitié dans ce pays.</p>
+<p>Son arrivée se fait remarquer : un nombre étonnant de policiers, de militaires et son arrivée en hélicoptère. On ne fait pas les choses à moitié dans ce pays.</p>
 
 <!-- /wp:paragraph -->
 
