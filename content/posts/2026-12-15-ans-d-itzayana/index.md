@@ -27,8 +27,6 @@ Au programme, nous avons fait : le dîner, l'ouverture des cadeaux, concours de 
 
 ![](photo-3.jpg)
 
-![](photo-4.jpg)
-
 ![](photo-5.jpg)
 
 ![](photo-6.jpg)
@@ -53,8 +51,6 @@ Au programme, nous avons fait : le dîner, l'ouverture des cadeaux, concours de 
 
 ![](photo-16.jpg)
 
-![](photo-17.jpg)
-
 ![](photo-18.jpg)
 
 ![](photo-19.jpg)
@@ -72,3 +68,9 @@ Au programme, nous avons fait : le dîner, l'ouverture des cadeaux, concours de 
 ![](photo-25.jpg)
 
 ![](photo-26.jpg)
+
+![](photo-17.jpg)
+
+![](photo-27.jpg)
+
+![](photo-28.jpg)
