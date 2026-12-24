@@ -1,1 +1,25 @@
-LS0tCnRpdGxlOiAiRMOubmVyIGRlIGbDqnRlIG1leGljYWluZSBhdmVjIEhlcm1pbGEsIEFsZWphbmRybyBldCBMaXoiCmRhdGU6IDIwMjYtMTItMjIKdm95YWdlczoKICAtICJNZXhpcXVlIDIwMjYiCmxpZXV4OgogIC0gIk9tZXRlcGVjIgogIC0gIkd1ZXJyZXJvIgotLS0KCkxhIHTDrWEgSGVybWlsYSwgQWxlamFuZHJvIGV0IGxldXIgZmlsbGUgTGl6IG5vdXMgcmXDp29pdmVudCBjZSBqb3VyIGF2ZWMgdW4gbWFnbmlmaXF1ZSByZXBhcyBkZSBmw6p0ZSDDoCBPbWV0ZXBlYyBwb3VyIG5vdXMgcmVtZXJjaWVyIGQnYXZvaXIgcmXDp3UgbGUgZ3JvdXBlIGRlIGRhbnNlIGZvbGtsb3JpcXVlIGVuIGFvw7t0LiAKVW5lICJiYW5kYSIsIHVuIGdyb3VwZSBkZSBtdXNpcXVlIGF2ZWMgY3VpdnJlcyBldCBwZXJjdXNzaW9ucywgYSDDqXTDqSByw6lzZXJ2w6kgcG91ciBsJ29jY2FzaW9uLgpOb3VzIHNvbW1lcyDDoCBsJ2FycmnDqHJlIGRlIGwnYXRlbGllciBtw6ljYW5pcXVlIGZhbWlsaWFsLiBVbmUgY2hhcGVsbGUgYSDDqXTDqSBjb25zdHJ1aXRlIHBhciBsYSBmYW1pbGxlIGRlIEhlcm1pbGEgZXQgQWxlamFuZHJvLiAKTGVzIGbDqnRlcyBzb250IHZyYWltZW50IGV4Y2VwdGlvbm5lbGxlcywgbGVzIE1leGljYWlucyBkb25uZW50IHRvdXQgcG91ciByZWNldm9pci4gTm91cyBzb21tZXMgdG91Y2jDqXMgZXQgZW4gdGFudCBxdWUgRnJhbsOnYWlzLCB1biBwZXUgZ8OqbsOpIHBhciB0YW50IGQnYXR0ZW50aW9uIGV0IGQnZWZmb3J0cyBwb3VyIG5vdXMgZmFpcmUgcGxhaXNpci4KTm91cyBzb21tZXMgZXh0csOqbWVtZW50IHJlY29ubmFpc3NhbnRzLgpEJ3VuZSBmYcOnb24gZ8OpbsOpcmFsZSwgbGEgZmFtaWxsZSBhdXJhIMOpdMOpIHZyYWltZW50IHRyw6hzIHRyw6hzIGdlbnRpbGxlIHBvdXIgY2VzIGbDqnRlcyBkZXMgMTUgYW5zIGRlIG5vdHJlIGZpbGxlLiBVbmUgbGXDp29uIMOgIGdhcmRlciBkYW5zIHVuIGNvaW4gZGUgbGEgdMOqdGUgw6Agbm90cmUgcmV0b3VyIGVuIEZyYW5jZSwgcG91ciBtYWludGVuaXIgbm9zIHBhcnRhZ2VzIGF2ZWMgbGVzIGFtaXMsIGxlcyB2b2lzaW5zLCBsZXMgY29sbMOoZ3VlcyBldCBhdmVjIGwnYXNzb2NpYXRpb24gUmHDrWNlcyBMYXRpbmFzIFNhaW50ZXMuCgoKIVtdKHBob3RvLTEuanBnKQoKIVtdKHBob3RvLTIuanBnKQoKIVtdKHBob3RvLTMuanBnKQoKIVtdKHBob3RvLTQuanBnKQo=
+---
+title: "Dîner de fête mexicaine avec Hermila, Alejandro et Liz"
+date: 2026-12-22
+voyages:
+  - "Mexique 2026"
+lieux:
+  - "Ometepec"
+  - "Guerrero"
+---
+
+La tía Hermila, Alejandro et leur fille Liz nous reçoivent ce jour avec un magnifique repas de fête à Ometepec pour nous remercier d'avoir reçu le groupe de danse folklorique en août. 
+Une "banda", un groupe de musique avec cuivres et percussions, a été réservé pour l'occasion.
+Nous sommes à l'arrière de l'atelier mécanique familial. Une chapelle a été construite par la famille de Hermila et Alejandro. 
+Les fêtes sont vraiment exceptionnelles, les Mexicains donnent tout pour recevoir. Nous sommes touchés et en tant que Français, un peu gêné par tant d'attention et d'efforts pour nous faire plaisir.
+Nous sommes extrêmement reconnaissants.
+D'une façon générale, la famille aura été vraiment très très gentille pour ces fêtes des 15 ans de notre fille. Une leçon à garder dans un coin de la tête à notre retour en France, pour maintenir nos partages avec les amis, les voisins, les collègues et avec l'association Raíces Latinas Saintes.
+
+
+![](photo-1.jpg)
+
+![](photo-2.jpg)
+
+![](photo-3.jpg)
+
+![](photo-4.jpg)
