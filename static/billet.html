@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c2571a">
+<link rel="manifest" href="manifest-billet.webmanifest">
+<link rel="icon" href="icon-billet.svg" type="image/svg+xml">
 <title>Billet : publier et modifier</title>
 <style>
   :root { --accent:#c2571a; --ink:#222; --muted:#888; --ok:#2e7d32; --err:#b3261e; }
@@ -28,6 +31,8 @@
   button:disabled { background:#bbb; cursor:default; }
   button.danger { background:var(--err); }
   .hint { font-size:.8rem; color:var(--muted); margin-top:.3rem; }
+  #draftbox { background:#fff8e1; border:1px solid #e0c34e; border-radius:10px; padding:.8rem; margin-top:1rem; }
+  #draftbox button { margin-top:.4rem; margin-right:.4rem; }
   #log { margin-top:1rem; font-size:.85rem; white-space:pre-wrap; }
   #log .ok { color:var(--ok); } #log .err { color:var(--err); }
   details { margin-top:1.2rem; background:#fff; border:1px solid #eee; border-radius:8px; padding:.6rem .9rem; }
@@ -68,6 +73,13 @@
   </details>
 </div>
 
+<div id="draftbox" hidden>
+  <b>Brouillon retrouvé</b>
+  <p id="draftinfo" class="hint"></p>
+  <button class="secondary" onclick="restoreDraft()">Reprendre ce brouillon</button>
+  <button class="secondary" onclick="clearDraft()">Effacer</button>
+</div>
+
 <section id="pick-row" hidden>
   <label>Article à modifier</label>
   <select id="article"><option value="">— choisissez un article —</option></select>
@@ -76,15 +88,15 @@
 
 <section id="editor">
   <label>Titre du billet</label>
-  <input type="text" id="title" placeholder="Oaxaca, première semaine">
+  <input type="text" id="title" placeholder="Oaxaca, première semaine" oninput="scheduleDraft()">
   <label>Date</label>
-  <input type="date" id="date">
+  <input type="date" id="date" oninput="scheduleDraft()">
 
   <label>Voyage (ex. : Mexique 2026 — regroupe les billets d'un même voyage)</label>
-  <input type="text" id="trip" list="trips" placeholder="Mexique 2026">
+  <input type="text" id="trip" list="trips" placeholder="Mexique 2026" oninput="scheduleDraft()">
   <datalist id="trips"></datalist>
   <label>Lieux (séparés par des virgules, ex. : Real del Monte, Pachuca)</label>
-  <input type="text" id="places" placeholder="Real del Monte, Pachuca">
+  <input type="text" id="places" placeholder="Real del Monte, Pachuca" oninput="scheduleDraft()">
 
   <label>Contenu : une succession de blocs de texte et de photos, dans l'ordre choisi</label>
   <div id="blocks"></div>
@@ -160,6 +172,11 @@ function haveSettings(){
 
 /* ---------- Onglets ---------- */
 function setMode(m){
+  if (m !== MODE && !draftPending && !draftTrivial({ mode: MODE, title: $("title").value, trip: $("trip").value, places: $("places").value, blocks: CUR.blocks })){
+    saveDraftNow();
+    if (!confirm("Le billet en cours va être effacé (il restera récupérable au prochain lancement). Continuer ?")) return;
+    draftHold = Date.now() + 1500;
+  }
   MODE = m;
   $("tab-new").classList.toggle("active", m === "new");
   $("tab-edit").classList.toggle("active", m === "edit");
@@ -280,6 +297,122 @@ $("pfiles").addEventListener("change", function(){
   });
 });
 
+/* ---------- Brouillon : sauvegarde automatique sur le téléphone ---------- */
+var draftPending = true, draftTimer = null, draftHold = 0;
+var idb = {
+  db: null,
+  open: function(){
+    if (idb.db) return Promise.resolve();
+    return new Promise(function(res, rej){
+      var rq = indexedDB.open("billet-db", 1);
+      rq.onupgradeneeded = function(){ rq.result.createObjectStore("kv"); };
+      rq.onsuccess = function(){ idb.db = rq.result; res(); };
+      rq.onerror = function(){ rej(rq.error || new Error("stockage indisponible")); };
+    });
+  },
+  set: function(k, v){
+    return idb.open().then(function(){
+      return new Promise(function(res, rej){
+        var tx = idb.db.transaction("kv", "readwrite");
+        tx.objectStore("kv").put(v, k);
+        tx.oncomplete = function(){ res(); };
+        tx.onerror = function(){ rej(tx.error); };
+      });
+    });
+  },
+  get: function(k){
+    return idb.open().then(function(){
+      return new Promise(function(res, rej){
+        var tx = idb.db.transaction("kv", "readonly");
+        var rq = tx.objectStore("kv").get(k);
+        rq.onsuccess = function(){ res(rq.result); };
+        rq.onerror = function(){ rej(rq.error); };
+      });
+    });
+  },
+  del: function(k){
+    return idb.open().then(function(){
+      return new Promise(function(res, rej){
+        var tx = idb.db.transaction("kv", "readwrite");
+        tx.objectStore("kv").delete(k);
+        tx.oncomplete = function(){ res(); };
+        tx.onerror = function(){ rej(tx.error); };
+      });
+    });
+  }
+};
+function draftTrivial(d){
+  if (!d) return true;
+  if ((d.title || "").trim() || (d.trip || "").trim() || (d.places || "").trim()) return false;
+  return !d.blocks || !d.blocks.some(function(b){
+    return b.type === "img" || ((b.text || "").trim() !== "");
+  });
+}
+function saveDraft(){
+  if (draftPending || Date.now() < draftHold) return;
+  idb.set("draft", {
+    t: Date.now(), mode: MODE, folder: CUR.folder, fm: CUR.fm,
+    blocks: CUR.blocks, files: CUR.files,
+    title: $("title").value, date: $("date").value,
+    trip: $("trip").value, places: $("places").value
+  }).catch(function(){});
+}
+function scheduleDraft(){
+  if (draftTimer) clearTimeout(draftTimer);
+  draftTimer = setTimeout(saveDraft, 800);
+}
+function saveDraftNow(){
+  if (draftTimer) clearTimeout(draftTimer);
+  draftTimer = null;
+  saveDraft();
+}
+function checkDraft(){
+  idb.get("draft").then(function(d){
+    if (!d || draftTrivial(d)){ draftPending = false; return; }
+    var q = (d.title || "").trim();
+    var nph = d.blocks.filter(function(b){ return b.type === "img"; }).length;
+    var when = new Date(d.t);
+    var inf = (q ? "« " + q + " »" : "sans titre") + " : " + nph + " photo(s), " + d.blocks.length + " bloc(s)";
+    inf += " — du " + when.toLocaleDateString("fr-FR") + " à " +
+      when.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+    if (d.mode === "edit" && d.folder) inf += " (modification de : " + d.folder + ")";
+    $("draftinfo").textContent = inf;
+    $("draftbox").hidden = false;
+  }).catch(function(){ draftPending = false; });
+}
+function restoreDraft(){
+  idb.get("draft").then(function(d){
+    draftPending = false;
+    $("draftbox").hidden = true;
+    if (!d) return;
+    if (d.mode === "edit" && d.folder){
+      setMode("edit");
+      listArticles().then(function(){ $("article").value = d.folder; }, function(){});
+      CUR.folder = d.folder; CUR.fm = d.fm || ""; CUR.files = d.files || [];
+      CUR.blocks = d.blocks || [];
+      $("title").value = d.title || ""; $("date").value = d.date || "";
+      $("trip").value = d.trip || ""; $("places").value = d.places || "";
+      renderBlocks();
+    } else {
+      setMode("new");
+      CUR.blocks = (d.blocks && d.blocks.length) ? d.blocks : [{ type: "text", text: "" }];
+      $("title").value = d.title || "";
+      $("date").value = d.date || new Date().toISOString().slice(0, 10);
+      $("trip").value = d.trip || ""; $("places").value = d.places || "";
+      renderBlocks();
+    }
+    log("Brouillon repris : " + CUR.blocks.length + " bloc(s).", "ok");
+  }).catch(function(e){
+    draftPending = false;
+    log("Impossible de reprendre le brouillon : " + (e && e.message ? e.message : "erreur"), "err");
+  });
+}
+function clearDraft(){
+  draftPending = false;
+  $("draftbox").hidden = true;
+  idb.del("draft").catch(function(){});
+}
+
 /* ---------- Blocs ---------- */
 function addTextBlock(){
   CUR.blocks.push({ type:"text", text:"" });
@@ -326,7 +459,7 @@ function renderBlocks(){
       var ta = document.createElement("textarea");
       ta.value = b.text;
       ta.placeholder = "Texte du billet…";
-      ta.oninput = function(){ CUR.blocks[i].text = this.value; };
+      ta.oninput = function(){ CUR.blocks[i].text = this.value; scheduleDraft(); };
       div.appendChild(ta);
     } else {
       if (b.data){
@@ -345,7 +478,7 @@ function renderBlocks(){
       div.appendChild(img);
       var cap = document.createElement("input");
       cap.type = "text"; cap.placeholder = "Légende (facultative)…"; cap.value = b.caption || "";
-      cap.oninput = function(){ CUR.blocks[i].caption = this.value; };
+      cap.oninput = function(){ CUR.blocks[i].caption = this.value; scheduleDraft(); };
       div.appendChild(cap);
       if (b.src && /^https?:/.test(b.src)){
         div.classList.add("warn");
@@ -367,6 +500,7 @@ function renderBlocks(){
     div.appendChild(tools);
     c.appendChild(div);
   });
+  scheduleDraft();
 }
 function addWarn(div, msg){
   var w = document.createElement("div");
@@ -464,7 +598,7 @@ function slug(){
 
 /* ---------- Modifier : chargement ---------- */
 function listArticles(){
-  apiGet("content/posts").then(function(list){
+  return apiGet("content/posts").then(function(list){
     var sel = $("article");
     sel.innerHTML = '<option value="">— choisissez un article —</option>';
     list.map(function(e){ return e.name; }).sort().reverse().forEach(function(n){
@@ -546,6 +680,8 @@ function delArticle(){
   chain.then(function(){
     return apiDelete("content/posts/" + folder + "/index.md", "Suppression article : " + folder);
   }).then(function(){
+    draftHold = Date.now() + 2000;
+    idb.del("draft").catch(function(){});
     log("Article supprimé ✔ (" + n + " photo(s) + texte). Le site se met à jour dans 1 à 2 minutes.", "ok");
     $("result").innerHTML = "<div class='done'>Article supprimé ✔<br><a href='" + siteBase() + "'>Voir le blog</a></div>";
     CUR = { folder:null, fm:"", blocks:[], files:[] };
@@ -607,6 +743,8 @@ function save(){
           if (tl.indexOf(tr) < 0){ tl.push(tr); localStorage.setItem("blog-trips", JSON.stringify(tl)); }
           fillTrips();
         }
+        draftHold = Date.now() + 2000;
+        idb.del("draft").catch(function(){});
         log(MODE === "edit" ? "Modifications enregistrées ✔" : "Billet publié ✔", "ok");
         log("Le site se met à jour dans 1 à 2 minutes.", "ok");
         var artUrl = siteBase() + "posts/" + folder + "/?v=" + Date.now();
@@ -619,6 +757,7 @@ function save(){
     log("ÉCHEC : " + e.message, "err");
   }).finally(function(){
     $("save").disabled = false;
+    scheduleDraft();
   });
 }
 
@@ -635,6 +774,14 @@ function saveRaw(){
 
 loadSettings();
 setMode("new");
+checkDraft();
+if ("serviceWorker" in navigator && location.protocol === "https:"){
+  navigator.serviceWorker.register("sw.js").catch(function(){});
+}
+document.addEventListener("visibilitychange", function(){
+  if (document.visibilityState === "hidden") saveDraftNow();
+});
+document.addEventListener("pagehide", function(){ saveDraftNow(); });
 </script>
 </body>
 </html>
