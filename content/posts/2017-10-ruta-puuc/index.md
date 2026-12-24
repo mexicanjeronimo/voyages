@@ -1,1 +1,64 @@
-LS0tCnRpdGxlOiAiUnV0YSBQdXVjIgpkYXRlOiAyMDE3LTEwLTEwCmNvdmVyOiBwaG90by00LmpwZwp2b3lhZ2VzOgogIC0gTWV4aXF1ZSAyMDE3CmxpZXV4OgogIC0gUnV0YSBQdXVjCiAgLSBVeG1hbAotLS0KCgo8YSBocmVmPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9kb3dubG9hZGZpbGUtMTU1MDc3Nzg2Ny5qcGciPjxpbWcgY2xhc3M9IndwLWltYWdlLTkzOSBhbGlnbm5vbmUgc2l6ZS1mdWxsIiBzcmM9Imh0dHBzOi8vd2VqZXJvcy53b3JkcHJlc3MuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE3LzEwL2Rvd25sb2FkZmlsZS0xNTUwNzc3ODY3LmpwZyIgYWx0PSIiIHdpZHRoPSI0NzAiIGhlaWdodD0iNjE0IiAvPjwvYT4KClBlZHJvIGV0IHNvbiB0YXhpLCBjZWx1aSBhdXggYXZvY2F0cyBkZSBsYSB2ZWlsbGUsIG5vdXMgYSBmYWl0IHRvbWJlciBzb3VzIHNvbiBjaGFybWUuIFBvdXIgcXVlbHF1ZXMgY2VudGFpbmVzIGRlIHBlc29zIG5vdXMgbCdlbWJhdWNoZXJvbnMgcG91ciBsYSBqb3VybsOpZSBwb3VyIG5vdXMgY29uZHVpcmUgc3VyIGxlcyBzaXRlcyBhcmNow6lvbG9naXF1ZXMgcGV1IGZyw6lxdWVudMOpcyBlbiBjZXR0ZSBzYWlzb24gZCdVeG1hbCwgS2FiYWggZXQgTG9sdMO6bi4gQydlc3QgdW4gdGF4aSBadXJ1IGRlIDE3IGFucyBhdmVjIHBsdXMgZGUgNTAwIDAwMCBrbSBhdSBjb21wdGV1ciwgbW90ZXVyIGVzc2VuY2UgZCdvcmlnaW5lIG1haXMgYmllbiBlbnRyZXRlbnUuCgpMYSByb3V0ZSB0b3VyaXN0aXF1ZSwgZXN0IGJpZW4gZW50cmV0ZW51ZSBldCBzZXJ0IHBvdXIgbGVzIGFjdGl2aXTDqXMgYWdyaWNvbGVzIGRlIGxhIHpvbmUuIE5vdXMgY3JvaXNvbnMgZGVzIHRheGlzIGV0IG1vdG8gb3UgdHJpY3ljbGVzIHJlbXBsaXMgZGUgZnJ1aXRzLCBkZSBmb3VycmFnZSBldCBhdXRyZXMgb3V0aWxzIGFncmljb2xlcy4KCkljaSB1biBwdWx2w6lyaXNhdGV1ciB0aGVybWlxdWUgw6AgZG9zLgoKPGEgaHJlZj0iaHR0cHM6Ly93ZWplcm9zLndvcmRwcmVzcy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMTcvMTAvaW1nXzIwMTcxMDEwXzEzNDAyNDUxOC0xMDY2OTUxNDMzLmpwZyI+PGltZyBjbGFzcz0id3AtaW1hZ2UtOTQxIGFsaWdubm9uZSBzaXplLWZ1bGwiIHNyYz0iaHR0cHM6Ly93ZWplcm9zLndvcmRwcmVzcy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMTcvMTAvaW1nXzIwMTcxMDEwXzEzNDAyNDUxOC0xMDY2OTUxNDMzLmpwZyIgYWx0PSIiIHdpZHRoPSIyMDAwIiBoZWlnaHQ9IjE1MDAiIC8+PC9hPgoKTGVzIHRheGkgVHp1cnUgcGV1dmVudCBjaGFyZ2VyIHByZXNxdWUgNjAwIGtnIGRlIGNpdHJvbnMsIGF2b2NhdHMgZXQgYXV0cmVzIGZydWl0cywgbGVzIGFtb3J0aXNzZXVycyBvbnQgdW4gcGV1IGRlIG1hbCwgbWFpcyDDp2EgcGFzc2UuLi4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTE5MiIgc3JjPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9pbWdwODkwNy5qcGciIGFsdD0iSU1HUDg5MDcuanBnIiB3aWR0aD0iNDkyOCIgaGVpZ2h0PSIzMjY0IiAvPgoKTGUgcHJpeCBkZSBsJ2VudHLDqWUgw6AgVXhtYWwgZXN0IHByb2hpYml0aXZlLCBsZSB0cmlwbGUgZHUgY2/Du3QgZGUgVGVvdGlodWFjw6FuIG91IFBhbGVucXVlLiBDaG9zZSBjdXJpZXVzZSwgaWwgZmF1dCBwYXllciDDoCBkZXV4IGd1aWNoZXRzLCBsJ3VuIGRlIGwnw6l0YXQgZHUgWXVjYXTDoW4sIGwnYXV0cmUgZsOpZMOpcmFsLCBjJ2VzdCBkaXJlIGxlIG5pdmVhdSBkZSBjb25maWFuY2UgIQoKU3VyIGNlcyBkaWZmw6lyZW50cyBzaXRlcyBxdWkgb250IGphZGlzIMOpdMOpIHRyw6hzIHBldXBsw6lzLCBsJ2FjY8OocyDDoCBsJ2VhdSDDqXRhaXQgY3J1Y2lhbC4gRW4gZWZmZXQgbGUgY2xpbWF0IGRlIGxhIHDDqW5pbnN1bGUgZXN0IGFycm9zw6kgZGUganVpbiDDoCBvY3RvYnJlIGV0IHRyw6hzIHNlYyBkJ29jdG9icmUgw6AgbWFpLiBMZXMgeHVsdHVuZXMsIG91IGNpdGVybmVzLCBwZXJtZXR0YWllbnQgZGUgc3RvY2tlciBsJ2VhdSwgZGFucyBjZSByZWxpZWYgY2Fyc3RpcXVlLiBMYSBww6luaW5zdWxlIGVzdCB1bmUgc29ydGUgZGUgZ3JhbmRlIHBsYXF1ZSBkZSBjYWxjYWlyZSBjcmV1c8OpZSBjb21tZSB1biBncnV5w6hyZSBwYXIgbCdlYXUsIGQnb8O5IHVuZSBtdWx0aXR1ZGUgZGUgY2Vub3Rlcy4gTWFpcyBkYW5zIGNldHRlIHpvbmUgdW4gcGV1IHJlbGV2w6llLCBsYSBuYXBwZSBwaHLDqWF0aXF1ZSBzZSB0cm91dmUgw6AgcGx1c2lldXJzIGRpemFpbmVzIGRlIG3DqHRyZXMgZGUgcHJvZm9uZGV1ciBldCBsYSB2w6lnw6l0YXRpb24gZGUgc3VyZmFjZSBkb2l0IHLDqXNpc3RlciDDoCB1bmUgcMOpcmlvZGUgc8OoY2hlLgoKVXhtYWwKCjxpbWcgY2xhc3M9Im13LW1tdi1maW5hbC1pbWFnZSBqcGcgbXctbW12LWRpYWxvZy1pcy1vcGVuIiBzcmM9InBob3RvLTQuanBnIiBhbHQ9IlV4bWFsIFB5cmFtaWQgb2YgdGhlIE1hZ2ljaWFuLmpwZyIgd2lkdGg9IjczNyIgaGVpZ2h0PSI1NTQiIC8+CgpLYWJhaAoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjAwIiBzcmM9Imh0dHBzOi8vd2VqZXJvcy53b3JkcHJlc3MuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE3LzEwL2ltZ3A4ODc3LmpwZyIgYWx0PSJJTUdQODg3Ny5qcGciIHdpZHRoPSI0OTI4IiBoZWlnaHQ9IjMyNjQiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMDEiIHNyYz0iaHR0cHM6Ly93ZWplcm9zLndvcmRwcmVzcy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMTcvMTAvaW1ncDg4NjguanBnIiBhbHQ9IklNR1A4ODY4LmpwZyIgd2lkdGg9IjQ5MjgiIGhlaWdodD0iMzI2NCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTE5NyIgc3JjPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9pbWdwODg4Ni5qcGciIGFsdD0iSU1HUDg4ODYuanBnIiB3aWR0aD0iNDkyOCIgaGVpZ2h0PSIzMjY0IiAvPgoKPGEgaHJlZj0iaHR0cHM6Ly93ZWplcm9zLndvcmRwcmVzcy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMTcvMTAvaW1nXzIwMTcxMDEwXzExNDUyNjM1OC0xNDkyNjU2NDcuanBnIj48aW1nIGNsYXNzPSJ3cC1pbWFnZS05NDMgYWxpZ25ub25lIHNpemUtZnVsbCIgc3JjPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9pbWdfMjAxNzEwMTBfMTE0NTI2MzU4LTE0OTI2NTY0Ny5qcGciIGFsdD0iIiB3aWR0aD0iMjAwMCIgaGVpZ2h0PSIxNTAwIiAvPjwvYT4KCkxvbHTDum4KCjxhIGhyZWY9Imh0dHBzOi8vd2VqZXJvcy53b3JkcHJlc3MuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE3LzEwL2ltZ18yMDE3MTAxMF8xMjQ4NTk4MTAxNDA4NjUxNjMzLmpwZyI+PGltZyBjbGFzcz0id3AtaW1hZ2UtOTQ0IGFsaWdubm9uZSBzaXplLWZ1bGwiIHNyYz0iaHR0cHM6Ly93ZWplcm9zLndvcmRwcmVzcy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMTcvMTAvaW1nXzIwMTcxMDEwXzEyNDg1OTgxMDE0MDg2NTE2MzMuanBnIiBhbHQ9IiIgd2lkdGg9IjE1MDAiIGhlaWdodD0iMjAwMCIgLz48L2E+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTExOTkiIHNyYz0iaHR0cHM6Ly93ZWplcm9zLndvcmRwcmVzcy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMTcvMTAvaW1ncDg4OTcuanBnIiBhbHQ9IklNR1A4ODk3LmpwZyIgd2lkdGg9IjMyNjQiIGhlaWdodD0iNDkyOCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTE5OCIgc3JjPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9pbWdwODg4OC5qcGciIGFsdD0iSU1HUDg4ODguanBnIiB3aWR0aD0iMzI2NCIgaGVpZ2h0PSI0OTI4IiAvPgoKVW5lIGFyY2hlIG1heWEKCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTE5NSIgc3JjPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9pbWdwODg5Ni5qcGciIGFsdD0iSU1HUDg4OTYuanBnIiB3aWR0aD0iNDkyOCIgaGVpZ2h0PSIzMjY0IiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMTk0IiBzcmM9Imh0dHBzOi8vd2VqZXJvcy53b3JkcHJlc3MuY29tL3dwLWNvbnRlbnQvdXBsb2Fkcy8yMDE3LzEwL2ltZ3A4OTAxLmpwZyIgYWx0PSJJTUdQODkwMS5qcGciIHdpZHRoPSI0OTI4IiBoZWlnaHQ9IjMyNjQiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTExOTYiIHNyYz0iaHR0cHM6Ly93ZWplcm9zLndvcmRwcmVzcy5jb20vd3AtY29udGVudC91cGxvYWRzLzIwMTcvMTAvaW1ncDg4OTMuanBnIiBhbHQ9IklNR1A4ODkzLmpwZyIgd2lkdGg9IjQ5MjgiIGhlaWdodD0iMzI2NCIgLz4KCkxlcyBqb3VybsOpZXMgc29udCBjaGFyZ8OpZXMgcG91ciBtZXMgZGV1eCBwcmluY2Vzc2VzCgo8YSBocmVmPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9pbWdfMjAxNzEwMTBfMTM0ODA5MjAzLTE3NzE5MzM1NDcuanBnIj48aW1nIGNsYXNzPSJ3cC1pbWFnZS05NDggYWxpZ25ub25lIHNpemUtZnVsbCIgc3JjPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMC9pbWdfMjAxNzEwMTBfMTM0ODA5MjAzLTE3NzE5MzM1NDcuanBnIiBhbHQ9IiIgd2lkdGg9IjE1MDAiIGhlaWdodD0iMjAwMCIgLz48L2E+Cgo=
+---
+title: "Ruta Puuc"
+date: 2017-10-10
+cover: photo-4.jpg
+voyages:
+  - Mexique 2017
+lieux:
+  - Ruta Puuc
+  - Uxmal
+---
+
+
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/downloadfile-1550777867.jpg"><img class="wp-image-939 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/downloadfile-1550777867.jpg" alt="" width="470" height="614" /></a>
+
+Pedro et son taxi, celui aux avocats de la veille, nous a fait tomber sous son charme. Pour quelques centaines de pesos nous l'embaucherons pour la journée pour nous conduire sur les sites archéologiques peu fréquentés en cette saison d'Uxmal, Kabah et Loltún. C'est un taxi Zuru de 17 ans avec plus de 500 000 km au compteur, moteur essence d'origine mais bien entretenu.
+
+La route touristique, est bien entretenue et sert pour les activités agricoles de la zone. Nous croisons des taxis et moto ou tricycles remplis de fruits, de fourrage et autres outils agricoles.
+
+Ici un pulvérisateur thermique à dos.
+
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_134024518-1066951433.jpg"><img class="wp-image-941 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_134024518-1066951433.jpg" alt="" width="2000" height="1500" /></a>
+
+Les taxi Tzuru peuvent charger presque 600 kg de citrons, avocats et autres fruits, les amortisseurs ont un peu de mal, mais ça passe...
+
+<img class="alignnone size-full wp-image-1192" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8907.jpg" alt="IMGP8907.jpg" width="4928" height="3264" />
+
+Le prix de l'entrée à Uxmal est prohibitive, le triple du coût de Teotihuacán ou Palenque. Chose curieuse, il faut payer à deux guichets, l'un de l'état du Yucatán, l'autre fédéral, c'est dire le niveau de confiance !
+
+Sur ces différents sites qui ont jadis été très peuplés, l'accès à l'eau était crucial. En effet le climat de la péninsule est arrosé de juin à octobre et très sec d'octobre à mai. Les xultunes, ou citernes, permettaient de stocker l'eau, dans ce relief carstique. La péninsule est une sorte de grande plaque de calcaire creusée comme un gruyère par l'eau, d'où une multitude de cenotes. Mais dans cette zone un peu relevée, la nappe phréatique se trouve à plusieurs dizaines de mètres de profondeur et la végétation de surface doit résister à une période sèche.
+
+Uxmal
+
+<img class="mw-mmv-final-image jpg mw-mmv-dialog-is-open" src="photo-4.jpg" alt="Uxmal Pyramid of the Magician.jpg" width="737" height="554" />
+
+Kabah
+
+<img class="alignnone size-full wp-image-1200" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8877.jpg" alt="IMGP8877.jpg" width="4928" height="3264" />
+
+<img class="alignnone size-full wp-image-1201" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8868.jpg" alt="IMGP8868.jpg" width="4928" height="3264" />
+
+<img class="alignnone size-full wp-image-1197" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8886.jpg" alt="IMGP8886.jpg" width="4928" height="3264" />
+
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_114526358-149265647.jpg"><img class="wp-image-943 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_114526358-149265647.jpg" alt="" width="2000" height="1500" /></a>
+
+Loltún
+
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_1248598101408651633.jpg"><img class="wp-image-944 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_1248598101408651633.jpg" alt="" width="1500" height="2000" /></a>
+
+<img class="alignnone size-full wp-image-1199" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8897.jpg" alt="IMGP8897.jpg" width="3264" height="4928" />
+
+<img class="alignnone size-full wp-image-1198" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8888.jpg" alt="IMGP8888.jpg" width="3264" height="4928" />
+
+Une arche maya
+
+<img class="alignnone size-full wp-image-1195" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8896.jpg" alt="IMGP8896.jpg" width="4928" height="3264" />
+
+<img class="alignnone size-full wp-image-1194" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8901.jpg" alt="IMGP8901.jpg" width="4928" height="3264" />
+
+<img class="alignnone size-full wp-image-1196" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8893.jpg" alt="IMGP8893.jpg" width="4928" height="3264" />
+
+Les journées sont chargées pour mes deux princesses
+
+<a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_134809203-1771933547.jpg"><img class="wp-image-948 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_134809203-1771933547.jpg" alt="" width="1500" height="2000" /></a>
+
