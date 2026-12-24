@@ -1,1 +1,50 @@
-LS0tCnRpdGxlOiAiTGUgZGVzYXl1bm8gZMOpamV1bmVyIMOgIGxhIG1leGljYWluZSIKZGF0ZTogMjAyNi0xMi0yMgp2b3lhZ2VzOgogIC0gIk1leGlxdWUgMjAyNiIKbGlldXg6CiAgLSAiTGFzIHBlw7FpdGFzIgogIC0gIk1hcnF1ZWxpYSIKICAtICJHdWVycmVybyIKLS0tCgpQZXRpdCBkw6lqZXVuZXIsIGNvcGlldXggcG91ciBub3RyZSBkZXJuacOocmUgbWF0aW7DqWUgw6AgbGEgcGxhZ2UuClVuZSBkYW1lIGluc3RhbGzDqWUgc3VyIHVuIHRlcnJhaW4gZW4gYm9yZCBkZSByb3V0ZSBwcm9wb3NlIGRlcyBwbGF0cyBtZXhpY2FpbnMgOiBvbWVsZXR0ZXMsIHZpYW5kZSBkZSBwb3JjIG91IGRlIHBvdWxldCBjdWlzaW7DqWVzIGVuIHNhdWNlcy4uLgoKCiFbXShwaG90by01LmpwZykKCiFbXShwaG90by05LmpwZykKCiFbXShwaG90by0xOC5qcGcpCgohW10ocGhvdG8tNi5qcGcpCgohW10ocGhvdG8tMS5qcGcpCgohW10ocGhvdG8tMTIuanBnKQoKIVtdKHBob3RvLTEwLmpwZykKCiFbXShwaG90by0xMy5qcGcpCgohW10ocGhvdG8tNy5qcGcpCgohW10ocGhvdG8tOC5qcGcpCgohW10ocGhvdG8tNC5qcGcpCgohW10ocGhvdG8tMTkuanBnKQoKIVtdKHBob3RvLTE1LmpwZykKCiFbXShwaG90by0xNi5qcGcpCgohW10ocGhvdG8tMTcuanBnKQoKIVtdKHBob3RvLTIwLmpwZykKCiFbXShwaG90by0yMS5qcGcpCgohW10ocGhvdG8tMjIuanBnKQo=
+---
+title: "Le desayuno déjeuner à la mexicaine"
+date: 2026-12-22
+voyages:
+  - "Mexique 2026"
+lieux:
+  - "Las peñitas"
+  - "Marquelia"
+  - "Guerrero"
+---
+
+Petit déjeuner, copieux pour notre dernière matinée à la plage.
+Une dame installée sur un terrain en bord de route propose des plats mexicains : omelettes, viande de porc ou de poulet cuisinées en sauces...
+
+
+![](photo-5.jpg)
+
+![](photo-9.jpg)
+
+![](photo-18.jpg)
+
+![](photo-6.jpg)
+
+![](photo-1.jpg)
+
+![](photo-12.jpg)
+
+![](photo-10.jpg)
+
+![](photo-13.jpg)
+
+![](photo-7.jpg)
+
+![](photo-8.jpg)
+
+![](photo-4.jpg)
+
+![](photo-19.jpg)
+
+![](photo-15.jpg)
+
+![](photo-16.jpg)
+
+![](photo-17.jpg)
+
+![](photo-20.jpg)
+
+![](photo-21.jpg)
+
+![](photo-22.jpg)
