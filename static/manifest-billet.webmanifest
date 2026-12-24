@@ -1,0 +1,14 @@
+{
+  "name": "Carnet de voyage — billet",
+  "short_name": "Billet",
+  "description": "Rédiger et publier les billets du blog de voyage.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "billet.html",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#c2571a",
+  "icons": [
+    { "src": "icon-billet.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
