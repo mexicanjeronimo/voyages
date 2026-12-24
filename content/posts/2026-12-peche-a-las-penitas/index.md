@@ -1,1 +1,55 @@
-LS0tCnRpdGxlOiAiUMOqY2hlIMOgIGxhcyBwZcOxaXRhcyIKZGF0ZTogMjAyNi0xMi0yMQpsaWV1eDoKICAtICJNYXJxdWVsaWEiCiAgLSAiR3VlcnJlcm8iCiAgLSAiTWV4aXF1ZSIKdm95YWdlczoKICAtICJNZXhpcXVlIDIwMjYiCi0tLQoKNmgwMCBkdSBtYXRpbiwgbGUgcsOpdmVpbCBzb25uZSBldCBhcHLDqHMgbGVzIDIgam91cnMgZGUgZmllc3RhLCBFZGdhciBsZSBmcsOocmUgZGUgR3dlbiwgRXRoYW4gbm90cmUgbmV2ZXUsIEVyaWMgbGUgY291c2luIGV0IG1vaS1tw6ptZSwgbm91cyBzZXJpb25zIGJpZW4gcmVzdMOpcyB1biBwZXUgcGx1cyBsb25ndGVtcHMgYXUgbGl0LgoKTm91cyBzb21tZXMgw6AgbCdoZXVyZSwgbGUgc29sZWlsIHNlIGzDqHZlIMOgIHBlaW5lLiBPbiBkZXZpbmUgYXUgbG9pbiB1biBkYXVwaGluLiBVbiBvaXNlYXUgbWFyaW4gY291cnQgYXByw6hzIGxlcyB2YWd1ZXMgcG91ciB0cm91dmVyIGRhbnMgbGUgc2FibGUgc2Egbm91cnJpdHVyZS4gCgpFZGdhciAobGUgY291c2luKSBub3VzIHJlam9pbnQgYXZlYyBsZSBww6pjaGV1ciwgbGUgImxhbmNoZXJvIiwgcG91ciB1bmUgbWF0aW7DqWUgZGUgcMOqY2hlIMOgIGxhIGxpZ25lLiAKCkFwcsOocyBsYSBtaXNlIMOgIGwnZWF1IGRlIGxhIGxhbmNoYSwgc29ydGUgZGUgYmFycXVlIGRlIHDDqmNoZSBjbGFzc2lxdWUgZGUgbGEgY8O0dGUgcGFjaWZpcXVlLCBub3VzIG1vbnRvbnMgw6AgYm9yZCDDoCBwYXJ0aXIgZGUgbGEgcGxhZ2UuCgoKIVtdKHBob3RvLTEuanBnKQoKIVtdKHBob3RvLTIuanBnKQoKIVtdKHBob3RvLTMuanBnKQpMYSBkaXNjdXNzaW9uIGVudHJlIEVkZ2FyIGV0IEd1YWRhbHVwZSBwb3J0ZSBzdXIgbGEgc3RyYXTDqWdpZSBkZSBww6pjaGUgw6AgYWRvcHRlciwgYXUgbGFyZ2UsIGRlIHBsdXMgZ3JvcyBwb2lzc29ucyBtYWlzIG1vaW5zIGRlIGNoYW5jZSBkJ2VuIHRyb3V2ZXIsIGV0IHBsdXMgcHJvY2hlIGRlcyBjw7R0ZXMsIHZlcnMgcXVlbCBzcG90IGFsbGVyLCBsZXMgcG9pc3NvbnMgc2llcnJhLCBsZXMgb3VyZWxzLCBsZXMgYmFyaWxldGVzPwoKTm91cyBww6pjaG9ucyDDoCBsYSB0cmHDrm5lIGF2ZWMgZGVzIGxldXJyZXMuIEonYWkgbGEgc2Vuc2F0aW9uIHF1ZSBjJ2VzdCBsZSAibGFuY2hlcm8iIHF1aSBmYWl0IHRvdXQsIGNhciBpbCBub3VzIG3DqG5lIGF2ZWMgbm9zIG1vbnR1cmVzIHF1aSBvbmR1bGVudCBkZXJyacOocmUgbGUgYmF0ZWF1LCBkYW5zIGxlcyBib25uZXMgem9uZXMgb8O5IHNlIHRyb3V2ZSBsZSBwb2lzc29uIGV0IMOgIHVuZSB2aXRlc3NlIHNww6ljaWZpcXVlIGVuIGZvbmN0aW9uIGR1IHR5cGUgZGUgcG9pc3Nvbi4gTm91cyBww6pjaGVyb25zIDEyIHBvaXNzb25zICg1IEVyaWMsIDUgbW9pIGV0IDIgRXRoYW4pIGRlIDIgw6AgMyBraWxvZ3JhbW1lcywgbGVzIDMgdHlwZXMsIHF1YXNpbWVudCBwcm9ncmFtbcOpIHBhciBHdWFkYWx1cGUuLi4gamUgc3VpcyBpbXByZXNzaW9ubsOpLgoKCiFbXShwaG90by00LmpwZykKCiFbXShwaG90by01LmpwZykKCiFbXShwaG90by02LmpwZykKCiFbXShwaG90by03LmpwZykKCiFbXShwaG90by04LmpwZykKCiFbXShwaG90by05LmpwZykKCiFbXShwaG90by0xMC5qcGcpCk5vdXMgc29tbWVzIGFzc2V6IGxvaW4gZGUgbGEgY8O0dGUgZXQgbGEgdmllIGVzdCB2cmFpbWVudCBwcsOpc2VudGUgOiB1biBncm91cGUgZGUgZGF1cGhpbnMgZmVyYSB1bmUgYXBwYXJpdGlvbiByYXBpZGUsIHB1aXMgcGx1c2lldXJzIHRvcnR1ZXMgZG9udCB1biBjb3VwbGUgZW4gcGxlaW5lIHJlcHJvZHVjdGlvbi4gRGVzIGNoYXNzZXMgZGUgcG9pc3NvbnMgb250IGxpZXUgYXV0b3VyIGRlIHBldGl0cyDDrmxvdHMgb8O5IGRlIHBldGl0cyBwb2lzc29ucyBzYXV0ZW50LCBjJ2VzdCBsw6AgcXVlIGxlIGxhbmNoZXJvIEd1YWRhbHVwZSBub3VzIGVtbcOobmUuCgoKIVtdKHBob3RvLTExLmpwZykKCiFbXShwaG90by0xMi5qcGcpCkF1IHJldG91ciwgbGVzIHDDqmNoZXVycyBwcsOpcGFyZW50IGxlcyBwb2lzc29ucyBxdWUgbm91cyBwYXJ0YWdlb25zIGF2ZWMgbGUgcmVzdGUgZGUgbGEgZmFtaWxsZTogdW4gY2V2aWNoZSBhdmVjIGxlIGJhcmlsZXRlLCB1biBjYWxkbyBhdmVjIGxlIG91cmVsLCB1biBwb2lzc29uIGVuIHBhcGlsbG90ZSBhdmVjIGxlIHBvaXNzb24gc2llcnJhLiBEw6lsaWNpZXV4LgoKCiFbXShwaG90by0xMy5qcGcpCgohW10ocGhvdG8tMTQuanBnKQo=
+---
+title: "Pêche à las peñitas"
+date: 2026-12-21
+lieux:
+  - "Marquelia"
+  - "Guerrero"
+  - "Mexique"
+voyages:
+  - "Mexique 2026"
+---
+
+6h00 du matin, le réveil sonne et après les 2 jours de fiesta, Edgar le frère de Gwen, Ethan notre neveu, Eric le cousin et moi-même, nous serions bien restés un peu plus longtemps au lit.
+
+Nous sommes à l'heure, le soleil se lève à peine. On devine au loin un dauphin. Un oiseau marin court après les vagues pour trouver dans le sable sa nourriture. 
+
+Edgar (le cousin) nous rejoint avec le pêcheur, le "lanchero", pour une matinée de pêche à la ligne. 
+
+Après la mise à l'eau de la lancha, sorte de barque de pêche classique de la côte pacifique, nous montons à bord à partir de la plage.
+
+
+![](photo-1.jpg)
+
+![](photo-2.jpg)
+
+![](photo-3.jpg)
+La discussion entre Edgar et Guadalupe porte sur la stratégie de pêche à adopter, au large, de plus gros poissons mais moins de chance d'en trouver, et plus proche des côtes, vers quel spot aller, les poissons sierra, les ourels, les bariletes?
+
+Nous pêchons à la traîne avec des leurres. J'ai la sensation que c'est le "lanchero" qui fait tout, car il nous mène avec nos montures qui ondulent derrière le bateau, dans les bonnes zones où se trouve le poisson et à une vitesse spécifique en fonction du type de poisson. Nous pêcherons 12 poissons (5 Eric, 5 moi et 2 Ethan) de 2 à 3 kilogrammes, les 3 types, quasiment programmé par Guadalupe... je suis impressionné.
+
+
+![](photo-4.jpg)
+
+![](photo-5.jpg)
+
+![](photo-6.jpg)
+
+![](photo-7.jpg)
+
+![](photo-8.jpg)
+
+![](photo-9.jpg)
+
+![](photo-10.jpg)
+Nous sommes assez loin de la côte et la vie est vraiment présente : un groupe de dauphins fera une apparition rapide, puis plusieurs tortues dont un couple en pleine reproduction. Des chasses de poissons ont lieu autour de petits îlots où de petits poissons sautent, c'est là que le lanchero Guadalupe nous emmène.
+
+
+![](photo-11.jpg)
+
+![](photo-12.jpg)
+Au retour, les pêcheurs préparent les poissons que nous partageons avec le reste de la famille: un ceviche avec le barilete, un caldo avec le ourel, un poisson en papillote avec le poisson sierra. Délicieux.
+
+
+![](photo-13.jpg)
+
+![](photo-14.jpg)
