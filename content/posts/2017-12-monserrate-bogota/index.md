@@ -1,18 +1,1 @@
----
-title: "Monserrate, Bogota"
-date: 2017-12-12
----
-
-
-Accessible en funiculaire ou en téléphérique, le <em><a href="https://fr.wikipedia.org/wiki/Cerro_de_Monserrate">cerro de Monserrate</a></em> est orné d'une basilique, construite en 1925, en surplomb de Bogota, à 3100 mètres d'altitude (700 de plus que Bogotá). Sur un pic voisin, on aperçois le <em>cerro de Guadalupe</em>, avec une vierge veillant sur la ville de Bogotá. On y accède à pied (très beau chemin, fermé le jour ne notre visite, le funiculaire et le téléphérique).
-
-La vue est splendide, mais le lieu trop surfait, envahit de petites boutiques, restaurants, décorations de Noël... Tout est très bien tenu (voir mes réflexions sur le côté bien fait des choses en Colombie), mais je n'aime pas trop cette invasion de l'homme sur un si joli milieu naturel, de <a href="https://fr.wikipedia.org/wiki/Paramo_(biotope)">Paramo </a>(une végétation d'altitude, froide et humide, endémique à cette région).
-
-Au retour, petite frayeur car nous avons perdus nos billets de retour. Bien qu'il est possible d'emprunter un petit chemin pour redescendre, celui ci sera fermé pour maintenance. Après avoir un peu insisté, avec fermes négociation de la part de Wendolin auprès des gardiens, ceux-ci nous laisserons passer de façon courtoise.
-
-&nbsp;
-
-
-
-&nbsp;
-
+LS0tCnRpdGxlOiAiTW9uc2VycmF0ZSwgQm9nb3RhIgpkYXRlOiAyMDE3LTEyLTEyCnZveWFnZXM6CiAgLSBDb2xvbWJpZSAyMDE3CmxpZXV4OgogIC0gQm9nb3RhCiAgLSBNb25zZXJyYXRlCi0tLQoKCkFjY2Vzc2libGUgZW4gZnVuaWN1bGFpcmUgb3UgZW4gdMOpbMOpcGjDqXJpcXVlLCBsZSA8ZW0+PGEgaHJlZj0iaHR0cHM6Ly9mci53aWtpcGVkaWEub3JnL3dpa2kvQ2Vycm9fZGVfTW9uc2VycmF0ZSI+Y2Vycm8gZGUgTW9uc2VycmF0ZTwvYT48L2VtPiBlc3Qgb3Juw6kgZCd1bmUgYmFzaWxpcXVlLCBjb25zdHJ1aXRlIGVuIDE5MjUsIGVuIHN1cnBsb21iIGRlIEJvZ290YSwgw6AgMzEwMCBtw6h0cmVzIGQnYWx0aXR1ZGUgKDcwMCBkZSBwbHVzIHF1ZSBCb2dvdGEpLiBTdXIgdW4gcGljIHZvaXNpbiwgb24gYXBlcsOnb2l0IGxlIDxlbT5jZXJybyBkZSBHdWFkYWx1cGU8L2VtPiwgYXZlYyB1bmUgdmllcmdlIHZlaWxsYW50IHN1ciBsYSB2aWxsZSBkZSBCb2dvdGEuIE9uIHkgYWNjw6hkZSDDoCBwaWVkICh0csOocyBiZWF1IGNoZW1pbiwgZmVybcOpIGxlIGpvdXIgZGUgbm90cmUgdmlzaXRlLCBsZSBmdW5pY3VsYWlyZSBldCBsZSB0w6lsw6lwaMOpcmlxdWUpLgoKTGEgdnVlIGVzdCBzcGxlbmRpZGUsIG1haXMgbGUgbGlldSB0cm9wIHN1cmZhaXRlLCBlbnZhaGllIGRlIHBldGl0ZXMgYm91dGlxdWVzLCByZXN0YXVyYW50cywgZMOpY29yYXRpb25zIGRlIE5vw6tsLi4uIFRvdXQgZXN0IHRyw6hzIGJpZW4gdGVudSAodm9pciBtZXMgcsOpZmxleGlvbnMgc3VyIGxlIGPDtHTDqSBiaWVuIGZhaXQgZGVzIGNob3NlcyBlbiBDb2xvbWJpZSksIG1haXMgamUgbidhaW1lIHBhcyB0cm9wIGNldHRlIGludmFzaW9uIGRlIGwnaG9tbWUgc3VyIHVuIHNpIGpvbGkgbWlsaWV1IG5hdHVyZWwsIGRlIDxhIGhyZWY9Imh0dHBzOi8vZnIud2lraXBlZGlhLm9yZy93aWtpL1BhcmFtb18oYmlvdG9wZSkiPlDDoXJhbW88L2E+ICh1bmUgdsOpZ8OpdGF0aW9uIGQnYWx0aXR1ZGUsIGZyb2lkZSBldCBodW1pZGUsIGVuZMOpbWlxdWUgw6AgY2V0dGUgcsOpZ2lvbikuCgpBdSByZXRvdXIsIHBldGl0ZSBmcmF5ZXVyIGNhciBub3VzIGF2b25zIHBlcmR1IG5vcyBiaWxsZXRzIGRlIHJldG91ci4gQmllbiBxdSdpbCBzb2l0IHBvc3NpYmxlIGQnZW1wcnVudGVyIHVuIHBldGl0IGNoZW1pbiBwb3VyIHJlZGVzY2VuZHJlLCBjZWx1aS1jaSBzZXJhIGZlcm3DqSBwb3VyIG1haW50ZW5hbmNlLiBBcHLDqHMgYXZvaXIgdW4gcGV1IGluc2lzdMOpLCBhdmVjIGRlIGZlcm1lcyBuw6lnb2NpYXRpb25zIGRlIGxhIHBhcnQgZGUgV2VuZG9saW4gYXVwcsOocyBkZXMgZ2FyZGllbnMsIGNldXgtY2kgbm91cyBsYWlzc2Vyb250IHBhc3NlciBkZSBmYcOnb24gY291cnRvaXNlLgoKJm5ic3A7CgoKCiZuYnNwOwoK
