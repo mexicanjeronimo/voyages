@@ -1,1 +1,113 @@
-LS0tCnRpdGxlOiAiQ2l1ZGFkIGRlIE1leGljbywgc2VndW5kYSByb25kYSIKZGF0ZTogMjAyNi0xMi0xNwp2b3lhZ2VzOgogIC0gIk1leGlxdWUgMjAyNiIKbGlldXg6CiAgLSAiQ2l1ZGFkIGRlIE1leGljbyIKLS0tCgpEZSByZXRvdXIgZGUgTWluZXJhbCBkZWwgQ2hpY28gY2hleiBsYSB0w61hIEJlcnRhIG1lcmNyZWRpLCBub3VzIGF2b25zIHByb2ZpdMOpIGQndW4gYWdyw6lhYmxlIGFwcsOocy1taWRpIGVuc29sZWlsbMOpIHBvdXIgdmlzaXRlciBhdmVjIGxlIGNvdXNpbiBFcmljLiBKZSBsJ2FpIGNvbm51IGlsIHkgYSAxNyBhbnMgaWwgYXZhaXQgNSBhbnMuLi4gw6dhIG5lIHJhamV1bml0IHBhcy4gTWFpbnRlbmFudCBpbCBub3VzIGd1aWRlIGV0IHByZW5kIHNvaW4gZGUgbm91cy4KSWwgYSByYXBpZGVtZW50IGxhaXNzw6kgbGVzIMOpdHVkZXMgcG91ciDDqnRyZSBvcMOpcmF0ZXVyIGRlIHTDqWzDqXBow6lyaXF1ZXMgcG91ciB1bmUgZW50cmVwcmlzZSBhbcOpcmljYWluZS4gTCdlbXBsb2kgZXN0IGR1ciBldCBpbCBmYWl0IHVuZSBwYXVzZSBlbiBzZSBkZW1hbmRhbnQgcydpbCB2YSBsYW5jZXIgdW4gcGV0aXQgY29tbWVyY2UgZGUgdC1zaGlydHMgc8OpcmlncmFwaGnDqXMuCgoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tMS5qcGciIGFsdD0iU3VyIGxhIHJvdXRlIGVudHJlIFBhY2h1Y2EgZXQgQ0RNWCI+PGZpZ2NhcHRpb24+U3VyIGxhIHJvdXRlIGVudHJlIFBhY2h1Y2EgZXQgQ0RNWDwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KCjxmaWd1cmU+PGltZyBzcmM9InBob3RvLTIuanBnIiBhbHQ9IlZhZ2FuZG8gZW4gbGEgY2FsbGUsIGF2ZWMgQmVydGEgZXQgRXJpYyI+PGZpZ2NhcHRpb24+VmFnYW5kbyBlbiBsYSBjYWxsZSwgYXZlYyBCZXJ0YSBldCBFcmljPC9maWdjYXB0aW9uPjwvZmlndXJlPgoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tMy5qcGciIGFsdD0iTGV2ZXIgZGUgc29sZWlsIGRlcHVpcyBsJ2FwcGFydGVtZW50IGRlIEJlcnRhIGV0IHZ1ZSBzdXIgbGUgUG9wb2NhdMOpcGV0bCBldCBsJ0l6dGFjY8OtaHVhdGwiPjxmaWdjYXB0aW9uPkxldmVyIGRlIHNvbGVpbCBkZXB1aXMgbCdhcHBhcnRlbWVudCBkZSBCZXJ0YSBldCB2dWUgc3VyIGxlIFBvcG9jYXTDqXBldGwgZXQgbCdJenRhY2PDrWh1YXRsPC9maWdjYXB0aW9uPjwvZmlndXJlPgoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tNC5qcGciIGFsdD0iTGUgUG9wb2NhdMOpcGV0bCI+PGZpZ2NhcHRpb24+TGUgUG9wb2NhdMOpcGV0bDwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KCjxmaWd1cmU+PGltZyBzcmM9InBob3RvLTUuanBnIiBhbHQ9IlN0YXRpb24gZGUgbcOpdHJvIFrDs2NhbG8gZXQgbXVycyB2w6lnw6l0YXV4Ij48ZmlnY2FwdGlvbj5TdGF0aW9uIGRlIG3DqXRybyBaw7NjYWxvIGV0IG11cnMgdsOpZ8OpdGF1eDwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KVmlzaXRlIGR1IG11c8OpZSBkJ2FydCBtb2Rlcm5lIDoKT24gYXVyYSBsYSBjaGFuY2UgZGUgdm9pciBkaWZmw6lyZW50ZXMgxZN1dnJlcyBpbXBvcnRhbnRlcyBjb21tZSBsZXMgMiBGcmlkYXMsIHRyw6hzIGNvbm51ZXMsIG91IGxhIGdhbGVyaWUgZGUgUmVtZWRpb3MgVmFybywgU2lxdWVpcm9zLCBPcm96Y28gb3UgRGllZ28gUml2ZXJhIGVudHJlIGF1dHJlcy4gTGUgbXVzw6llIGVuIGx1aS1tw6ptZSBlc3QgZGUgZm9ybWUgb3JnYW5pcXVlIGV0IGludMOpZ3LDqSDDoCBsYSBuYXR1cmUgZW52aXJvbm5hbnRlIGR1IHBhcmMgZGUgQ2hhcHVsdGVwZWMuCgoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tNi5qcGciIGFsdD0iU2lxdWVpcm9zIj48ZmlnY2FwdGlvbj5TaXF1ZWlyb3M8L2ZpZ2NhcHRpb24+PC9maWd1cmU+CgohW10ocGhvdG8tNy5qcGcpCgo8ZmlndXJlPjxpbWcgc3JjPSJwaG90by04LmpwZyIgYWx0PSJMZXMgMiBGcmlkYXMiPjxmaWdjYXB0aW9uPkxlcyAyIEZyaWRhczwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KVmlzaXRlIGR1IG11c8OpZSBkJ2FydCBwb3B1bGFpcmUgZHUgY2VudHJlIGhpc3RvcmlxdWUgOgpVbiBtdXPDqWUgdHLDqHMgY29tcGxldCBvw7kgZGUgbm9tYnJldXNlcyDFk3V2cmVzIGFjdHVlbGxlcyBkZSBsJ2FydCBtZXhpY2FpbiB0cmFkaXRpb25uZWwgZXQgYXJ0aXNhbmFsIHNvbnQgcmVwcsOpc2VudMOpZXMgYXZlYyBwbGVpbiBkZSB2YXJpYXRpb25zIGV0IGQnxZN1dnJlcyBhc3NleiBzaW5ndWxpw6hyZXMgOiDDoXJib2xlcyBkZSB2aWRhLCBhbGVicmlqZXMsIGh1aXBpbGVzIGV0IGF1dHJlcyB0ZXh0aWxlcyB0cmFkaXRpb25uZWxzLi4uCgoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tOS5qcGciIGFsdD0iTWFnbmlmaXF1ZSAnYm9jaG8nIG91IGNvY2NpbmVsbGUgZW4gcGVybGVzIMOgIGxhIGZhw6dvbiBkZXMgSHVpY2hvbGVzIj48ZmlnY2FwdGlvbj5NYWduaWZpcXVlICdib2Nobycgb3UgY29jY2luZWxsZSBlbiBwZXJsZXMgw6AgbGEgZmHDp29uIGRlcyBIdWljaG9sZXM8L2ZpZ2NhcHRpb24+PC9maWd1cmU+Cgo8ZmlndXJlPjxpbWcgc3JjPSJwaG90by0xMC5qcGciIGFsdD0iTGUgYm9jaG8iPjxmaWdjYXB0aW9uPkxlIGJvY2hvPC9maWdjYXB0aW9uPjwvZmlndXJlPgoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tMTEuanBnIiBhbHQ9IkFyYm9sIGRlIHZpZGEiPjxmaWdjYXB0aW9uPkFyYm9sIGRlIHZpZGE8L2ZpZ2NhcHRpb24+PC9maWd1cmU+Cgo8ZmlndXJlPjxpbWcgc3JjPSJwaG90by0xMi5qcGciIGFsdD0iVGFibGVhdSBIdWljaG9sIj48ZmlnY2FwdGlvbj5UYWJsZWF1IEh1aWNob2w8L2ZpZ2NhcHRpb24+PC9maWd1cmU+Cgo8ZmlndXJlPjxpbWcgc3JjPSJwaG90by0xMy5qcGciIGFsdD0iU2N1bHB0dXJlIGVuIGJvaXMiPjxmaWdjYXB0aW9uPlNjdWxwdHVyZSBlbiBib2lzPC9maWdjYXB0aW9uPjwvZmlndXJlPgoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tMTQuanBnIiBhbHQ9Ik5vcGFsZXMiPjxmaWdjYXB0aW9uPk5vcGFsZXM8L2ZpZ2NhcHRpb24+PC9maWd1cmU+CkxhIHRhcXVlcmlhIDoKSW1wb3NzaWJsZSBkZSBwYXNzZXIgw6AgY8O0dMOpIGRlcyBjbGFzc2lxdWVzIHRhY29zIGFsIHBhc3RvciBvdSBkJ2FycmFjaGVyYSByZW1wbGlzIGRlIGNvcmlhbmRyZSwgb2lnbm9ucyBldCBzYXVjZXMgcGltZW50w6llcy4KCgohW10ocGhvdG8tMTUuanBnKQpMZXMgcnVlcyBkZSBDb3lvYWPDoW4gOgpDJ2VzdCB0b3Vqb3VycyB1biBwbGFpc2lyIGRlIG1hcmNoZXIgZGFucyBsZXMgcnVlcyBjb2xvcsOpZXMsIGF2ZWMgdW4gY2xpbWF0IGVuc29sZWlsbMOpLCB1bmUgdGVtcMOpcmF0dXJlIHBhcmZhaXRlICgyNSBkZWdyw6lzKS4gClVuZSBwZWludHVyZSBtdXJhbGUgbm91cyByYXBwZWxsZSBkZSBncmFuZGVzIHbDqXJpdMOpcyBkZSBub3RyZSBtb25kZSBtb2Rlcm5lIGV0IGxlIGNhbmNlciBkZSBsYSByaWNoZXNzZSBldCBkZSBsJ2F2YXJpY2UuCgoKIVtdKHBob3RvLTIwLmpwZykKCiFbXShwaG90by0xNi5qcGcpCgohW10ocGhvdG8tMTcuanBnKQoKIVtdKHBob3RvLTE4LmpwZykKCiFbXShwaG90by0xOS5qcGcpCgohW10ocGhvdG8tMjEuanBnKQoKIVtdKHBob3RvLTIyLmpwZykKCiFbXShwaG90by0yMy5qcGcpCgohW10ocGhvdG8tMjQuanBnKQpMZSByZXN0YXVyYW50IEVjb3NlbnRsaSA6CkRhbmllbCwgYW50aHJvcG9sb2d1ZSByZWNvbnZlcnRpLCBzJ2VzdCBtaXMgw6AgbWV0dHJlIGVuIGF2YW50IGxlIG1hw69zIGRhbnMgdW5lIGRlcyBydWVzIGRlIENveW9hY8Ohbi4gTGEgbm91cnJpdHVyZSB5IGVzdCBleGNlbGxlbnRlLCBsZXMgdG9ydGlsbGFzIGRlIG1hw69zIGNyaW9sbG8gKHBheXNhbnMpIHBhcmZhaXRlbWVudCBjdWlzaW7DqWVzIGV0IGxlIGNhZsOpIGTDqWxpY2lldXguIExhIG5vdXJyaXR1cmUgdHJhZGl0aW9ubmVsbGUgZXN0IG1pc2UgZW4gYXZhbnQgYXZlYyBkZXMgcXVhbGl0w6lzIGRlIGNoZWYuIEV4Y2VsbGVudCBlbmRyb2l0IHF1aSBub3VzIGNoYW5nZSBkZXMgcHVlc3RvcyBkZSB0YWNvcyBkZSBydWUsIGTDqWxpY2lldXggw6lnYWxlbWVudCBtYWlzIHNvdXZlbnQgdHJvcCBncmFzLgoKRWNvc2VudGxpCkNhbGxlIFByZXNpZGVudGUgVmVudXN0aWFubyBDYXJyYW56YSAxMzgsIENveW9hY8OhbiwgTWV4aWNvIENpdHkKCgohW10ocGhvdG8tMjUuanBnKQoKIVtdKHBob3RvLTI2LmpwZykKQm91dGlxdWUgZGUgZ3JvdXBlcyBkJ2FydGlzYW5zIGRlIENoaWFwYXMgKFlvbG90bCkgZXQgVGFiYXNjbyA6ClVuZSBleGNlbGxlbnRlIHJlbmNvbnRyZSBhdmVjIGxlcyAyIGZpbGxlcyBxdWkgdGllbm5lbnQgY2UgbWFnYXNpbi4gCllvbG90bCBwcm9wb3NlIGxlcyBwcm9kdWl0cyBkJ3VuIGdyb3VwZSBkJ3VuZSBjaW5xdWFudGFpbmUgZGUgZmVtbWVzIHF1aSB0aXNzZW50IGV0IGJyb2RlbnQgZGUgbWFnbmlmaXF1ZXMgdsOqdGVtZW50cy4gQ2hvdWV0dGUgZGUgdm9pciBjZSB0eXBlIGQnaW5pdGlhdGl2ZSB2aXZyZSBlbiBwbGVpbiBjZW50cmUgZGUgbGEgZ3JhbmRlIGNhcGl0YWxlLgoKQWxhbWVkYSwgQ2FsbGUgRHIgTW9yYSA5LCBDb2xvbmlhIENlbnRybywgQ3VhdWh0w6ltb2MsIENpdWRhZCBkZSBNZXhpY28KCkJpYmxpb3Row6hxdWUgVmFzY29uY2Vsb3MgOgpJbXByZXNzaW9ubmFudGUgYmlibGlvdGjDqHF1ZSBWYXNjb25jZWxvcywgcHJvY2hlIGR1IG1hcmNow6kgZWwgQ2hvcG8gZXQgZGUgbGEgcGxhY2UgZGUgbGFzIDMgQ3VsdHVyYXMuIENldCDDqWRpZmljZSBtYWduaWZpcXVlIHJlZ3JvdXBlIGp1c3F1J8OgIDEsNSBtaWxsaW9ucyBkZSBsaXZyZXMgZXQgZXN0IGVudG91csOpIGQndW4gamFyZGluIGJvdGFuaXF1ZS4gRWxsZSBlc3QgbCfFk3V2cmUgZGUgbCdhcmNoaXRlY3RlIEFsYmVydG8gS2FsYWNoIGV0IGZ1dCBpbmF1Z3Vyw6llIGVuIDIwMDYuCkwnaG9tbWFnZSBlc3QgcmVuZHUgw6AgVmFzY29uY2Vsb3MsIGhvbW1lIHBvbGl0aXF1ZSwgw6lkdWNhdGV1ciBldCBwaGlsb3NvcGhlIGFjdGlmIGRhbnMgbGEgcsOpdm9sdXRpb24gbWV4aWNhaW5lIGV0IGxhIGx1dHRlIGNvbnRyZSBsYSBkaWN0YXR1cmUgZGUgUG9yZmlyaW8gRMOtYXouCkxhIHJlcHLDqXNlbnRhdGlvbiBwYXIgT3JvemNvIGQndW4gc3F1ZWxldHRlIGRlIGJhbGVpbmUgcHJlbmQgc2EgcGxhY2UgZGFucyBsYSBuZWYgZHUgbWlsaWV1LgpMJ2VzcGFjZSBwZXV0IGFjY3VlaWxsaXIgNTAwMCBwZXJzb25uZXMgZXQgZXN0IHBlbnPDqSBjb21tZSB1biB2w6lyaXRhYmxlIGxpZXUgZGUgdmllLgoKCiFbXShwaG90by0yNy5qcGcpCgohW10ocGhvdG8tMjguanBnKQoKIVtdKHBob3RvLTI5LmpwZykKCiFbXShwaG90by0zMC5qcGcpCgohW10ocGhvdG8tMzEuanBnKQoKPGZpZ3VyZT48aW1nIHNyYz0icGhvdG8tMzIuanBnIiBhbHQ9IlZ1ZSBkZXB1aXMgbGEgQmlibGlvdGjDqHF1ZSBzdXIgbGEgcnVlIj48ZmlnY2FwdGlvbj5WdWUgZGVwdWlzIGxhIEJpYmxpb3Row6hxdWUgc3VyIGxhIHJ1ZTwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KRXQgcG91ciBmaW5pciwgdW5lIHZ1ZSBzdXIgbGUgWsOzY2FsbywgaW1tZW5zZSBwbGFjZSBjZW50cmFsZSBkZSBsYSB2aWxsZSBkZSBNZXhpY28KCgohW10ocGhvdG8tMzMuanBnKQoKIVtdKHBob3RvLTM0LmpwZykK
+---
+title: "Ciudad de Mexico, segunda ronda"
+date: 2026-12-17
+voyages:
+  - "Mexique 2026"
+lieux:
+  - "Ciudad de Mexico"
+---
+
+De retour de Mineral del Chico chez la tía Berta mercredi, nous avons profité d'un agréable après-midi ensoleillé pour visiter avec le cousin Eric. Je l'ai connu il y a 17 ans il avait 5 ans... ça ne rajeunit pas. Maintenant il nous guide et prend soin de nous.
+Il a rapidement laissé les études pour être opérateur de téléphériques pour une entreprise américaine. L'emploi est dur et il fait une pause en se demandant s'il va lancer un petit commerce de t-shirts sérigraphiés.
+
+
+<figure><img src="photo-1.jpg" alt="Sur la route entre Pachuca et CDMX"><figcaption>Sur la route entre Pachuca et CDMX</figcaption></figure>
+
+<figure><img src="photo-2.jpg" alt="Vagando en la calle, avec Berta et Eric"><figcaption>Vagando en la calle, avec Berta et Eric</figcaption></figure>
+
+<figure><img src="photo-3.jpg" alt="Lever de soleil depuis l'appartement de Berta et vue sur le Popocatépetl et l'Iztaccíhuatl"><figcaption>Lever de soleil depuis l'appartement de Berta et vue sur le Popocatépetl et l'Iztaccíhuatl</figcaption></figure>
+
+<figure><img src="photo-4.jpg" alt="Le Popocatépetl"><figcaption>Le Popocatépetl</figcaption></figure>
+
+<figure><img src="photo-5.jpg" alt="Station de métro Zócalo et murs végétaux"><figcaption>Station de métro Zócalo et murs végétaux</figcaption></figure>
+Visite du musée d'art moderne :
+On aura la chance de voir différentes œuvres importantes comme les 2 Fridas, très connues, ou la galerie de Remedios Varo, Siqueiros, Orozco ou Diego Rivera entre autres. Le musée en lui-même est de forme organique et intégré à la nature environnante du parc de Chapultepec.
+
+
+<figure><img src="photo-6.jpg" alt="Siqueiros"><figcaption>Siqueiros</figcaption></figure>
+
+![](photo-7.jpg)
+
+<figure><img src="photo-8.jpg" alt="Les 2 Fridas"><figcaption>Les 2 Fridas</figcaption></figure>
+Visite du musée d'art populaire du centre historique :
+Un musée très complet où de nombreuses œuvres actuelles de l'art mexicain traditionnel et artisanal sont représentées avec plein de variations et d'œuvres assez singulières : árboles de vida, alebrijes, huipiles et autres textiles traditionnels...
+
+
+<figure><img src="photo-9.jpg" alt="Magnifique 'bocho' ou coccinelle en perles à la façon des Huicholes"><figcaption>Magnifique 'bocho' ou coccinelle en perles à la façon des Huicholes</figcaption></figure>
+
+<figure><img src="photo-10.jpg" alt="Le bocho"><figcaption>Le bocho</figcaption></figure>
+
+<figure><img src="photo-11.jpg" alt="Arbol de vida"><figcaption>Arbol de vida</figcaption></figure>
+
+<figure><img src="photo-12.jpg" alt="Tableau Huichol"><figcaption>Tableau Huichol</figcaption></figure>
+
+<figure><img src="photo-13.jpg" alt="Sculpture en bois"><figcaption>Sculpture en bois</figcaption></figure>
+
+<figure><img src="photo-14.jpg" alt="Nopales"><figcaption>Nopales</figcaption></figure>
+La taqueria :
+Impossible de passer à côté des classiques tacos al pastor ou d'arrachera remplis de coriandre, oignons et sauces pimentées.
+
+
+![](photo-15.jpg)
+Les rues de Coyoacán :
+C'est toujours un plaisir de marcher dans les rues colorées, avec un climat ensoleillé, une température parfaite (25 degrés). 
+Une peinture murale nous rappelle de grandes vérités de notre monde moderne et le cancer de la richesse et de l'avarice.
+
+
+![](photo-20.jpg)
+
+![](photo-16.jpg)
+
+![](photo-17.jpg)
+
+![](photo-18.jpg)
+
+![](photo-19.jpg)
+
+![](photo-21.jpg)
+
+![](photo-22.jpg)
+
+![](photo-23.jpg)
+
+![](photo-24.jpg)
+Le restaurant Ecosentli :
+Daniel, anthropologue reconverti, s'est mis à mettre en avant le maïs dans une des rues de Coyoacán. La nourriture y est excellente, les tortillas de maïs criollo (paysans) parfaitement cuisinées et le café délicieux. La nourriture traditionnelle est mise en avant avec des qualités de chef. Excellent endroit qui nous change des puestos de tacos de rue, délicieux également mais souvent trop gras.
+
+Ecosentli
+Calle Presidente Venustiano Carranza 138, Coyoacán, Mexico City
+
+
+![](photo-25.jpg)
+
+![](photo-26.jpg)
+Boutique de groupes d'artisans de Chiapas (Yolotl) et Tabasco :
+Une excellente rencontre avec les 2 filles qui tiennent ce magasin. 
+Yolotl propose les produits d'un groupe d'une cinquantaine de femmes qui tissent et brodent de magnifiques vêtements. Chouette de voir ce type d'initiative vivre en plein centre de la grande capitale.
+
+Alameda, Calle Dr Mora 9, Colonia Centro, Cuauhtémoc, Ciudad de Mexico
+
+Bibliothèque Vasconcelos :
+Impressionnante bibliothèque Vasconcelos, proche du marché el Chopo et de la place de las 3 Culturas. Cet édifice magnifique regroupe jusqu'à 1,5 millions de livres et est entouré d'un jardin botanique. Elle est l'œuvre de l'architecte Alberto Kalach et fut inaugurée en 2006.
+L'hommage est rendu à Vasconcelos, homme politique, éducateur et philosophe actif dans la révolution mexicaine et la lutte contre la dictature de Porfirio Díaz.
+La représentation par Orozco d'un squelette de baleine prend sa place dans la nef du milieu.
+L'espace peut accueillir 5000 personnes et est pensé comme un véritable lieu de vie.
+
+
+![](photo-27.jpg)
+
+![](photo-28.jpg)
+
+![](photo-29.jpg)
+
+![](photo-30.jpg)
+
+![](photo-31.jpg)
+
+<figure><img src="photo-32.jpg" alt="Vue depuis la Bibliothèque sur la rue"><figcaption>Vue depuis la Bibliothèque sur la rue</figcaption></figure>
+Et pour finir, une vue sur le Zócalo, immense place centrale de la ville de Mexico
+
+
+![](photo-33.jpg)
+
+![](photo-34.jpg)
