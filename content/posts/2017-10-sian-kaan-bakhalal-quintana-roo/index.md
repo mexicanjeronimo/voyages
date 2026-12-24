@@ -1,1 +1,109 @@
-LS0tCnRpdGxlOiAiU2lhbiBLYSdhbiBCYWtoYWxhbCAtIFF1aW50YW5hIFJvbyIKZGF0ZTogMjAxNy0xMC0xNAp2b3lhZ2VzOgogIC0gTWV4aXF1ZSAyMDE3CmxpZXV4OgogIC0gU2lhbiBLYSdhbgogIC0gQmFjYWxhcgotLS0KCgpFbiBNYXlhLCBTaWFuIEthJ2FuIHZldXQgZGlyZSBuw6kgZHUgY2llbCBldCBCYWtoYWxhbCwgZW50b3Vyw6kgZGUgcm9zZWF1eC4gTGVzIEl0emFlcyBtYXlhcyBvbnQgaGFiaXTDqSBjZXR0ZSBsb2NhbGl0w6kgZW50cmUgNDE1IGV0IDQ5NSBhcHLDqHMgSkMuIENlIG4nZXN0IHF1J2VuIDE0NjEgcXVlIGRpZmbDqXJlbnRzIENhY2lxdWVzIG1heWFzIGZyYWdtZW50w6lzIHNlIHNvbnQgw6l0YWJsaXMgw6AgQmFraGFsYWwgOiBsZXPCoDxhIHRpdGxlPSJFa2FiIiBocmVmPSJodHRwczovL2VzLndpa2lwZWRpYS5vcmcvd2lraS9Fa2FiIj5Fa2FiPC9hPiwgPGEgY2xhc3M9Im13LXJlZGlyZWN0IiB0aXRsZT0iVGF6ZXMiIGhyZWY9Imh0dHBzOi8vZXMud2lraXBlZGlhLm9yZy93aWtpL1RhemVzIj5UYXplczwvYT4sIDxhIHRpdGxlPSJVYXltaWwiIGhyZWY9Imh0dHBzOi8vZXMud2lraXBlZGlhLm9yZy93aWtpL1VheW1pbCI+VWF5bWlsPC9hPiB5IHBhcnRpZWxsZW1lbnQgbGVzIDxhIHRpdGxlPSJDaGFjdGVtYWwiIGhyZWY9Imh0dHBzOi8vZXMud2lraXBlZGlhLm9yZy93aWtpL0NoYWN0ZW1hbCI+Q2hhY3RlbWFsPC9hPiwgPGEgdGl0bGU9IkNvY2h1YWgiIGhyZWY9Imh0dHBzOi8vZXMud2lraXBlZGlhLm9yZy93aWtpL0NvY2h1YWgiPkNvY2h1YWg8L2E+LCA8YSBjbGFzcz0ibXctcmVkaXJlY3QiIHRpdGxlPSJDdXB1bCIgaHJlZj0iaHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvQ3VwdWwiPkN1cHVsPC9hPiBldCA8YSB0aXRsZT0iQ2hpa2luY2hlbCIgaHJlZj0iaHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvQ2hpa2luY2hlbCI+Q2hpa2luY2hlbDwvYT4uIExlcyBFc3BhZ25vbHMgb250IHByb2ZpdMOpIGRlIGNldHRlIGZyYWdtZW50YXRpb24gcG91ciBjb25xdcOpcmlyIGxhIHLDqWdpb24gZXQgbGEgYmFwdGlzw6hyZW50IFNhbGFtYW5jYSBkZSBCYWNhbGFyIGVuIDE1NDUsIGF1am91cmQnaHVpIGNvbm51ZSBzb3VzIGxlIG5vbSBkZSBCYWNhbGFyLgoK8J+TjSA8YSBocmVmPSJodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1CYWNhbGFyJTJDJTIwUXVpbnRhbmElMjBSb28lMkMlMjBNZXhpcXVlIiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciI+R29vZ2xlIE1hcHM8L2E+CgpMZXMgbWF5YXMgcsOpc2lzdGVyb250IGxvbmd0ZW1wcyBlbiBzZSByw6lmdWdpYW50IGRhbnMgbGEganVuZ2xlIGV0IGNyw6llcm9udCBDaGFuIFNhbnRhIENydXosIGF1am91cmQnaHVpIGNvbm51ZSBzb3VzIGxlIG5vbSBkZSBGZWxpcGUgQ2FycmlsbG8gUHVlcnRvIGR1cmFudCBsYSBndWVycmUgZGVzIGNhc3Rlcy4KCkJha2hhbGFsIGRvbm5lIHN1ciB1bmUgbGFndW5lIHF1aSBlc3QgY29tcG9zw6llIGQndW5lIGRpemFpbmUgZGUgY2Vub3RlcyBxdWkgbCdhbGltZW50ZW50IGVuIGVhdSBldCBxdWkgc29udCDDoCBsJ29yaWdpbmUgZGUgc2EgZm9ybWF0aW9uLiBFbGxlIG1lc3VyZSA3NSBrbSBkZSBsb25nIGV0IHNhIHBhcnRpY3VsYXJpdMOpIGVzdCBkJ2F2b2lyIHVuIGZvbmQgY2FsY2FpcmUgYmxhbmMgcXVpIGV4YWNlcmJlIGxhIGNvdWxldXIgZXQgbGVzIG51YW5jZXMgZGUgYmxldS4gT24gZGl0IHF1J2VsbGUgY29tcG9ydGUgNyBjb3VsZXVycyBhbGxhbnQgZHUgbm9pciBhdSBibGFuYyBhdmVjIGJpZW4gc8O7ciB1bmUgcGFsZXR0ZSBkZSBibGV1cyBpbXByZXNzaW9ubmFudGUuIE9uIHRyb3V2ZSB0b3V0IHVuIHRhcyBkJ29pc2VhdXggbm90YW1tZW50IG1pZ3JhdGV1cnMsIHF1ZWxxdWVzIGNhw69tYW5zLCBkZXMgbGFtYW50aW5zIGV0IGRlcyA8YSBocmVmPSJodHRwczovL2ZyLndpa2lwZWRpYS5vcmcvd2lraS9TdHJvbWF0b2xpdGhlIj5zdHJvbWF0b2xpdGhlcyA8L2E+KHVuIGRlcyByYXJlcyBlbmRyb2l0cyBkdSBtb25kZSBvw7kgbCdvbiB0cm91dmUgY2VzIG9yZ2FuaXNtZXMgdW5pY2VsbHVsYWlyZXMgdmlldXggZGUgMyw1IG1pbGxpYXJkcyBkJ2FubsOpZXMpLgoKTGEgbGFndW5lIMOpdmFjdWUgc29uIHRyb3AgcGxlaW4gZCdlYXUgdmVycyBsYSBtZXIuIENldCBhY2PDqHMgc2VyYSB1dGlsaXPDqSBwYXIgZGVzIHBpcmF0ZXMgYW5nbGFpcywgZnJhbsOnYWlzIGV0IGhvbGxhbmRhaXMgYXUgMTjDqG1lIHNpw6hjbGUsIGF0dGlyw6lzIHBhciBsZSBjb21tZXJjZSBkdSAiUGFsbyBkZSB0aW50ZSIgKGFyYnJlIHV0aWxpc8OpIHBvdXIgdGVpbmRyZSBlbiByb3VnZSBsZXMgdsOqdGVtZW50cyAtIGNlIG3Dqm1lIHByb2R1aXQgcHJpc8OpIGVuIEFuZ2xldGVycmUgc2VyYSBkJ2FpbGxldXJzIMOgIGwnb3JpZ2luZSBkZSBsYSB2aWxsZSBkZSBSaW8gSG9uZG8gZXQgZHUgQmVsaXplKS4gTGUgZm9ydCBkZSBTYW4gRmVsaXBlIEJhY2FsYXIgc2VyYSBjb25zdHJ1aXQgcG91ciBjb250cmVyIGQnYXV0cmVzIGludmFzaW9ucyBlbiAxNzI5LgoKUXVlbHF1ZXMgcGhvdG9zIDoKCkNlbm90ZSBhenVsLCBkJ3VuZSBwcm9mb25kZXVyIGRlIDkwIG3DqHRyZXMKCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIyOSIgc3JjPSJyaW1nMzExOF9yZWRpbWVuc2lvbm5lci5qcGciIGFsdD0iUklNRzMxMThfcmVkaW1lbnNpb25uZXIuanBnIiB3aWR0aD0iMTg2NyIgaGVpZ2h0PSIxNDAwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjI4IiBzcmM9InJpbWczMTE5X3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJSSU1HMzExOV9yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIxODY3IiBoZWlnaHQ9IjE0MDAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMzAiIHNyYz0icmltZzMxMTFfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IlJJTUczMTExX3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjE4NjciIGhlaWdodD0iMTQwMCIgLz4KCk5lIHZvdXMgbW9xdWV6IHBhcyBkdSBicm9uemFnZSwgaidhaSBmYWl0IHVuIHBldSBkZSB2w6lsbyBhdmFudCBkZSB2ZW5pciBhdSBNZXhpcXVlIHBvdXIgY2V1eCBxdWkgb250IHN1aXZpIDotKQoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjMxIiBzcmM9InJpbWczMTA1X3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJSSU1HMzEwNV9yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIxODY3IiBoZWlnaHQ9IjE0MDAiIC8+CgombmJzcDsKCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIzMiIgc3JjPSJyaW1nMzA4OV9yZWRpbWVuc2lvbm5lci5qcGciIGFsdD0iUklNRzMwODlfcmVkaW1lbnNpb25uZXIuanBnIiB3aWR0aD0iMTg2NyIgaGVpZ2h0PSIxNDAwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjMzIiBzcmM9InJpbWczMDkwX3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJSSU1HMzA5MF9yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIxODY3IiBoZWlnaHQ9IjE0MDAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMzQiIHNyYz0icmltZzMwOThfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IlJJTUczMDk4X3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjE4NjciIGhlaWdodD0iMTQwMCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIzNSIgc3JjPSJpbWdfMjAxNzEwMTJfMTc1NTQxNjgyLmpwZyIgYWx0PSJJTUdfMjAxNzEwMTJfMTc1NTQxNjgyLmpwZyIgd2lkdGg9IjQxNjAiIGhlaWdodD0iMzEyMCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTA0NSIgc3JjPSJpbWdfMjAxNzEwMTJfMTc0NDU5OTgwLmpwZyIgYWx0PSJJTUdfMjAxNzEwMTJfMTc0NDU5OTgwLmpwZyIgd2lkdGg9IjI1OTQiIGhlaWdodD0iMzQ1OCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTA0NCIgc3JjPSJpbWdfMjAxNzEwMTJfMTc0MzEzOTQzX2hkci5qcGciIGFsdD0iSU1HXzIwMTcxMDEyXzE3NDMxMzk0M19IRFIuanBnIiB3aWR0aD0iNDA5NyIgaGVpZ2h0PSIzMDczIiAvPgoKVmlsbGUgZGUgQmFjYWxhcgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMDQ4IiBzcmM9ImltZ18yMDE3MTAxM18xNzMxMDU0MzkuanBnIiBhbHQ9IklNR18yMDE3MTAxM18xNzMxMDU0MzkuanBnIiB3aWR0aD0iNDE2MCIgaGVpZ2h0PSIzMTIwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMDQ5IiBzcmM9ImltZ18yMDE3MTAxM18xMjIzNTEzNzZfaGRyLmpwZyIgYWx0PSJJTUdfMjAxNzEwMTNfMTIyMzUxMzc2X0hEUi5qcGciIHdpZHRoPSI0MTYwIiBoZWlnaHQ9IjMxMjAiIC8+CgpMJ2FtaSBkJ0l0emF5YW5hCgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMjAiIHNyYz0iaW1ncDkwNzZfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IklNR1A5MDc2X3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjIwMDAiIGhlaWdodD0iMTMyNSIgLz4KCkxlcyBjYW1vdGVzIChwYXRhdGVzIGRvdWNlcyBzdWNyw6llcyBhdmVjIGRlIGxhIGNyw6htZSBmcmHDrmNoZSBtbW0pCgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMjEiIHNyYz0iaW1ncDkwNzBfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IklNR1A5MDcwX3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjkyNyIgaGVpZ2h0PSIxNDAwIiAvPgoKJm5ic3A7CgpMYWd1bmEgZGUgQmFjYWxhcgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMDUxIiBzcmM9ImltZ18yMDE3MTAxM18xMDIxMDQwNDBfaGRyLmpwZyIgYWx0PSJJTUdfMjAxNzEwMTNfMTAyMTA0MDQwX0hEUi5qcGciIHdpZHRoPSIyNTYwIiBoZWlnaHQ9IjE5MjAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEwNTIiIHNyYz0iaW1nXzIwMTcxMDEzXzEwMjAyOTcwNi5qcGciIGFsdD0iSU1HXzIwMTcxMDEzXzEwMjAyOTcwNi5qcGciIHdpZHRoPSIxOTIzIiBoZWlnaHQ9IjU5MSIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIwNCIgc3JjPSJyaW1nMzI1NV9yZWRpbWVuc2lvbm5lci5qcGciIGFsdD0iUklNRzMyNTVfcmVkaW1lbnNpb25uZXIuanBnIiB3aWR0aD0iMTg2NyIgaGVpZ2h0PSIxNDAwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjA1IiBzcmM9InJpbWczMjQ3X3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJSSU1HMzI0N19yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIxMDUwIiBoZWlnaHQ9IjE0MDAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMDYiIHNyYz0icmltZzMyNDNfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IlJJTUczMjQzX3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjE4NjciIGhlaWdodD0iMTQwMCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIwNyIgc3JjPSJyaW1nMzIyNl9yZWRpbWVuc2lvbm5lci5qcGciIGFsdD0iUklNRzMyMjZfcmVkaW1lbnNpb25uZXIuanBnIiB3aWR0aD0iMTg2NyIgaGVpZ2h0PSIxNDAwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjA4IiBzcmM9InJpbWczMjIzX3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJSSU1HMzIyM19yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIxODY3IiBoZWlnaHQ9IjE0MDAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMDkiIHNyYz0icmltZzMyMTlfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IlJJTUczMjE5X3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjE4NjciIGhlaWdodD0iMTQwMCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIxMCIgc3JjPSJyaW1nMzIxOF9yZWRpbWVuc2lvbm5lci5qcGciIGFsdD0iUklNRzMyMThfcmVkaW1lbnNpb25uZXIuanBnIiB3aWR0aD0iMTg2NyIgaGVpZ2h0PSIxNDAwIiAvPgoKTGVzIHN0cm9tYXRvbGl0ZXMKCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIxMSIgc3JjPSJyaW1nMzE3NF9yZWRpbWVuc2lvbm5lci5qcGciIGFsdD0iUklNRzMxNzRfcmVkaW1lbnNpb25uZXIuanBnIiB3aWR0aD0iMTg2NyIgaGVpZ2h0PSIxNDAwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjEyIiBzcmM9InJpbWczMTY1X3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJSSU1HMzE2NV9yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIxODY3IiBoZWlnaHQ9IjE0MDAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMTMiIHNyYz0iaW1ncDkwODdfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IklNR1A5MDg3X3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjIwMDAiIGhlaWdodD0iMTMyNSIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTIxNSIgc3JjPSJyaW1nMzE1MV9yZWRpbWVuc2lvbm5lci5qcGciIGFsdD0iUklNRzMxNTFfcmVkaW1lbnNpb25uZXIuanBnIiB3aWR0aD0iMTg2NyIgaGVpZ2h0PSIxNDAwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjE2IiBzcmM9InJpbWczMTQ2X3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJSSU1HMzE0Nl9yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIxODY3IiBoZWlnaHQ9IjE0MDAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMTciIHNyYz0icmltZzMxNDFfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IlJJTUczMTQxX3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjE4NjciIGhlaWdodD0iMTQwMCIgLz48aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMjIiIHNyYz0iaW1ncDkwNzNfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IklNR1A5MDczX3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjkyNyIgaGVpZ2h0PSIxNDAwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjI1IiBzcmM9ImltZ18yMDE3MTAxM18xMDI0MTQ1MjEuanBnIiBhbHQ9IklNR18yMDE3MTAxM18xMDI0MTQ1MjEuanBnIiB3aWR0aD0iNDE2MCIgaGVpZ2h0PSIzMTIwIiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xMjI2IiBzcmM9ImltZ3A5MDQyX3JlZGltZW5zaW9ubmVyLmpwZyIgYWx0PSJJTUdQOTA0Ml9yZWRpbWVuc2lvbm5lci5qcGciIHdpZHRoPSIyMDAwIiBoZWlnaHQ9IjEzMjUiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTEyMjciIHNyYz0iaW1ncDkwMzNfcmVkaW1lbnNpb25uZXIuanBnIiBhbHQ9IklNR1A5MDMzX3JlZGltZW5zaW9ubmVyLmpwZyIgd2lkdGg9IjIwMDAiIGhlaWdodD0iMTMyNSIgLz4KCiZuYnNwOwoKJm5ic3A7Cgo=
+---
+title: "Sian Ka'an Bakhalal - Quintana Roo"
+date: 2017-10-14
+voyages:
+  - Mexique 2017
+lieux:
+  - Sian Ka'an
+  - Bacalar
+---
+
+
+En Maya, Sian Ka'an veut dire né du ciel et Bakhalal, entouré de roseaux. Les Itzaes mayas ont habité cette localité entre 415 et 495 après JC. Ce n'est qu'en 1461 que différents Caciques mayas fragmentés se sont établis à Bakhalal : les <a title="Ekab" href="https://es.wikipedia.org/wiki/Ekab">Ekab</a>, <a class="mw-redirect" title="Tazes" href="https://es.wikipedia.org/wiki/Tazes">Tazes</a>, <a title="Uaymil" href="https://es.wikipedia.org/wiki/Uaymil">Uaymil</a> y partiellement les <a title="Chactemal" href="https://es.wikipedia.org/wiki/Chactemal">Chactemal</a>, <a title="Cochuah" href="https://es.wikipedia.org/wiki/Cochuah">Cochuah</a>, <a class="mw-redirect" title="Cupul" href="https://es.wikipedia.org/wiki/Cupul">Cupul</a> et <a title="Chikinchel" href="https://es.wikipedia.org/wiki/Chikinchel">Chikinchel</a>. Les Espagnols ont profité de cette fragmentation pour conquérir la région et la baptisèrent Salamanca de Bacalar en 1545, aujourd'hui connue sous le nom de Bacalar.
+
+📍 <a href="https://www.google.com/maps/search/?api=1&query=Bacalar%2C%20Quintana%20Roo%2C%20Mexique" target="_blank" rel="noopener">Google Maps</a>
+
+Les mayas résisteront longtemps en se réfugiant dans la jungle et créeront Chan Santa Cruz, aujourd'hui connue sous le nom de Felipe Carrillo Puerto durant la guerre des castes.
+
+Bakhalal donne sur une lagune qui est composée d'une dizaine de cenotes qui l'alimentent en eau et qui sont à l'origine de sa formation. Elle mesure 75 km de long et sa particularité est d'avoir un fond calcaire blanc qui exacerbe la couleur et les nuances de bleu. On dit qu'elle comporte 7 couleurs allant du noir au blanc avec bien sûr une palette de bleus impressionnante. On trouve tout un tas d'oiseaux notamment migrateurs, quelques caïmans, des lamantins et des <a href="https://fr.wikipedia.org/wiki/Stromatolithe">stromatolithes </a>(un des rares endroits du monde où l'on trouve ces organismes unicellulaires vieux de 3,5 milliards d'années).
+
+La lagune évacue son trop plein d'eau vers la mer. Cet accès sera utilisé par des pirates anglais, français et hollandais au 18ème siècle, attirés par le commerce du "Palo de tinte" (arbre utilisé pour teindre en rouge les vêtements - ce même produit prisé en Angleterre sera d'ailleurs à l'origine de la ville de Rio Hondo et du Belize). Le fort de San Felipe Bacalar sera construit pour contrer d'autres invasions en 1729.
+
+Quelques photos :
+
+Cenote azul, d'une profondeur de 90 mètres
+
+<img class="alignnone size-full wp-image-1229" src="rimg3118_redimensionner.jpg" alt="RIMG3118_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1228" src="rimg3119_redimensionner.jpg" alt="RIMG3119_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1230" src="rimg3111_redimensionner.jpg" alt="RIMG3111_redimensionner.jpg" width="1867" height="1400" />
+
+Ne vous moquez pas du bronzage, j'ai fait un peu de vélo avant de venir au Mexique pour ceux qui ont suivi :-)
+
+<img class="alignnone size-full wp-image-1231" src="rimg3105_redimensionner.jpg" alt="RIMG3105_redimensionner.jpg" width="1867" height="1400" />
+
+&nbsp;
+
+<img class="alignnone size-full wp-image-1232" src="rimg3089_redimensionner.jpg" alt="RIMG3089_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1233" src="rimg3090_redimensionner.jpg" alt="RIMG3090_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1234" src="rimg3098_redimensionner.jpg" alt="RIMG3098_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1235" src="img_20171012_175541682.jpg" alt="IMG_20171012_175541682.jpg" width="4160" height="3120" />
+
+<img class="alignnone size-full wp-image-1045" src="img_20171012_174459980.jpg" alt="IMG_20171012_174459980.jpg" width="2594" height="3458" />
+
+<img class="alignnone size-full wp-image-1044" src="img_20171012_174313943_hdr.jpg" alt="IMG_20171012_174313943_HDR.jpg" width="4097" height="3073" />
+
+Ville de Bacalar
+
+<img class="alignnone size-full wp-image-1048" src="img_20171013_173105439.jpg" alt="IMG_20171013_173105439.jpg" width="4160" height="3120" />
+
+<img class="alignnone size-full wp-image-1049" src="img_20171013_122351376_hdr.jpg" alt="IMG_20171013_122351376_HDR.jpg" width="4160" height="3120" />
+
+L'ami d'Itzayana
+
+<img class="alignnone size-full wp-image-1220" src="imgp9076_redimensionner.jpg" alt="IMGP9076_redimensionner.jpg" width="2000" height="1325" />
+
+Les camotes (patates douces sucrées avec de la crème fraîche mmm)
+
+<img class="alignnone size-full wp-image-1221" src="imgp9070_redimensionner.jpg" alt="IMGP9070_redimensionner.jpg" width="927" height="1400" />
+
+&nbsp;
+
+Laguna de Bacalar
+
+<img class="alignnone size-full wp-image-1051" src="img_20171013_102104040_hdr.jpg" alt="IMG_20171013_102104040_HDR.jpg" width="2560" height="1920" />
+
+<img class="alignnone size-full wp-image-1052" src="img_20171013_102029706.jpg" alt="IMG_20171013_102029706.jpg" width="1923" height="591" />
+
+<img class="alignnone size-full wp-image-1204" src="rimg3255_redimensionner.jpg" alt="RIMG3255_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1205" src="rimg3247_redimensionner.jpg" alt="RIMG3247_redimensionner.jpg" width="1050" height="1400" />
+
+<img class="alignnone size-full wp-image-1206" src="rimg3243_redimensionner.jpg" alt="RIMG3243_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1207" src="rimg3226_redimensionner.jpg" alt="RIMG3226_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1208" src="rimg3223_redimensionner.jpg" alt="RIMG3223_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1209" src="rimg3219_redimensionner.jpg" alt="RIMG3219_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1210" src="rimg3218_redimensionner.jpg" alt="RIMG3218_redimensionner.jpg" width="1867" height="1400" />
+
+Les stromatolites
+
+<img class="alignnone size-full wp-image-1211" src="rimg3174_redimensionner.jpg" alt="RIMG3174_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1212" src="rimg3165_redimensionner.jpg" alt="RIMG3165_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1213" src="imgp9087_redimensionner.jpg" alt="IMGP9087_redimensionner.jpg" width="2000" height="1325" />
+
+<img class="alignnone size-full wp-image-1215" src="rimg3151_redimensionner.jpg" alt="RIMG3151_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1216" src="rimg3146_redimensionner.jpg" alt="RIMG3146_redimensionner.jpg" width="1867" height="1400" />
+
+<img class="alignnone size-full wp-image-1217" src="rimg3141_redimensionner.jpg" alt="RIMG3141_redimensionner.jpg" width="1867" height="1400" /><img class="alignnone size-full wp-image-1222" src="imgp9073_redimensionner.jpg" alt="IMGP9073_redimensionner.jpg" width="927" height="1400" />
+
+<img class="alignnone size-full wp-image-1225" src="img_20171013_102414521.jpg" alt="IMG_20171013_102414521.jpg" width="4160" height="3120" />
+
+<img class="alignnone size-full wp-image-1226" src="imgp9042_redimensionner.jpg" alt="IMGP9042_redimensionner.jpg" width="2000" height="1325" />
+
+<img class="alignnone size-full wp-image-1227" src="imgp9033_redimensionner.jpg" alt="IMGP9033_redimensionner.jpg" width="2000" height="1325" />
+
+&nbsp;
+
+&nbsp;
+
