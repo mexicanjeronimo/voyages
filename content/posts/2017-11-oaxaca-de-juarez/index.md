@@ -1,1 +1,34 @@
-LS0tCnRpdGxlOiAiT2F4YWNhIGRlIEp1w6FyZXoiCmRhdGU6IDIwMTctMTEtMTkKdm95YWdlczoKICAtIE1leGlxdWUgMjAxNwpsaWV1eDoKICAtIE9heGFjYQotLS0KCgpJbCBuZSBmYXV0IHBhcyB0b3Vqb3VycyBwcsOpdm9pciBsZXMgY2hvc2VzIGF1IE1leGlxdWUsIHNpbm9uIG9uIHBhc3NlIMOgIGPDtHTDqSBkZXMgb3Bwb3J0dW5pdMOpcyBxdWkgc2UgcHLDqXNlbnRlbnQuIExvcnMgZGUgbGEgRmVyaWEgZHUgbWHDr3MsIG5vcyBhbWlzIG5vdXMgb250IGludml0w6lzIMOgIGxhIHZpbGxlIGQnT2F4YWNhLCBjYXBpdGFsZSBkZSBsJ8OpdGF0IGQnT2F4YWNhLCDDoCA0IGhldXJlcyBkZSB2b2l0dXJlIGF1IHN1ZCBkZSBQdWVibGEuIEV0IGNvbW1lIG9uIGRpdCBpY2ksICJ0dSBkaXMgZ3Jlbm91aWxsZSBldCBqZSBzYXV0ZSIgOiBuaSB1bmUgbmkgZGV1eCwgb24gYSBkaXQgb3VpICEKCvCfk40gPGEgaHJlZj0iaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9tYXBzL3NlYXJjaC8/YXBpPTEmcXVlcnk9Y28iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj5Hb29nbGUgTWFwczwvYT4KCk9heGFjYSBlc3QgdW5lIHZpbGxlIGRlIDYwMCAwMDAgaGFiaXRhbnRzIChtw6l0cm9wb2xlIGNvbXByaXNlKSBzaXR1w6llIMOgIHVuZSBhbHRpdHVkZSBkZSAxNjAwIG3DqHRyZXMsIHNvaXQgdW4gY2xpbWF0IGNoYXVkLCBtYWlzIHRyw6hzIGFncsOpYWJsZS4gRWxsZSBlc3QgcmVjb25udWUgUGF0cmltb2luZSBkZSBsJ0h1bWFuaXTDqSBzZWxvbiBsJ1VORVNDTy4gTCfDqXRhdCBkJ09heGFjYSBjb21wdGUgNTcwIGNvbW11bmVzLCBjJ2VzdCB1bmUgZGVzIHBsdXMgZ3JhbmRlcyBkZW5zaXTDqXMgZGUgY29tbXVuZXMgZHUgTWV4aXF1ZS4KCkNlIHF1aSBjYXJhY3TDqXJpc2UgT2F4YWNhLCBjJ2VzdCBsZSByw6lnaW1lIGRlIFZpbGxhZ2VzIE1hbmNvbXVuYWRvcywgdW4gcXVhdHJpw6htZSBtb2RlIGRlIHBvc3Nlc3Npb24gZm9uY2nDqHJlIGF1IE1leGlxdWUuIFBvdXIgcmFwcGVsLCBpbCB5IGEgbGEgcHJvcHJpw6l0w6kgcHVibGlxdWUsIGxhIHByb3ByacOpdMOpIHByaXbDqWUsIGxlcyAiPGVtPmVqaWRvczwvZW0+IiAodGVycmVzIHLDqXBhcnRpZXMgYXV4IHBheXNhbnMgc3VpdGUgw6AgbGEgcsOpZm9ybWUgYWdyYWlyZSkgZXQgY2VsbGUgZGVzICI8ZW0+cHVlYmxvcyBtYW5jb211bmFkb3MiLiA8L2VtPsOAIGxhIGRpZmbDqXJlbmNlIGRlIGwnPGVtPmVqaWRvPC9lbT4gcXVpIGVzdCBhdXNzaSB1bmUgZm9ybWUgZCdvcmdhbmlzYXRpb24gY29sbGVjdGl2ZSwgbGVzIDxlbT5wdWVibG9zIG1hbmNvbXVuYWRvczwvZW0+IG9udCB1bmUgw6ljaGVsbGUgdGVycml0b3JpYWxlIHBsdXMgaW1wb3J0YW50ZSBldCBnw6hyZW50IG5vbiBzZXVsZW1lbnQgZGVzIGVudHJlcHJpc2VzIG1haXMgYXVzc2kgbGVzIHJlc3NvdXJjZXMgbmF0dXJlbGxlcy4gSidhaSBldSBsJ29jY2FzaW9uIGRlIGZhaXJlIHVuZSBwZXRpdGUgcsOpdmlzaW9uIGRlIHRvdXQgw6dhIGNhciBqJ2FpIMOpdMOpIGludml0w6kgw6AgdW5lIHLDqXVuaW9uIHN1ciBsYSBnZXN0aW9uIGRlcyByZXNzb3VyY2VzIHN5bHZpY29sZXMgcGFyIGwnYXNzb2NpYXRpb24gPGEgaHJlZj0iaHR0cDovL2dhaWEub3JnLm14LyIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIiPkdBSUE8L2E+LiBDZSBxdWkgZXN0IHBhcnRpY3VsacOocmVtZW50IGltcHJlc3Npb25uYW50IMOgIE9heGFjYSwgYydlc3QgbGUgbml2ZWF1IGQnb3JnYW5pc2F0aW9uIGNvbGxlY3RpdmUgZGVzIHBheXNhbnMuIElsIHkgYSB0b3V0IHVuIHN5c3TDqG1lIGRlIHJlc3BvbnNhYmlsaXTDqXMgYXUgc2VpbiBkZXMgY29tbXVuYXV0w6lzLCBzb3V2ZW50IGltcG9zw6llcywgYXZlYyB1bmUgcm90YXRpb24gZGVzIHTDomNoZXMgYXUgc2VpbiBkZSBsYSBwb3B1bGF0aW9uIDogMTggdHlwZXMgZGUgdMOiY2hlcyBkaWZmw6lyZW50ZXMgZHUgY29uY2llcmdlIGF1IG1haXJlLiBQb3VyIGFjY8OpZGVyIGF1IHBvc3RlIGRlIHJlc3BvbnNhYmxlIGRlIGxhIGNvbW11bmF1dMOpLCBpbCBmYXV0IMOqdHJlIHBhc3PDqSBwYXIgdG91dGVzIGNlcyByZXNwb25zYWJpbGl0w6lzLiBDJ2VzdCBwZXV0LcOqdHJlIHVuIHBldSBwb3VyIGNldHRlIHJhaXNvbiBxdWUgY2V0IMOpdGF0IGR1IE1leGlxdWUgZXN0IGVuY29yZSBiaWVuIHByw6lzZXJ2w6kgZHUgY3JpbWUgb3JnYW5pc8OpLgoKVm9pY2kgcXVlbHF1ZXMgcGhvdG9zIGRlIG5vdHJlIGNvdXJ0LCBtYWlzIHNpIGFncsOpYWJsZSBzw6lqb3VyIGRhbnMgY2V0dGUgYmVsbGUgdmlsbGUuLi4KCkxlIG1hcmlhZ2UgYXZlYyBsZXMgZmFtZXV4ICJ0b3JpdG9zIiByZW1wbGlzIGRlIGZldXggZCdhcnRpZmljZXMKCgoKTGEgdmllIGRhbnMgbGEgcnVlLCDDoCBsYSB0b21iw6llIGRlIGxhIG51aXQsIGF2ZWMgbGVzIHBpZXJyZXMgcXVpIGlycmFkaWVudCBsYSBjaGFsZXVyIGR1IHNvbGVpbCBxdWkgdmllbnQgZGUgdG9tYmVyCgoKPHAgaWQ9ImZpcnN0SGVhZGluZyIgY2xhc3M9ImZpcnN0SGVhZGluZyIgbGFuZz0iZXMiPkxlIENlbnRybyBkZSBsYXMgQXJ0ZXMgU2FuIEFndXN0w61uLCBmb25kw6kgcGFyIGwnYXJ0aXN0ZSBldCBhY3RpdmlzdGUgc29jaWFsIGV0IGVudmlyb25uZW1lbnRhbCBGcmFuY2lzY28gVG9sZWRvPC9wPgoKCkxlcyBjaGF0cywgY2hleiBub3MgYW1pcy4gSXR6YXlhbmEgcHJvZml0ZSDDoCBjaGFxdWUgZm9pcyBkZXMgYW5pbWF1eCBkZSBjb21wYWduaWUuLi4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTgyMCIgc3JjPSJpbWdwMDA4MS5qcGciIGFsdD0iSU1HUDAwODEiIHdpZHRoPSI3OTUiIGhlaWdodD0iMTIwMCIgLz4KCg==
+---
+title: "Oaxaca de Juárez"
+date: 2017-11-19
+voyages:
+  - Mexique 2017
+lieux:
+  - Oaxaca
+---
+
+
+Il ne faut pas toujours prévoir les choses au Mexique, sinon on passe à côté des opportunités qui se présentent. Lors de la Feria du maïs, nos amis nous ont invités à la ville d'Oaxaca, capitale de l'état d'Oaxaca, à 4 heures de voiture au sud de Puebla. Et comme on dit ici, "tu dis grenouille et je saute" : ni une ni deux, on a dit oui !
+
+📍 <a href="https://www.google.com/maps/search/?api=1&query=co" target="_blank" rel="noopener">Google Maps</a>
+
+Oaxaca est une ville de 600 000 habitants (métropole comprise) située à une altitude de 1600 mètres, soit un climat chaud, mais très agréable. Elle est reconnue Patrimoine de l'Humanité selon l'UNESCO. L'état d'Oaxaca compte 570 communes, c'est une des plus grandes densités de communes du Mexique.
+
+Ce qui caractérise Oaxaca, c'est le régime de Villages Mancomunados, un quatrième mode de possession foncière au Mexique. Pour rappel, il y a la propriété publique, la propriété privée, les "<em>ejidos</em>" (terres réparties aux paysans suite à la réforme agraire) et celle des "<em>pueblos mancomunados". </em>À la différence de l'<em>ejido</em> qui est aussi une forme d'organisation collective, les <em>pueblos mancomunados</em> ont une échelle territoriale plus importante et gèrent non seulement des entreprises mais aussi les ressources naturelles. J'ai eu l'occasion de faire une petite révision de tout ça car j'ai été invité à une réunion sur la gestion des ressources sylvicoles par l'association <a href="http://gaia.org.mx/" target="_blank" rel="noopener">GAIA</a>. Ce qui est particulièrement impressionnant à Oaxaca, c'est le niveau d'organisation collective des paysans. Il y a tout un système de responsabilités au sein des communautés, souvent imposées, avec une rotation des tâches au sein de la population : 18 types de tâches différentes du concierge au maire. Pour accéder au poste de responsable de la communauté, il faut être passé par toutes ces responsabilités. C'est peut-être un peu pour cette raison que cet état du Mexique est encore bien préservé du crime organisé.
+
+Voici quelques photos de notre court, mais si agréable séjour dans cette belle ville...
+
+Le mariage avec les fameux "toritos" remplis de feux d'artifices
+
+
+
+La vie dans la rue, à la tombée de la nuit, avec les pierres qui irradient la chaleur du soleil qui vient de tomber
+
+
+<p id="firstHeading" class="firstHeading" lang="es">Le Centro de las Artes San Agustín, fondé par l'artiste et activiste social et environnemental Francisco Toledo</p>
+
+
+Les chats, chez nos amis. Itzayana profite à chaque fois des animaux de compagnie...
+
+<img class="alignnone size-full wp-image-1820" src="imgp0081.jpg" alt="IMGP0081" width="795" height="1200" />
+
