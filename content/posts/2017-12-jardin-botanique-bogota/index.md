@@ -1,1 +1,27 @@
-LS0tCnRpdGxlOiAiSmFyZGluIGJvdGFuaXF1ZSwgQm9nb3RhIgpkYXRlOiAyMDE3LTEyLTE1CnZveWFnZXM6CiAgLSBDb2xvbWJpZSAyMDE3CmxpZXV4OgogIC0gQm9nb3RhCiAgLSBKYXJkaW4gYm90YW5pcXVlCi0tLQoKClZvaWNpIHF1ZWxxdWVzIHBob3RvcyBkZSBub3RyZSB2aXNpdGUgZGFucyBjZXQgZW5kcm9pdCBzcGVjdGFjdWxhaXJlIGNhciBpbCByYXNzZW1ibGUgdW5lIGJvbm5lIHBhcnRpZSBkZSBsYSBmbG9yZSBkJ3VuIGRlcyBwYXlzIGF2ZWMgbGUgcGx1cyBkZSBiaW9kaXZlcnNpdMOpIGF1IG1vbmRlIChkZXV4acOobWUgcGxhY2UgbW9uZGlhbGUpLgoKTm91cyB2ZXJyb25zIGRpZmbDqXJlbnRzIMOpY29zeXN0w6htZXMgcmVjb25zdGl0dcOpcyA6IDxhIGhyZWY9Imh0dHBzOi8vZnIud2lraXBlZGlhLm9yZy93aWtpL0ZvciVDMyVBQXRfZGVfbnVhZ2UiPmxhIGZvcsOqdCBkaXRlIGRlIG51YWdlIDwvYT4oZGFucyBsZXMgY29udHJlZm9ydHMgaHVtaWRlcyBwcm9jaGVzIGRlcyBjw7R0ZXMpLCBsZSA8YSBocmVmPSJodHRwczovL2ZyLndpa2lwZWRpYS5vcmcvd2lraS9QYXJhbW9fKGJpb3RvcGUpIj5ww6FyYW1vPC9hPiAoZmxvcmUgZCdhbHRpdHVkZSwgZGUgY2xpbWF0IGZyb2lkIGV0IGh1bWlkZSksIGRlcyB2YXJpw6l0w6lzIGQnaGVyYmFjw6llcywgZGUgY2FjdHVzLCBkZSBwYWxtaWVycywgZGUgYmFtYm91cy4uLgoKTWFsaGV1cmV1c2VtZW50IHBvdXIgbm91cywgbGVzIGVzcMOoY2VzIHRyb3BpY2FsZXMgc291cyBzZXJyZSBuJ8OpdGFpZW50IHBhcyB2aXNpYmxlcyBjYXIgZW4gcGxlaW5lIHJlY29uc3RydWN0aW9uIGQndW4gc2l0ZSBxdWkgc2VyYSBsJ3VuIGRlcyBwbHVzIGdyYW5kcyBkJ0Ftw6lyaXF1ZSBsYXRpbmUuCgpBcHLDqHMgY2V0dGUgdmlzaXRlLCBvbiByZXBhcnRpcmEgZGFucyB1bmUgImJ1c2V0YSIgYnJpbnF1ZWJhbGFudGUsIGF1eCBmcmVpbnMgc3RyaWRlbnRzIGV0IMOgIGxhIGNvbmR1aXRlIGRpZ25lIGRlIFNlbm5hLCBkYW5zIGxhIGdyYW5kZSB2aWxsZSBkZSBCb2dvdGEuIFVuIGNlcnRhaW4gY29udHJhc3RlIGF2ZWMgY2UgYmVhdSBqYXJkaW4gYWRvc3PDqSDDoCBs4oCZaW1tZW5zZSBqYXJkaW4gU2ltw7NuIEJvbMOtdmFyLCB1biBDaGFwdWx0ZXBlYyBjb2xvbWJpZW4uCgoKCiZuYnNwOwoKJm5ic3A7CgombmJzcDsKCg==
+---
+title: "Jardin botanique, Bogota"
+date: 2017-12-15
+voyages:
+  - Colombie 2017
+lieux:
+  - Bogota
+  - Jardin botanique
+---
+
+
+Voici quelques photos de notre visite dans cet endroit spectaculaire car il rassemble une bonne partie de la flore d'un des pays avec le plus de biodiversité au monde (deuxième place mondiale).
+
+Nous verrons différents écosystèmes reconstitués : <a href="https://fr.wikipedia.org/wiki/For%C3%AAt_de_nuage">la forêt dite de nuage </a>(dans les contreforts humides proches des côtes), le <a href="https://fr.wikipedia.org/wiki/Paramo_(biotope)">páramo</a> (flore d'altitude, de climat froid et humide), des variétés d'herbacées, de cactus, de palmiers, de bambous...
+
+Malheureusement pour nous, les espèces tropicales sous serre n'étaient pas visibles car en pleine reconstruction d'un site qui sera l'un des plus grands d'Amérique latine.
+
+Après cette visite, on repartira dans une "buseta" brinquebalante, aux freins stridents et à la conduite digne de Senna, dans la grande ville de Bogota. Un certain contraste avec ce beau jardin adossé à l’immense jardin Simón Bolívar, un Chapultepec colombien.
+
+
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
