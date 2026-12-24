@@ -1,1 +1,20 @@
-LS0tCnRpdGxlOiAiRWF1eCB0aGVybWFsZXMsIExvcyBWb2xjYW5lcywgQ2hvY29udMOhLCBDdW5kaW5hbWFyY2EiCmRhdGU6IDIwMTctMTItMDgKdm95YWdlczoKICAtIENvbG9tYmllIDIwMTcKbGlldXg6CiAgLSBDaG9jb250w6EKLS0tCgoKU3VyIGxlIHJldG91ciBkZSBHdWF0ZXF1ZSwgbm91cyBlbiBwcm9maXRvbnMgcG91ciBub3VzIHByw6lsYXNzZXIgZGFucyBsZXMgZWF1eCB0aGVybWFsZXMgIjxhIGhyZWY9Imh0dHA6Ly93d3cudGVybWFsZXNsb3N2b2xjYW5lcy5jb20iPkxvcyBWb2xjYW5lczwvYT4iLCDDoCBtaS1jaGVtaW4gZW50cmUgR3VhdGVxdWUgZXQgQm9nb3RhLgoKTCdlYXUgc29ydCBuYXR1cmVsbGVtZW50IMOgIDcwIGRlZ3LDqXMgY2VudGlncmFkZXMuIENlIHF1aSBlc3QgaW1wcmVzc2lvbm5hbnQsIGMnZXN0IGRlIHZvaXIgdW5lIHbDqWfDqXRhdGlvbiBxdWkgcydlc3QgYWRhcHTDqWUgZXQgcXVpIHBvdXNzZSBhdXggYWJvcmRzIGRlIGxhIHNvdXJjZSAobm90YW1tZW50IGRlcyBwYXB5cnVzKS4KCkxlIHNpdGUgZXN0IG1hZ25pZmlxdWUuIE9uIHNlIGNyb2lyYWl0IGVuIFN1aXNzZSAhIFRvdXQgZXN0IHRyw6hzIGJpZW4gb3JnYW5pc8OpLCBhdWN1bmUgdHJhY2UgZGUgcG91YmVsbGUsIGxlIHNpdGUgZXN0IGVuY2FkcsOpIGVudHJlIGxlcyBtb250YWduZXMsIGVuIHBsZWluZSBuYXR1cmUsIHVuIHLDqWdhbC4KCgoKJm5ic3A7Cgo=
+---
+title: "Eaux thermales, Los Volcanes, Chocontá, Cundinamarca"
+date: 2017-12-08
+voyages:
+  - Colombie 2017
+lieux:
+  - Chocontá
+---
+
+
+Sur le retour de Guateque, nous en profitons pour nous prélasser dans les eaux thermales "<a href="http://www.termaleslosvolcanes.com">Los Volcanes</a>", à mi-chemin entre Guateque et Bogota.
+
+L'eau sort naturellement à 70 degrés centigrades. Ce qui est impressionnant, c'est de voir une végétation qui s'est adaptée et qui pousse aux abords de la source (notamment des papyrus).
+
+Le site est magnifique. On se croirait en Suisse ! Tout est très bien organisé, aucune trace de poubelle, le site est encadré entre les montagnes, en pleine nature, un régal.
+
+
+
+&nbsp;
+
