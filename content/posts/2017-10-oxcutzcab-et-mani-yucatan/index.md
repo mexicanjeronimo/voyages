@@ -1,18 +1,23 @@
 ---
 title: "Oxcutzcab et Maní, Yucatán"
 date: 2017-10-10
+voyages:
+  - "Mexique 2017"
+lieux:
+  - "Oxcutzcab"
+  - "Maní"
 ---
 
 
-Après les villes coloniales, nous inversons la vapeur pour connaître les petits villages du Yucatan, attirés notamment par l'école d'agroécologie U YITS KA'AN de Maní.
+Après les villes coloniales, nous inversons la vapeur pour connaître les petits villages du Yucatán, attirés notamment par l'école d'agroécologie U YITS KA'AN de Maní.
 
-Nous visitons sur la route Oxcutzcab et son marché où se concentre toute la diversité de fruits, légumes et herbes diverses de la région. C'est la période de récolte des avocats, énormes de près de 700 g chacuns, et des agrumes (limes, oranges et citrons). Nous mangerons un délicieux Poc Chuck, plat traditionnel de porc cuit à la braise accompagné de salade et d'avocat, dans le fameux restaurant "Principe Tutul-Xiu".
+Nous visitons sur la route Oxcutzcab et son marché où se concentre toute la diversité de fruits, légumes et herbes diverses de la région. C'est la période de récolte des avocats, énormes de près de 700 g chacun, et des agrumes (limes, oranges et citrons). Nous mangerons un délicieux Poc Chuck, plat traditionnel de porc cuit à la braise accompagné de salade et d'avocat, dans le fameux restaurant "Principe Tutul-Xiu".
 
-Une multitude de bici et mototaxis zig-zag dans les rues entre les voitures et les passants. On rentre dans le Mexique profond, le rythme est différent, les explications approximatives voir fausses, comme pour prendre une petite revanche sur le touriste blanc que je suis. Il faut toujours trianguler les informations pour trouver les toilettes qui à un moment sont derrière l'étale du boucher, à un autre à l'autre extrême.
+Une multitude de bici et mototaxis zig-zag dans les rues entre les voitures et les passants. On rentre dans le Mexique profond, le rythme est différent, les explications approximatives voire fausses, comme pour prendre une petite revanche sur le touriste blanc que je suis. Il faut toujours trianguler les informations pour trouver les toilettes qui à un moment sont derrière l'étale du boucher, à un autre à l'autre extrême.
 
 <img class="wp-image-925 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_1607116171595502527.jpg" alt="" width="2000" height="1500"><a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_1607116171595502527.jpg"></a>
 
-À quelques kilomètres de Oxcutzcab, nous irons visiter les grottes de Loltum, un cenote asséché avec plus de 8 kilomètres de galleries dont 2 visitables. Des Mayas y on trouvé refuge et protection lors des guerres contre les Espagnols, de l'eau aussi. On y trouve des peintures rupestres, des gravures et des murs de protection. Alors que dehors il fait au moins 35 degrés avec 95% d'humidité, ici il fait frais, 25°c.
+À quelques kilomètres d'Oxcutzcab, nous irons visiter les grottes de Loltún, un cenote asséché avec plus de 8 kilomètres de galeries dont 2 visitables. Des Mayas y ont trouvé refuge et protection lors des guerres contre les Espagnols, de l'eau aussi. On y trouve des peintures rupestres, des gravures et des murs de protection. Alors que dehors il fait au moins 35 degrés avec 95% d'humidité, ici il fait frais, 25 °C.
 
 <img class="wp-image-926 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_145646390217777882.jpg" alt="" width="2000" height="1500"><a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_145646390217777882.jpg"></a>
 
@@ -42,13 +47,13 @@ Que tal? Des petites grand mères en train de jouer au casino?
 
 <img class="alignnone size-full wp-image-1245" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8773.jpg" alt="IMGP8773.jpg" width="4928" height="3264">
 
-Maní est connu pour l'artisanat de broderies, son couvent du 18eme et l'autodafe, où acte de foi, qui a consisté à demander aux Mayas de brûler des códices, manuscrits d'une valeur inestimable.
+Maní est connu pour l'artisanat de broderies, son couvent du 18ème et l'autodafé, ou acte de foi, qui a consisté à demander aux Mayas de brûler des códices, manuscrits d'une valeur inestimable.
 
 Un petit tour en moto taxi qui tombera en panne car l'essence de mauvaise qualité bouche son carburateur
 
 <img class="wp-image-931 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_1744556761537417363.jpg" alt="" width="2000" height="1500"><a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_1744556761537417363.jpg"></a>
 
-C'est sûrement en réaction que 3 pères franciscains proches de la théologie de la Libération, ont décidés de créer une école d'agroécologie à Maní, qui forme des promoteurs paysans aux techniques agricoles traditionnelles Maya : U YITS KA'AN (bruine qui descend du ciel en Maya). J'ai rarement vu un projet de cette qualité et ampleur. Emilio nous recevra ainsi que Bernalda et Artemia. Élève puis promoteur paysan, parlant maya, il travaille 3 jour par semaine dans le centre. Il nous parlera avec une maîtrise parfaite des différentes techniques agroécologiques: compost, biogaz, productions de porc noirs pelones (sans poils, race adaptée au climat), poulailler, abeilles locales sans ardillons, les meliponas et les triginas, milpa traditionnelle, cultures en courbes de niveau, Xultumes (puis naturels dans la roche calcaire, utilisés par les ancêtres), légumes, tubercules, fruits... Ce fut un vrai régal.
+C'est sûrement en réaction que 3 pères franciscains proches de la théologie de la Libération, ont décidé de créer une école d'agroécologie à Maní, qui forme des promoteurs paysans aux techniques agricoles traditionnelles Maya : U YITS KA'AN (bruine qui descend du ciel en Maya). J'ai rarement vu un projet de cette qualité et ampleur. Emilio nous recevra ainsi que Bernalda et Artemia. Élève puis promoteur paysan, parlant maya, il travaille 3 jours par semaine dans le centre. Il nous parlera avec une maîtrise parfaite des différentes techniques agroécologiques : compost, biogaz, productions de porc noirs pelones (sans poils, race adaptée au climat), poulailler, abeilles locales sans ardillons, les meliponas et les trigonas, milpa traditionnelle, cultures en courbes de niveau, Xultumes (puits naturels dans la roche calcaire, utilisés par les ancêtres), légumes, tubercules, fruits... Ce fut un vrai régal.
 
 <img class="wp-image-932 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_181243667_hdr-1900698382.jpg" alt="" width="2000" height="1500"><a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_181243667_hdr-1900698382.jpg"></a>
 
@@ -60,11 +65,11 @@ Repas, le soir
 
 <img class="wp-image-934 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_191146639-201750965.jpg" alt="" width="2000" height="1500"><a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171009_191146639-201750965.jpg"></a>
 
-La nuit, en hamac, sous toit de palme, un peu rustique mais autentique. Wen et Itza seront réveillées par une nuée de fourmis qui passerons par la chambre et tueront un scorpion. E Le lendemain Emilio dira d'un ton naturel, elle font le ménage...
+La nuit, en hamac, sous toit de palme, un peu rustique mais authentique. Wen et Itza seront réveillées par une nuée de fourmis qui passeront par la chambre et tueront un scorpion. Le lendemain Emilio dira d'un ton naturel, elles font le ménage...
 
 <img class="wp-image-936 alignnone size-full" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_0607417591135701691.jpg" alt="" width="1140" height="1118"><a href="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171010_0607417591135701691.jpg"></a>
 
-Eduardo Galeano, fameux écrivain latino qui a notamment écrit le livre "las venas abiertas de Latinoamérica" y séjournera pour dénoncer l'acte colonial qui consistait à bruler 8 siècle de littérature Maya.
+Eduardo Galeano, fameux écrivain latino qui a notamment écrit le livre "las venas abiertas de Latinoamérica" y séjournera pour dénoncer l'acte colonial qui consistait à brûler 8 siècles de littérature maya.
 
 Pour les hispano je vous laisse cette présentation du centre:
 
