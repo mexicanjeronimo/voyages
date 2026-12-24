@@ -1,1 +1,92 @@
-LS0tCnRpdGxlOiAiVGV4Y29jbyA6IFRldHpjb3R6aW5jbyBldCBDaGFwaW5nbyIKZGF0ZTogMjAxNy0xMS0yNwpjb3ZlcjogcGhvdG8tOC5qcGcKdm95YWdlczoKICAtIE1leGlxdWUgMjAxNwpsaWV1eDoKICAtIFRleGNvY28KICAtIENoYXBpbmdvCi0tLQoKCjxhIGhyZWY9Imh0dHBzOi8vZXMud2lraXBlZGlhLm9yZy93aWtpL1RldHpjdWNvIj5UZXhjb2NvPC9hPiwgb3UgVGV0emN1Y28sIGVzdCBzaXR1w6llIMOgIDEgaGV1cmUgw6AgbCdvdWVzdCBkZSBsYSB2aWxsZSBkZSBNZXhpY28uIEMnZXN0IHVuZSB2aWxsZSBwcsOpaGlzcGFuaXF1ZSBvw7kgb250IHbDqWN1IGxlcyA8YSBocmVmPSJodHRwczovL2VzLndpa2lwZWRpYS5vcmcvd2lraS9BY29saHVhcyI+QWNvbGh1YXM8L2E+IChkZXNjZW5kYW50cyBkZXMgT3RvbWlzIGV0IGRlcyBOYWh1YXMsIGF5YW50IGFjcXVpcyB1bmUgY29uc2NpZW5jZSBUb2x0w6hxdWUsIGQnb8O5IHVuZSBjZXJ0YWluZSBjb25mdXNpb24gZGFucyBsZXMgZGlmZsOpcmVudGVzIHNvdXJjZXMgZCdpbmZvcm1hdGlvbiBleHBsaXF1YW50IGxldXIgb3JpZ2luZSkuIE9uIHkgdHJvdXZlIGxlIHNpdGUgZGVzIGphcmRpbnMgZGUgTmV6YWh1YWxjb3lvdGwgYXUgPGEgaHJlZj0iaHR0cHM6Ly9lcy53aWtpcGVkaWEub3JnL3dpa2kvVGV6Y3V0emluZ28iPlRldHpjb3R6aW5jbzwvYT4uIEPigJllc3QgYXVzc2kgbGEgdmlsbGUgb8O5IHNpw6hnZW50IGzigJl1bml2ZXJzaXTDqSBkZSBDaGFwaW5nbyBldCBsZSA8YSBocmVmPSJodHRwOi8vQ29sZWdpbyBkZSBQb3N0Z3JhZHVhZG9zIj5Db2xlZ2lvIGRlIFBvc3RncmFkdWFkb3M8L2E+IChDb2xwb3MsIGxlcyB0cm9pc2nDqG1lcyBjeWNsZXMgZGUgQ2hhcGluZ28pLCBkZXV4IMOpY29sZXMgZOKAmWFncm9ub21pZSBxdWkgbeKAmW9udCBtYXJxdcOpIGF1IG5pdmVhdSBwcm9mZXNzaW9ubmVsLgoKTm91cyB5IHNlcm9ucyByZcOndXMgcGFyIHVuIGFtaSBkZSBKb3NhZmF0LCBFZHdpbiwgc2EgZmVtbWUgZXQgc2EgYmVsbGUgbcOocmUuIEpvc2FmYXQgZXN0IGxlIGNvcGFpbiBxdWkgdmEgbm91cyByZWNldm9pciBlbiBDb2xvbWJpZSBhdmVjIGxlcXVlbCBq4oCZYWkgZmFpdCBtZXMgw6l0dWRlcyBhdSBDb2xwb3Mgw6AgUHVlYmxhLgoKPHN0cm9uZz5Vbml2ZXJzaXTDqSBkZSBDaGFwaW5nbwoKPC9zdHJvbmc+CgpM4oCZVW5pdmVyc2l0w6kgQXV0b25vbWUgZGUgQ2hhcGluZ28gYSBmb3Jtw6kgZGVzIG1pbGxpZXJzIGTigJlhZ3Jvbm9tZXMgbWV4aWNhaW5zIGRlcHVpcyAxODU0LCBhdmFudCBsYSByw6l2b2x1dGlvbiBtZXhpY2FpbmUuIEF1IGTDqWJ1dCwgZWxsZSDDqXRhaXQgcGx1dMO0dCBvcmllbnTDqWUgZ3JhbmRlcyBleHBsb2l0YXRpb25zIGFncmljb2xlcywgbGVzIEhhY2llbmRhcywgZXQgbW9kZXJuaXNhdGlvbiBhZ3JpY29sZS4gRWxsZSBhIHBhcnRpY2lww6kgYWN0aXZlbWVudCDDoCBsYSByw6lmb3JtZSBhZ3JhaXJlIG1leGljYWluZSBldCBhdSBwcm9jZXNzdXMgZGUgcsOpcGFydGl0aW9uIGRlcyB0ZXJyZXMgYXV4IHBldGl0cyBwYXlzYW5zIGluZGlnw6huZXMgZW50cmUgMTkyMCBldCAxOTcwLiBEZSA3MCDDoCBhdWpvdXJk4oCZaHVpLCBDaGFwaW5nbyBpbnTDqGdyZSBs4oCZYWdyb8OpY29sb2dpZSBldCB1bmUgdmlzaW9uIHBsdXMgZHVyYWJsZSBldCBzb2NpYWxlIGRlIGzigJlhZ3JpY3VsdHVyZSBlbiByw6lwb25zZSDDoCBsYSByZW1pc2UgZW4gcXVlc3Rpb24gZGUgbGEgcsOpdm9sdXRpb24gdmVydGUgKGxlIGJvb20gZGUgbOKAmXV0aWxpc2F0aW9uIGRlcyBwcm9kdWl0cyBjaGltaXF1ZXMgZGFucyBs4oCZYWdyaWN1bHR1cmUgZGFucyBsZXMgYW5uw6llcyA2MCkuCgpEYW5zIGxlcyBhbm7DqWVzIDcwIGVsbGUgYSBjb21tZW5jw6kgw6AgaW50w6lncmVyIGRlcyDDqXR1ZGlhbnRzIGRlIHRvdXQgbml2ZWF1IHNvY2lhbC4gTGVzIMOpdHVkaWFudHMgeSBzb250IGxvZ8Opcywgbm91cnJpcyBldCBibGFuY2hpcy4gRW4gY29udHJlcGFydGllLCBpbHMgZG9pdmVudCBhdm9pciB1biBuaXZlYXUgYWNhZMOpbWlxdWUgZOKAmWV4Y2VsbGVuY2UuIENoYXBpbmdvIGNvbXB0ZSBwcsOocyBkZSAxMCAwMDAgw6l0dWRpYW50cywgY+KAmWVzdCB1bmUgcGV0aXRlIHZpbGxlIHVuaXZlcnNpdGFpcmUgdHLDqHMgw6AgbOKAmWFtw6lyaWNhaW5lLCBhdmVjIHNlcyBkb3J0b2lycywgY2FudGluZXPigKYKClNpIGplIHZvdXMgcGFybGUgZGUgY2V0dGUgdW5pdmVyc2l0w6ksIGPigJllc3QgcXVlIGJvbiBub21icmUgZGUgbWVzIGFtaXMgZXQgbWVzIGFuY2llbnMgcHJvZmVzc2V1cnMgZHUgQ29scG9zIGVuIHNvbnQgaXNzdXMsIGV0IGVuIGfDqW7DqXJhbCwgbGVzIMOpdHVkaWFudHMgZGUgQ2hhcGluZ28sIGxlcyBDaGFwaW5ndWVyb3Mgc29udCB0csOocyBmaWVycyBkZSBsZXVyIMOpY29sZeKApiBKJ2FpIGJlYXVjb3VwIGVudGVuZHUgcGFybGVyIGRlIGNldHRlIMOpY29sZS4KCjxwIGFsaWduPSJjZW50ZXIiPlBlaW50dXJlIGRlIERpZWdvIFJpdmVyYSDDoCBDaGFwaW5nbzwvcD4KCjxwIGFsaWduPSJjZW50ZXIiPjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTg2MSIgc3JjPSJ0ZXhjb2NvLTE2LmpwZyIgYWx0PSJUZXhjb2NvICgxNikiIHdpZHRoPSI3OTUiIGhlaWdodD0iMTIwMCIgLz48L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj5M4oCZZW50csOpZSBkZSBs4oCZZXgtaGFjaWVuZGEsIG/DuSBzb250IHZpc2libGVzIGxlcyBwZWludHVyZXMgZGUgRGllZ28gUml2ZXJhIGRhbnMgbGEgQ2hhcGVsbGUgUmliZXJpYW5hIChmZXJtw6llIGxvcnMgZGUgbm90cmUgdmlzaXRlIMOgIGNhdXNlIGR1IHPDqWlzbWUpPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODY0IiBzcmM9InRleGNvY28tMS5qcGciIGFsdD0iVGV4Y29jbyAoMSkiIHdpZHRoPSI3NjgiIGhlaWdodD0iMTAyNCIgLz48L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj5VbmUgc2FsbGUgZGUgY29uZ3LDqHM8L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj48aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE4NjAiIHNyYz0idGV4Y29jby0xNS5qcGciIGFsdD0iVGV4Y29jbyAoMTUpIiB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI5MjgiIC8+PC9wPgoKPHAgYWxpZ249ImNlbnRlciI+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODYyIiBzcmM9InRleGNvY28tMTcuanBnIiBhbHQ9IlRleGNvY28gKDE3KSIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNzY4IiAvPjwvcD4KCjxwIGFsaWduPSJjZW50ZXIiPjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTg1NyIgc3JjPSJ0ZXhjb2NvLTExLmpwZyIgYWx0PSJUZXhjb2NvICgxMSkiIHdpZHRoPSI3OTUiIGhlaWdodD0iMTIwMCIgLz48L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj5MYSBzZXJyZSB0cm9waWNhbGU8L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj48aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE4NTgiIHNyYz0idGV4Y29jby0xMi5qcGciIGFsdD0iVGV4Y29jbyAoMTIpIiB3aWR0aD0iNzk1IiBoZWlnaHQ9IjEyMDAiIC8+PC9wPgoKPHAgYWxpZ249ImNlbnRlciI+SXR6YXlhbmEgdGVuYW50IHVuIEdlY2tvPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODU5IiBzcmM9InRleGNvY28tMTQuanBnIiBhbHQ9IlRleGNvY28gKDE0KSIgd2lkdGg9Ijc5NSIgaGVpZ2h0PSIxMjAwIiAvPjwvcD4KCjxoMT5UZXR6Y290emluY288L2gxPgoKTm91cyB2aXNpdGVyb25zIGxlcyBqYXJkaW5zIGRlIE5lemFodWFsY295b3RsIHNpdHXDqXMgc3VyIGxhIG1vbnRhZ25lIFRldHpjb3R6aW5jbywgdW4gamFyZGluIGJvdGFuaXF1ZSBhdmVjIHVuIHN5c3TDqG1lIGTigJlpcnJpZ2F0aW9uIHRyw6hzIHBlcmZlY3Rpb25uw6ksIGxlIHByZW1pZXIgZOKAmUFtw6lyaXF1ZSAoY29uc3RydWl0IGVudHJlIDE0ODAgZXQgMTUyMSkuIENlcyBqYXJkaW5zIGltcMOpcmlhdXggw6l0YWllbnQgdm91w6lzIMOgIGxhIGNvbnRlbXBsYXRpb24sIMOgIGxhIGNvbGxlY3RlIGRlIHBsYW50ZXMgbcOpZGljaW5hbGVzIGV0IGNvbW1lIGVuY3ljbG9ww6lkaWUgZGUgbGEgZmxvcmUgcHLDqWhpc3BhbmlxdWUuIExlIGxpZXUgw6l0YWl0IGTDqWRpw6kgYXUgZGlldSBkZSBsYSBwbHVpZSwgVGxhbG9jLiBEZSBub21icmV1eCBiYWlucyBwZXJtZXR0YWllbnQgYXV4IHJvaXMsIGF1eCBpbnRlbGxlY3R1ZWxzIGV0IGF1eCBwb8OodGVzIGRlIHNlIHByw6lsYXNzZXIgZGV2YW50IHVuIHBheXNhZ2UgbWFnbmlmaXF1ZSAob24gc+KAmXkgdmVycmFpdCBiaWVuKS4gQ2VsYSBhIG5vdGFtbWVudCBpbnNwaXLDqSB1biBwZWludHJlIG1leGljYWluLCBKb3PDqSBNYXLDrWEgVmVsYXNjbyBxdWkgYSBwZWludCB1bmUgdG9pbGXCoDogbGVzIEJhaW5zIGRlIE5lemFodWFsY295b3RsLiBVbiBzeXN0w6htZSBoeWRyYXVsaXF1ZSBwZXJtZXR0YWl0IGTigJlhbWVuZXIgbOKAmWVhdSBzdXIgY2V0dGUgbW9udGFnbmUgZXQgbGEgcsOpcGFydGlyLCBhdmVjIGRlcyBjYXNjYWRlcyBhcnRpZmljaWVsbGVzIHBvdXIgY3LDqWVyIGRlcyBlbnZpcm9ubmVtZW50cyDDoCBs4oCZaHlncm9tw6l0cmllIMOpbGV2w6llLgoKPGZpZ3VyZT48aW1nIGNsYXNzPSIgYWxpZ25jZW50ZXIiIHRpdGxlPSJCYcOxbyBkZSBOZXphaHVhbGNveW90bCwgMTg3OCAtIEpvc2UgTWFyaWEgVmVsYXNjbyIgc3JjPSJwaG90by04LmpwZyIgYWx0PSJCYcOxbyBkZSBOZXphaHVhbGNveW90bCwgMTg3OCAtIEpvc2UgTWFyaWEgVmVsYXNjbyIgd2lkdGg9IjQ2NCIgaGVpZ2h0PSI2MDAiIC8+PGZpZ2NhcHRpb24+QmHDsW8gZGUgTmV6YWh1YWxjb3lvdGwsIEpNIFZlbGFzY28gMTg3ODwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KCkNlIHF1aSBjaG9xdWUsIGMnZXN0IGwnYWJzZW5jZSB0b3RhbGUgZGUgc3VydmVpbGxhbmNlIGRhbnMgdW4gc2l0ZSBxdWkgw6l0YWl0IHVuIHBldSAibCdIYXJ2YXJkIHByw6loaXNwYW5pcXVlIiBwb3VyIHJlcHJlbmRyZSBsJ2V4cHJlc3Npb24gZGUgSm9zYWZhdCwgb8O5IGRlIG5vbWJyZXV4IGludGVsbGVjdHVlbHMsIGFydGlzdGVzIGV0IHBoaWxvc29waGVzIHNlIHLDqXVuaXNzYWllbnQuIE5lemFodWFsY295b3RsIGF2YWl0IHLDqXVzc2kgw6AgYXZvaXIgZGUgYm9ubmVzIHJlbGF0aW9ucyBhdmVjIGxlcyBhenTDqHF1ZXMsIHRyw6hzIGJlbGxpcXVldXggZW4gcsOpYWxpc2FudCB1biBhY2NvcmQgY29tbWVyY2lhbC4KClZvaWNpIHVuIHBvw6htZSBkZSBOZXphaHVhbGNveW90bCA6Cgo8YmxvY2txdW90ZT7igJw8aT5BbW8gZWwgY2FudG8gZGVsIGNlbnpvbnRsZSw8L2k+PGk+cMOhamFybyBkZSBjdWF0cm9jaWVudGFzIHZvY2VzLDwvaT48aT5hbW8gZWwgY29sb3IgZGVsIGphZGUgeSA8L2k+PGk+ZWwgZW5lcnZhbnRlIHBlcmZ1bWUgZGUgbGFzIGZsb3Jlcyw8L2k+PGk+cGVybyBhbW8gbcOhcyBhIG1pIGhlcm1hbm8sIGVsIGhvbWJyZS48L2k+4oCdCgo8ZW0+IkonYWltZSBsZSBjaGFudCBkdSBjZW56b250bGUsIG9pc2VhdSBhdXggcXVhdHJlLWNlbnRzIHZvaXgsIGonYWltZSBsYSBjb3VsZXVyIGR1IGphZGUgZXQgbGUgcGFyZnVtIGV4Y2l0YW50IGRlcyBmbGV1cnMsIG1haXMgaidhaW1lIGVuY29yZSBwbHVzIG1vbiBmcsOocmUsIGwnaG9tbWUuIjwvZW0+PC9ibG9ja3F1b3RlPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODU2IiBzcmM9InRleGNvY28tMTAuanBnIiBhbHQ9IlRleGNvY28gKDEwKSIgd2lkdGg9IjE0MDAiIGhlaWdodD0iOTI3IiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODU1IiBzcmM9InRleGNvY28tOC5qcGciIGFsdD0iVGV4Y29jbyAoOCkiIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjkyNyIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTg1NCIgc3JjPSJ0ZXhjb2NvLTcuanBnIiBhbHQ9IlRleGNvY28gKDcpIiB3aWR0aD0iNzk1IiBoZWlnaHQ9IjEyMDAiIC8+Cgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE4NTMiIHNyYz0idGV4Y29jby02LmpwZyIgYWx0PSJUZXhjb2NvICg2KSIgd2lkdGg9IjE0MDAiIGhlaWdodD0iOTI3IiAvPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODUyIiBzcmM9InRleGNvY28tNS5qcGciIGFsdD0iVGV4Y29jbyAoNSkiIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjkyNyIgLz4KCjxwIGFsaWduPSJjZW50ZXIiPkVkd2luPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODUxIiBzcmM9InRleGNvY28tNC5qcGciIGFsdD0iVGV4Y29jbyAoNCkiIHdpZHRoPSI3OTUiIGhlaWdodD0iMTIwMCIgLz48L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj5BdSBsb2luLCBsYSB2aWxsZSBkZSBUZXhjb2NvPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODUwIiBzcmM9InRleGNvY28tMy5qcGciIGFsdD0iVGV4Y29jbyAoMykiIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjkyNyIgLz48L3A+Cgo8cCBhbGlnbj0iY2VudGVyIj5VbmUgc2N1bHB0dXJlIHZpc2libGUgc3VyIHVuIHJvY2hlciwgc2FucyBs4oCZYWlkZSBk4oCZRWR3aW4sIG5vdXMgbmUgbOKAmWF1cmlvbnMgamFtYWlzIHRyb3V2w6llPC9wPgoKPHAgYWxpZ249ImNlbnRlciI+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xODYzIiBzcmM9InRleGNvY28tMi5qcGciIGFsdD0iVGV4Y29jbyAoMikiIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjkyNyIgLz48L3A+CgpQdWlzIG5vdXMgc29tbWVzIGFsbMOpcyB2b2lyIHVuIGF1dHJlIGFtaSBkZSBKb3NhZmF0IHF1aSBhIGxlIGRvbiBkZSB0cm91dmVyIGRlcyBwaWVycmVzIHByw6loaXNwYW5pcXVlcyBhdmVjIGRlcyBmb3JtZXMgYWJzb2x1bWVudCBtYWduaWZpcXVlc8KgOiBwaWVycmVzIGRlIGNyaXN0YWwgZGUgcm9jaGUgdGFpbGzDqWUsIGRlIGphZGUsIGRlIHF1YXJ0eiwgcGnDqGNlcyBlbiB0ZXJyZSBjdWl0ZeKApiB1biBtb21lbnQgaW1wcmVzc2lvbm5hbnQgZXQgbXlzdGlxdWUgcG91ciBjbG9yZSBjZXR0ZSBiZWxsZSBqb3VybsOpZS4KCkV0IHBvdXIgZmluaXIsIHVuIHJlcG9ydGFnZSBzdXIgbGUgVGV0emNvdHppbmNvLgoKaHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj1KRWU2OHhlWFE0dwoK
+---
+title: "Texcoco : Tetzcotzinco et Chapingo"
+date: 2017-11-27
+cover: photo-8.jpg
+voyages:
+  - Mexique 2017
+lieux:
+  - Texcoco
+  - Chapingo
+---
+
+
+<a href="https://es.wikipedia.org/wiki/Tetzcuco">Texcoco</a>, ou Tetzcuco, est située à 1 heure à l'ouest de la ville de Mexico. C'est une ville préhispanique où ont vécu les <a href="https://es.wikipedia.org/wiki/Acolhuas">Acolhuas</a> (descendants des Otomis et des Nahuas, ayant acquis une conscience Toltèque, d'où une certaine confusion dans les différentes sources d'information expliquant leur origine). On y trouve le site des jardins de Nezahualcoyotl au <a href="https://es.wikipedia.org/wiki/Tezcutzingo">Tetzcotzinco</a>. C’est aussi la ville où siègent l’université de Chapingo et le <a href="http://Colegio de Postgraduados">Colegio de Postgraduados</a> (Colpos, les troisièmes cycles de Chapingo), deux écoles d’agronomie qui m’ont marqué au niveau professionnel.
+
+Nous y serons reçus par un ami de Josafat, Edwin, sa femme et sa belle mère. Josafat est le copain qui va nous recevoir en Colombie avec lequel j’ai fait mes études au Colpos à Puebla.
+
+<strong>Université de Chapingo
+
+</strong>
+
+L’Université Autonome de Chapingo a formé des milliers d’agronomes mexicains depuis 1854, avant la révolution mexicaine. Au début, elle était plutôt orientée grandes exploitations agricoles, les Haciendas, et modernisation agricole. Elle a participé activement à la réforme agraire mexicaine et au processus de répartition des terres aux petits paysans indigènes entre 1920 et 1970. De 70 à aujourd’hui, Chapingo intègre l’agroécologie et une vision plus durable et sociale de l’agriculture en réponse à la remise en question de la révolution verte (le boom de l’utilisation des produits chimiques dans l’agriculture dans les années 60).
+
+Dans les années 70 elle a commencé à intégrer des étudiants de tout niveau social. Les étudiants y sont logés, nourris et blanchis. En contrepartie, ils doivent avoir un niveau académique d’excellence. Chapingo compte près de 10 000 étudiants, c’est une petite ville universitaire très à l’américaine, avec ses dortoirs, cantines…
+
+Si je vous parle de cette université, c’est que bon nombre de mes amis et mes anciens professeurs du Colpos en sont issus, et en général, les étudiants de Chapingo, les Chapingueros sont très fiers de leur école… J'ai beaucoup entendu parler de cette école.
+
+<p align="center">Peinture de Diego Rivera à Chapingo</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1861" src="texcoco-16.jpg" alt="Texcoco (16)" width="795" height="1200" /></p>
+
+<p align="center">L’entrée de l’ex-hacienda, où sont visibles les peintures de Diego Rivera dans la Chapelle Riberiana (fermée lors de notre visite à cause du séisme)</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1864" src="texcoco-1.jpg" alt="Texcoco (1)" width="768" height="1024" /></p>
+
+<p align="center">Une salle de congrès</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1860" src="texcoco-15.jpg" alt="Texcoco (15)" width="1400" height="928" /></p>
+
+<p align="center"><img class="alignnone size-full wp-image-1862" src="texcoco-17.jpg" alt="Texcoco (17)" width="1024" height="768" /></p>
+
+<p align="center"><img class="alignnone size-full wp-image-1857" src="texcoco-11.jpg" alt="Texcoco (11)" width="795" height="1200" /></p>
+
+<p align="center">La serre tropicale</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1858" src="texcoco-12.jpg" alt="Texcoco (12)" width="795" height="1200" /></p>
+
+<p align="center">Itzayana tenant un Gecko</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1859" src="texcoco-14.jpg" alt="Texcoco (14)" width="795" height="1200" /></p>
+
+<h1>Tetzcotzinco</h1>
+
+Nous visiterons les jardins de Nezahualcoyotl situés sur la montagne Tetzcotzinco, un jardin botanique avec un système d’irrigation très perfectionné, le premier d’Amérique (construit entre 1480 et 1521). Ces jardins impériaux étaient voués à la contemplation, à la collecte de plantes médicinales et comme encyclopédie de la flore préhispanique. Le lieu était dédié au dieu de la pluie, Tlaloc. De nombreux bains permettaient aux rois, aux intellectuels et aux poètes de se prélasser devant un paysage magnifique (on s’y verrait bien). Cela a notamment inspiré un peintre mexicain, José María Velasco qui a peint une toile : les Bains de Nezahualcoyotl. Un système hydraulique permettait d’amener l’eau sur cette montagne et la répartir, avec des cascades artificielles pour créer des environnements à l’hygrométrie élevée.
+
+<figure><img class=" aligncenter" title="Baño de Nezahualcoyotl, 1878 - Jose Maria Velasco" src="photo-8.jpg" alt="Baño de Nezahualcoyotl, 1878 - Jose Maria Velasco" width="464" height="600" /><figcaption>Baño de Nezahualcoyotl, JM Velasco 1878</figcaption></figure>
+
+Ce qui choque, c'est l'absence totale de surveillance dans un site qui était un peu "l'Harvard préhispanique" pour reprendre l'expression de Josafat, où de nombreux intellectuels, artistes et philosophes se réunissaient. Nezahualcoyotl avait réussi à avoir de bonnes relations avec les aztèques, très belliqueux en réalisant un accord commercial.
+
+Voici un poème de Nezahualcoyotl :
+
+<blockquote>“<i>Amo el canto del cenzontle,</i><i>pájaro de cuatrocientas voces,</i><i>amo el color del jade y </i><i>el enervante perfume de las flores,</i><i>pero amo más a mi hermano, el hombre.</i>”
+
+<em>"J'aime le chant du cenzontle, oiseau aux quatre-cents voix, j'aime la couleur du jade et le parfum excitant des fleurs, mais j'aime encore plus mon frère, l'homme."</em></blockquote>
+
+<img class="alignnone size-full wp-image-1856" src="texcoco-10.jpg" alt="Texcoco (10)" width="1400" height="927" />
+
+<img class="alignnone size-full wp-image-1855" src="texcoco-8.jpg" alt="Texcoco (8)" width="1400" height="927" />
+
+<img class="alignnone size-full wp-image-1854" src="texcoco-7.jpg" alt="Texcoco (7)" width="795" height="1200" />
+
+<img class="alignnone size-full wp-image-1853" src="texcoco-6.jpg" alt="Texcoco (6)" width="1400" height="927" />
+
+<img class="alignnone size-full wp-image-1852" src="texcoco-5.jpg" alt="Texcoco (5)" width="1400" height="927" />
+
+<p align="center">Edwin</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1851" src="texcoco-4.jpg" alt="Texcoco (4)" width="795" height="1200" /></p>
+
+<p align="center">Au loin, la ville de Texcoco</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1850" src="texcoco-3.jpg" alt="Texcoco (3)" width="1400" height="927" /></p>
+
+<p align="center">Une sculpture visible sur un rocher, sans l’aide d’Edwin, nous ne l’aurions jamais trouvée</p>
+
+<p align="center"><img class="alignnone size-full wp-image-1863" src="texcoco-2.jpg" alt="Texcoco (2)" width="1400" height="927" /></p>
+
+Puis nous sommes allés voir un autre ami de Josafat qui a le don de trouver des pierres préhispaniques avec des formes absolument magnifiques : pierres de cristal de roche taillée, de jade, de quartz, pièces en terre cuite… un moment impressionnant et mystique pour clore cette belle journée.
+
+Et pour finir, un reportage sur le Tetzcotzinco.
+
+https://www.youtube.com/watch?v=JEe68xeXQ4w
+
