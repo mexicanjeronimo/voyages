@@ -1,1 +1,28 @@
-LS0tCnRpdGxlOiAiSXhtaXF1aWxwYW4gLSBiYWxuZWFyaW8gXCJMYXMgQ3Vldml0YXNcIiIKZGF0ZTogMjAxNy0xMS0wNgp2b3lhZ2VzOgogIC0gTWV4aXF1ZSAyMDE3CmxpZXV4OgogIC0gSXhtaXF1aWxwYW4KLS0tCgoKTCfDqXRhdCBkJ0hpZGFsZ28gcHLDqXNlbnRlIHVuIG5vbWJyZSBpbXByZXNzaW9ubmFudCBkZSBzb3VyY2VzIGQnZWF1eCBjaGF1ZGVzLCBhcHBlbMOpZXMgaWNpIGJhaW5zIHRoZXJtYXV4LiBFbiBlc3NheWFudCBlbiB2YWluIGQnYWxsZXIgw6AgVG9sYW50b25nbywgcGFyIG1hbnF1ZSBkZSB0ZW1wcywgZCdhcmdlbnQgZXQgZGUgdHJhbnNwb3J0cyBkaXNwb25pYmxlcywgbm91cyBub3VzIHNvbW1lcyByYWJhdHR1cyBzdXIgbGUgc2l0ZSAiTGFzIEN1ZXZpdGFzIiwgcXVpIGEgcHJpb3JpIGVzdCBjZXJ0aWZpw6kgIjxlbT5QYXJhw61zbyBJbmTDrWdlbmE8L2VtPiIuIEplIG4nYWkgcGFzIGVuY29yZSBzYWlzaSB0b3V0ZSBsYSB0ZW5ldXIgZGUgY2V0dGUgY2VydGlmaWNhdGlvbiwgbWFpcyBlZmZlY3RpdmVtZW50LCBsZSBzaXRlIGEgbCdhaXIgZCfDqnRyZSBnw6lyw6kgcGFyIHBsdXNpZXVycyBmYW1pbGxlcyBxdWkgaGFiaXRlbnQgYXV0b3VyIGR1IHNpdGUgZXQgdmVuZGVudCB1biBwZXUgZGUgdG91dCAobm91cnJpdHVyZSwgdsOqdGVtZW50cywgYm91w6llcy4uLikuCgrwn5ONIDxhIGhyZWY9Imh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vbWFwcy9zZWFyY2gvP2FwaT0xJnF1ZXJ5PUl4bWlxdWlscGFuJTJDJTIwRXN0YWRvJTIwZGUlMjBIaWRhbGdvJTJDJTIwTSVDMyVBOXhpY28iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj5Hb29nbGUgTWFwczwvYT4KCiZuYnNwOwoKTCdlYXUgw6AgMzUgZGVncsOpcywgZXQgbGVzIHBldGl0ZXMgZ3JvdHRlcyBkJ2/DuSBlbGxlIHNvcnQgc2UgcHLDqnRlbnQgw6AgdW4gYm9uIHJlcG9zLiBFbiBwbHVzLCB1biBsdW5kaSwgaWwgbid5IGEgcGFzIGdyYW5kIG1vbmRlIGV0IG9uIHByb2ZpdGVyYSBwbGVpbmVtZW50IGR1IHNpdGUuCgpBdHRlbnRpb24gdG91dCBkZSBtw6ptZSwgbGVzIGFjdGVzICJpbW1vcmF1eCIgc29udCBpbnRlcmRpdHMgKGlscyB5IHZvbnQgZm9ydCBzdXIgbGUgdm9jYWJ1bGFpcmUpLgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNjkyIiBzcmM9ImltZ18yMDE3MTEwNl8xMzIxMzMwNjgtbGFyZ2UuanBnIiBhbHQ9IklNR18yMDE3MTEwNl8xMzIxMzMwNjggKExhcmdlKSIgd2lkdGg9IjE0NDAiIGhlaWdodD0iMTA4MCIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTY5MyIgc3JjPSJyaW1nMzUwMi1sYXJnZS5qcGciIGFsdD0iUklNRzM1MDIgKExhcmdlKSIgd2lkdGg9IjE0NDAiIGhlaWdodD0iMTA4MCIgLz4KCjxmaWd1cmU+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNjk0IiBzcmM9InJpbWczNTEwLWxhcmdlLmpwZyIgYWx0PSJSSU1HMzUxMCAoTGFyZ2UpIiB3aWR0aD0iMTA3MiIgaGVpZ2h0PSIxNDQwIiAvPjxmaWdjYXB0aW9uPkN1aXQgY29tbWUgdW4gaG9tYXJkPC9maWdjYXB0aW9uPjwvZmlndXJlPgoKJm5ic3A7Cgo=
+---
+title: "Ixmiquilpan - balneario \"Las Cuevitas\""
+date: 2017-11-06
+voyages:
+  - Mexique 2017
+lieux:
+  - Ixmiquilpan
+---
+
+
+L'état d'Hidalgo présente un nombre impressionnant de sources d'eaux chaudes, appelées ici bains thermaux. En essayant en vain d'aller à Tolantongo, par manque de temps, d'argent et de transports disponibles, nous nous sommes rabattus sur le site "Las Cuevitas", qui a priori est certifié "<em>Paraíso Indígena</em>". Je n'ai pas encore saisi toute la teneur de cette certification, mais effectivement, le site a l'air d'être géré par plusieurs familles qui habitent autour du site et vendent un peu de tout (nourriture, vêtements, bouées...).
+
+📍 <a href="https://www.google.com/maps/search/?api=1&query=Ixmiquilpan%2C%20Estado%20de%20Hidalgo%2C%20M%C3%A9xico" target="_blank" rel="noopener">Google Maps</a>
+
+&nbsp;
+
+L'eau à 35 degrés, et les petites grottes d'où elle sort se prêtent à un bon repos. En plus, un lundi, il n'y a pas grand monde et on profitera pleinement du site.
+
+Attention tout de même, les actes "immoraux" sont interdits (ils y vont fort sur le vocabulaire).
+
+<img class="alignnone size-full wp-image-1692" src="img_20171106_132133068-large.jpg" alt="IMG_20171106_132133068 (Large)" width="1440" height="1080" />
+
+<img class="alignnone size-full wp-image-1693" src="rimg3502-large.jpg" alt="RIMG3502 (Large)" width="1440" height="1080" />
+
+<figure><img class="alignnone size-full wp-image-1694" src="rimg3510-large.jpg" alt="RIMG3510 (Large)" width="1072" height="1440" /><figcaption>Cuit comme un homard</figcaption></figure>
+
+&nbsp;
+
