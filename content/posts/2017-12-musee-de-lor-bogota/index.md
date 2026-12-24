@@ -1,16 +1,1 @@
----
-title: "Musée de l'or, Bogota"
-date: 2017-12-13
----
-
-
-Le musée de l'or de Bogota nous a émerveillé de par la qualité globale du musée mais aussi l'état des pièces d'or, de bronze, d'os et de poteries sculptées représentant les différentes cultures préhispaniques des Andes Colombiennes et une partie du processus colonial. On y voit notamment comment les orfèvres de l'époque procédaient via la reconstitution contemporaine des techniques employées en vidéo. L'or se conservant parfaitement, nous avons eu l'occasion de voir des pièces dans un état presque sorti du moule.
-
-<a href="https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27or">Pour en savoir plus...</a>
-
-
-
-&nbsp;
-
-&nbsp;
-
+LS0tCnRpdGxlOiAiTXVzw6llIGRlIGwnb3IsIEJvZ290YSIKZGF0ZTogMjAxNy0xMi0xMwp2b3lhZ2VzOgogIC0gQ29sb21iaWUgMjAxNwpsaWV1eDoKICAtIEJvZ290YQogIC0gTXVzw6llIGRlIGwnb3IKLS0tCgoKTGUgbXVzw6llIGRlIGwnb3IgZGUgQm9nb3RhIG5vdXMgYSDDqW1lcnZlaWxsw6kgZGUgcGFyIGxhIHF1YWxpdMOpIGdsb2JhbGUgZHUgbXVzw6llIG1haXMgYXVzc2kgbCfDqXRhdCBkZXMgcGnDqGNlcyBkJ29yLCBkZSBicm9uemUsIGQnb3MgZXQgZGUgcG90ZXJpZXMgc2N1bHB0w6llcyByZXByw6lzZW50YW50IGxlcyBkaWZmw6lyZW50ZXMgY3VsdHVyZXMgcHLDqWhpc3BhbmlxdWVzIGRlcyBBbmRlcyBjb2xvbWJpZW5uZXMgZXQgdW5lIHBhcnRpZSBkdSBwcm9jZXNzdXMgY29sb25pYWwuIE9uIHkgdm9pdCBub3RhbW1lbnQgY29tbWVudCBsZXMgb3Jmw6h2cmVzIGRlIGwnw6lwb3F1ZSBwcm9jw6lkYWllbnQgdmlhIGxhIHJlY29uc3RpdHV0aW9uIGNvbnRlbXBvcmFpbmUgZGVzIHRlY2huaXF1ZXMgZW1wbG95w6llcyBlbiB2aWTDqW8uIEwnb3Igc2UgY29uc2VydmFudCBwYXJmYWl0ZW1lbnQsIG5vdXMgYXZvbnMgZXUgbCdvY2Nhc2lvbiBkZSB2b2lyIGRlcyBwacOoY2VzIGRhbnMgdW4gw6l0YXQgcHJlc3F1ZSBzb3J0aSBkdSBtb3VsZS4KCjxhIGhyZWY9Imh0dHBzOi8vZnIud2lraXBlZGlhLm9yZy93aWtpL011cyVDMyVBOWVfZGVfbCUyN29yIj5Qb3VyIGVuIHNhdm9pciBwbHVzLi4uPC9hPgoKCgombmJzcDsKCiZuYnNwOwoK
