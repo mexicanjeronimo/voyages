@@ -1,1 +1,34 @@
-LS0tCnRpdGxlOiAiwqFQYWlsYSEgb3UgQ2xhcm8gZXQgbGUgc2VydmljZSB0w6lsw6lwaG9uaXF1ZSBwYXMgdHLDqHMgXCJjbGFyb1wiIgpkYXRlOiAyMDE3LTEyLTIwCnZveWFnZXM6CiAgLSBDb2xvbWJpZSAyMDE3CmxpZXV4OgogIC0gQm9nb3RhCi0tLQoKCjxpPlBhaWxhIDwvaT5zaWduaWZpZSBlbiBDb2xvbWJpZSBxdSd1biBwcm9jZXNzdXMgbidhYm91dGl0IHBhcywgbWFsZ3LDqSB0b3VzIGxlcyBlZmZvcnRzIGZvdXJuaXMgcG91ciB5IGFycml2ZXIuIMOHYSBzJ2FwcGxpcXVlIMOpdmlkZW1tZW50IGF1eCBxdWVzdGlvbnMgYWRtaW5pc3RyYXRpdmVzLgoKUG91ciBtb24gc8Opam91ciBlbiBDb2xvbWJpZSBqJ2FpIGFjaGV0w6kgdW5lIHB1Y2UgU0lNIGRlICJDbGFybyIgKGNvbXBhZ25pZSBhcHBhcnRlbmFudCDDoCBDYXJsb3MgU2xpbSwgbGUgTWV4aWNhaW4gZGFucyBsZSB0b3AgNiBkZXMgcGx1cyByaWNoZXMgZHUgbW9uZGUsIHF1aSBhIHByb2ZpdMOpIGRlIGxhIHByaXZhdGlzYXRpb24gZGUgbGEgY29tcGFnbmllIG1leGljYWluZSBkZXMgdMOpbMOpcGhvbmVzIFRlbG1leCksIGF2ZWMgdW4gbnVtw6lybyB0w6lsw6lwaG9uaXF1ZSBjb2xvbWJpZW4gZXQgdW4gYWNjw6hzIGludGVybmV0IHBvdXIgdW4gbW9pcyByZW5vdXZlbGFibGUgcGFyIHBhaWVtZW50IGRhbnMgbidpbXBvcnRlIHF1ZWxsZSBhZ2VuY2UuCgpMYSBsb2kgY29sb21iaWVubmUgaW1wb3NlIGwnaWRlbnRpZmljYXRpb24gZGUgY2hhcXVlIHBlcnNvbm5lLiBKZSBwcm9jw6hkZSBkb25jIMOgIGNldHRlIGlkZW50aWZpY2F0aW9uIHBhciB0w6lsw6lwaG9uZS4gSidlbnZvaWUgbWVzIGNvb3Jkb25uw6llcyBkZSBwYXNzZXBvcnQsIG1vbiBJTUVJIG91IGlkZW50aXTDqSBkdSB0w6lsw6lwaG9uZS4uLiBMYSBwcm9jw6lkdXJlIGNsYXNzaXF1ZSBuZSBmb25jdGlvbm5lIHBhcy4gSmUgdmFpcyBzdXIgbGUgc2l0ZSB3ZWIsIHRlbnRlIGxhIHNlY29uZGUgb3B0aW9uIGQnaWRlbnRpZmljYXRpb24sIGlkZW0uCgpKZSB2YWlzIHVuZSBmb2lzLCBkZXV4IGZvaXMsIHRyb2lzIGZvaXMgZGFucyB1biBjZW50cmUgZCdhdHRlbnRpb24gQ2xhcm8sIGF2ZWMgZmlsZSBkJ2F0dGVudGUgaW50ZXJtaW5hYmxlIHF1YW5kIGlsIGVzdCBxdWVzdGlvbiBkZSBxdWVzdGlvbm5lci4gSmUgcmFtw6huZXJhaSBsYSBmYWN0dXJlIGR1IHTDqWzDqXBob25lLCBjZWxsZSBkZSBsJ2FjaGF0IGRlIGxhIHB1Y2UsIG1vbiBwYXNzZXBvcnQuLi4KCjHDqHJlIGV4cGxpY2F0aW9uIHRlY2huaXF1ZSA6IGxlcyBzZXJ2ZXVycyBzb250IHNhdHVyw6lzIGV0IGxhIHByb2PDqWR1cmUgdmlhIHTDqWzDqXBob25lIG5lIG1hcmNoZSBwYXMKCjLDqG1lIGV4cGxpY2F0aW9uIDogbWEgbGlnbmUgZXN0IGF1IG5vbSBkJ3VuZSBhdXRyZSBwZXJzb25uZSwgbWFpcyBjb21tZSBqJ2FpIHJhbWVuw6kgdG91cyBsZXMganVzdGlmaWNhdGlmcywgb24gbWUgZGl0IHF1ZSBjZSBzZXJhIHLDqWdsw6ksIHF1ZSBqZSBwZXV4IHJlbnRyZXIgY2hleiBtb2kuCgpKZSByZcOnb2lzIHVuIMOpbmnDqG1lIG1lc3NhZ2UgbWUgZGVtYW5kYW50IGRlIG0nZW5yZWdpc3RyZXIg8J+YpS4KCk1lcyBhbWlzIG1lIGRpc2VudCAicGFpbGEiLCBsZSBtaWV1eCBlc3QgZGUgbmUgcGFzIHPigJlhY2hhcm5lciBldCBzZSByw6lzaWduZXIgw6AgYWNoZXRlciB1bmUgYXV0cmUgU0lNLgoKSmUgZmluaXMgcGFyIGRlbWFuZGVyIGVuIGxpZ25lIHVuZSBmZXVpbGxlIGRlIHLDqWNsYW1hdGlvbiBlbiBleHBsaXF1YW50IG1vbiBwcm9ibMOobWUuCgozw6htZSBleHBsaWNhdGlvbiA6IGplIHN1aXMgw6l0cmFuZ2VyLCBhdmVjIHVuIHBhc3NlcG9ydCwgaWwgbidlc3QgcGFzIHBvc3NpYmxlIGRlIGZhaXJlIGxhIGTDqW1hcmNoZSDDoCBtb2lucyBkJ2F2b2lyIHVuIHZpc2EuIEV0IGzDoCBpbHMgbWUgcHJvcG9zZW50IGRlIGRlbWFuZGVyIMOgIGRlcyBhbWlzIGQnZW5yZWdpc3RyZXIgbGEgU0lNIMOgIGxldXIgbm9tIT8KClBhciBwZXVyIGRlIHBlcmRyZSBlbmNvcmUgZHUgdGVtcHMsIGplIG5lIHZhaXMgcGFzIGxlIGZhaXJlLCBqZSByYWNow6h0ZXJhaSB1bmUgYXV0cmUgU0lNIGVuIHByb2ZpdGFudCBkZSAzIHNlbWFpbmVzIGxpbWl0ZSBwb3VyIHMnZW5yZWdpc3RyZXIgYXZhbnQgYmxvY2FnZSBkZSBsYSBsaWduZS4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMjA3OSIgc3JjPSJodHRwczovL3dlamVyb3Mud29yZHByZXNzLmNvbS93cC1jb250ZW50L3VwbG9hZHMvMjAxNy8xMi9jbGFyby5qcGciIGFsdD0iQ2xhcm8iIHdpZHRoPSIxNzAwIiBoZWlnaHQ9IjExMzMiIC8+Cgo=
+---
+title: "¡Paila! ou Claro et le service téléphonique pas très \"claro\""
+date: 2017-12-20
+voyages:
+  - Colombie 2017
+lieux:
+  - Bogota
+---
+
+
+<i>Paila </i>signifie en Colombie qu'un processus n'aboutit pas, malgré tous les efforts fournis pour y arriver. Ça s'applique évidemment aux questions administratives.
+
+Pour mon séjour en Colombie j'ai acheté une puce SIM de "Claro" (compagnie appartenant à Carlos Slim, le Mexicain dans le top 6 des plus riches du monde, qui a profité de la privatisation de la compagnie mexicaine des téléphones Telmex), avec un numéro téléphonique colombien et un accès internet pour un mois renouvelable par paiement dans n'importe quelle agence.
+
+La loi colombienne impose l'identification de chaque personne. Je procède donc à cette identification par téléphone. J'envoie mes coordonnées de passeport, mon IMEI ou identité du téléphone... La procédure classique ne fonctionne pas. Je vais sur le site web, tente la seconde option d'identification, idem.
+
+Je vais une fois, deux fois, trois fois dans un centre d'attention Claro, avec file d'attente interminable quand il est question de questionner. Je ramènerai la facture du téléphone, celle de l'achat de la puce, mon passeport...
+
+1ère explication technique : les serveurs sont saturés et la procédure via téléphone ne marche pas
+
+2ème explication : ma ligne est au nom d'une autre personne, mais comme j'ai ramené tous les justificatifs, on me dit que ce sera réglé, que je peux rentrer chez moi.
+
+Je reçois un énième message me demandant de m'enregistrer 😥.
+
+Mes amis me disent "paila", le mieux est de ne pas s’acharner et se résigner à acheter une autre SIM.
+
+Je finis par demander en ligne une feuille de réclamation en expliquant mon problème.
+
+3ème explication : je suis étranger, avec un passeport, il n'est pas possible de faire la démarche à moins d'avoir un visa. Et là ils me proposent de demander à des amis d'enregistrer la SIM à leur nom!?
+
+Par peur de perdre encore du temps, je ne vais pas le faire, je rachèterai une autre SIM en profitant de 3 semaines limite pour s'enregistrer avant blocage de la ligne.
+
+<img class="alignnone size-full wp-image-2079" src="https://wejeros.wordpress.com/wp-content/uploads/2017/12/claro.jpg" alt="Claro" width="1700" height="1133" />
+
