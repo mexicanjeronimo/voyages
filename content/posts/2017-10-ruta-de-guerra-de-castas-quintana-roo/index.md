@@ -1,22 +1,27 @@
 ---
 title: "Ruta de guerra de castas, Quintana Roo"
 date: 2017-10-11
+voyages:
+  - "Mexique 2017"
+lieux:
+  - "José María Morelos"
+  - "Tihosuco"
 ---
 
 
-Nous continuerons notre périple depuis Mani vers José Maria Morelos sur la route du chicle, la gomme qui était extraite du chicozapote. A José Maria Morelos nous seront accueillis par Alfredo, mon ami Mexicain de longue date (maitre de stage puis amis et collègue) et Silvia sa copine qui travaille à l'université interculturelle en tourisme rural.
+Nous continuerons notre périple depuis Mani vers José María Morelos sur la route du chicle, la gomme qui était extraite du chicozapote. À José María Morelos nous serons accueillis par Alfredo, mon ami Mexicain de longue date (maitre de stage puis amis et collègue) et Silvia sa copine qui travaille à l'université interculturelle en tourisme rural.
 
-Nous aurons la chance de partager une journée ensemble pour connaitre la route de la <a href="https://fr.wikipedia.org/wiki/Guerre_des_castes">guerre des castes</a>, la rébellion des mayas contre le joug espagnol qui commença en 1846 et termina formellement en 1902.
+Nous aurons la chance de partager une journée ensemble pour connaitre la route de la <a href="https://fr.wikipedia.org/wiki/Guerre_des_castes">guerre des castes</a>, la rébellion des mayas contre le joug espagnol qui commença en 1846 et prit fin formellement en 1902.
 
-D'un point de vue historique, les mayas étaient exploités par les espagnols (qui n'ont pas été renvoyés dans cet état peu accessible du mexique suite à la guerre d'indépendance de 1821) et les caciques mayas : interdiction de sortir des plantations et fermes (tabac, canne à sucre, riz, sisal et élevage...), la "tienda de raya" (ils étaient payés en jetons qu'ils ne pouvaient utiliser que dans les magasins des exploitants), salaires misérables, taxes et dettes irremboursables et bien sur, ségrégation. La goutte qui a fait déborder le vase, c'est qu'ils ont été utilisé comme chair à canon par le gouverneur Santiago Mendez dans la guerre d'indépendance du Yucatan. En 1847, le Mexique était dans une situation de caos politique car en guerre contre les États Unis. Santiago Mendez y a vu une possibilité d'acquérir l'indépendance de cet état peu connecté avec le reste du pays.
+D'un point de vue historique, les mayas étaient exploités par les Espagnols (qui n'ont pas été renvoyés dans cet état peu accessible du Mexique suite à la guerre d'indépendance de 1821) et les caciques mayas : interdiction de sortir des plantations et fermes (tabac, canne à sucre, riz, sisal et élevage...), la "tienda de raya" (ils étaient payés en jetons qu'ils ne pouvaient utiliser que dans les magasins des exploitants), salaires misérables, taxes et dettes irremboursables et bien sûr, ségrégation. La goutte qui a fait déborder le vase, c'est qu'ils ont été utilisés comme chair à canon par le gouverneur Santiago Mendez dans la guerre d'indépendance du Yucatan. En 1847, le Mexique était dans une situation de chaos politique car en guerre contre les États-Unis. Santiago Mendez y a vu une possibilité d'acquérir l'indépendance de cet état peu connecté avec le reste du pays.
 
 <img class="mw-mmv-final-image jpg" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Guerra_de_Castas.JPG/800px-Guerra_de_Castas.JPG" alt="" width="416" height="554" />
 
-Au musé de la Guerra de Castas de Tihosuco, nous avons eu la chance de connaitre mieux cet épisode important de l'histoire du Yucatan, assez similaire aux conflits Zapatistes d'ailleurs. Trois leaders mayas ont eu une influence notable : <a title="Manuel Antonio Ay" href="https://es.wikipedia.org/wiki/Manuel_Antonio_Ay">Manuel Antonio Ay</a>, <a title="Cacique" href="https://es.wikipedia.org/wiki/Cacique">cacique</a> de <a title="Chichimilá" href="https://es.wikipedia.org/wiki/Chichimil%C3%A1">Chichimilá</a>; <a title="Cecilio Chi" href="https://es.wikipedia.org/wiki/Cecilio_Chi">Cecilio Chi</a> cacique de Tepich, et <a title="Jacinto Pat" href="https://es.wikipedia.org/wiki/Jacinto_Pat">Jacinto Pat</a> hacendado et cacique de <a title="Tihosuco" href="https://es.wikipedia.org/wiki/Tihosuco">Tihosuco</a>.
+Au musée de la Guerra de Castas de Tihosuco, nous avons eu la chance de connaitre mieux cet épisode important de l'histoire du Yucatán, assez similaire aux conflits Zapatistes d'ailleurs. Trois leaders mayas ont eu une influence notable : <a title="Manuel Antonio Ay" href="https://es.wikipedia.org/wiki/Manuel_Antonio_Ay">Manuel Antonio Ay</a>, <a title="Cacique" href="https://es.wikipedia.org/wiki/Cacique">cacique</a> de <a title="Chichimilá" href="https://es.wikipedia.org/wiki/Chichimil%C3%A1">Chichimilá</a>; <a title="Cecilio Chi" href="https://es.wikipedia.org/wiki/Cecilio_Chi">Cecilio Chi</a> cacique de Tepich, et <a title="Jacinto Pat" href="https://es.wikipedia.org/wiki/Jacinto_Pat">Jacinto Pat</a> hacendado et cacique de <a title="Tihosuco" href="https://es.wikipedia.org/wiki/Tihosuco">Tihosuco</a>.
 
-En nombre supérieur et avec la capacité de se cacher dans la jungle, les mayas remporteront plusieurs victoires et prises de villes et villages contre les autorités métisses et espagnoles. Mais au moment des semences agricoles, les mayas, pour ne pas mourir de faim, durent retourner dans leurs fermes et, en position de vulnérabilité, furent vaincue.
+En nombre supérieur et avec la capacité de se cacher dans la jungle, les mayas remporteront plusieurs victoires et prises de villes et villages contre les autorités métisses et espagnoles. Mais au moment des semences agricoles, les mayas, pour ne pas mourir de faim, durent retourner dans leurs fermes et, en position de vulnérabilité, furent vaincus.
 
-Cette journée sera organisé par les villageois mayas, formés par les étudiants et Silvia de l'Université Interculturelle de José Maria Morelos.
+Cette journée sera organisée par les villageois mayas, formés par les étudiants et Silvia de l'Université Interculturelle de José Maria Morelos.
 
 <strong>Tihosuco</strong>
 
@@ -24,7 +29,7 @@ La "limpia" par un Chaman
 
 <img class="alignnone size-full wp-image-1092" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8909.jpg" alt="IMGP8909.jpg" width="4928" height="3264" />
 
-Le petit déjeuné traditionnel dans une famille maya : au menu, oeufs à la Chaya (une plante aromatique, salsa de tomate, haricots noirs et tortillas faites à la main)
+Le petit déjeuner traditionnel dans une famille maya : au menu, oeufs à la Chaya (une plante aromatique, salsa de tomate, haricots noirs et tortillas faites à la main)
 
 <img class="alignnone size-full wp-image-1093" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8916.jpg" alt="IMGP8916.jpg" width="4928" height="3264" />
 
@@ -32,7 +37,7 @@ Le petit déjeuné traditionnel dans une famille maya : au menu, oeufs à la Cha
 
 Le musé
 
-Photos des luttes mayas qui ont continués en 1930
+Photos des luttes mayas qui ont continué en 1930
 
 <img class="alignnone size-full wp-image-1095" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8921.jpg" alt="IMGP8921.jpg" width="4928" height="3264" />
 
@@ -60,7 +65,7 @@ Un groupe de rap Maya
 
 <img class="alignnone size-full wp-image-1101" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171011_135057888.jpg" alt="IMG_20171011_135057888.jpg" width="3120" height="4160" />
 
-L'église de Tihosuco, détruite lorsque les autorités mexicaines ont reprise le pouvoir sur le village
+L'église de Tihosuco, détruite lorsque les autorités mexicaines ont repris le pouvoir sur le village
 
 <img class="alignnone size-full wp-image-1108" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171011_133316069_hdr.jpg" alt="IMG_20171011_133316069_HDR.jpg" width="3120" height="4160" />
 
@@ -68,7 +73,7 @@ Les petites bananes délicieuses pour Itzayana et les plus grands
 
 <img class="alignnone size-full wp-image-1102" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171011_140350166.jpg" alt="IMG_20171011_140350166.jpg" width="4160" height="3120" />
 
-Maisons de paille traditionnel bien plus agréables et fraiches que les maisons en ciment
+Maisons de paille traditionnelles bien plus agréables et fraîches que les maisons en ciment
 
 <img class="alignnone size-full wp-image-1103" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8950.jpg" alt="IMGP8950.jpg" width="4928" height="3264" />
 
@@ -76,7 +81,7 @@ Maisons de paille traditionnel bien plus agréables et fraiches que les maisons 
 
 <strong>Salamaca</strong>
 
-Le musé villageois avec ici, des statues retirés de l'église en ruine, avec une représentation naïve d'Adan et Eve. On y trouvera aussi les restes d'un astéroïde qu'ils ont trouvé au fond d'un cratère formé récemment.
+Le musé villageois avec ici, des statues retirées de l'église en ruine, avec une représentation naïve d'Adan et Eve. On y trouvera aussi les restes d'un astéroïde qu'ils ont trouvé au fond d'un cratère formé récemment.
 
 <img class="alignnone size-full wp-image-1105" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8956.jpg" alt="IMGP8956.jpg" width="4928" height="3264" />
 
@@ -104,7 +109,7 @@ Le cenote de Zacalaca d'une profondeur de 45 mètres
 
 <img class="alignnone size-full wp-image-1115" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp8975.jpg" alt="IMGP8975.jpg" width="4928" height="3264" />
 
-Pierre où les mayas faisaient des sacrifices, au abords du Cenote. On discerne une figure de jeune fille gravée.
+Pierre où les mayas faisaient des sacrifices, aux abords du cenote. On discerne une figure de jeune fille gravée.
 
 <img class="alignnone size-full wp-image-1116" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171011_154656679.jpg" alt="IMG_20171011_154656679.jpg" width="4160" height="3120" />
 
@@ -122,7 +127,7 @@ Visite du jardin botanique à l’initiative de M. Bartolome où l'on peut déco
 
 <img class="alignnone size-full wp-image-1120" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/imgp9004.jpg" alt="IMGP9004.jpg" width="3264" height="4928" />
 
-L'échange de semence suite à un atelier avec les étudiants de l'Université Interculturelle
+L'échange de semences suite à un atelier avec les étudiants de l'Université Interculturelle
 
 <img class="alignnone size-full wp-image-1121" src="https://wejeros.wordpress.com/wp-content/uploads/2017/10/img_20171011_172545030.jpg" alt="IMG_20171011_172545030.jpg" width="4160" height="3120" />
 
