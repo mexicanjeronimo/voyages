@@ -238,9 +238,11 @@ function resize(file){
       var c = document.createElement("canvas");
       c.width = w; c.height = h;
       c.getContext("2d").drawImage(img, 0, 0, w, h);
-      resolve(c.toDataURL("image/jpeg", 0.85));
+      var d = c.toDataURL("image/jpeg", 0.85);
+      if (!d || d.length < 100) { reject(new Error("redimensionnement impossible : " + file.name)); return; }
+      resolve(d);
     };
-    img.onerror = reject;
+    img.onerror = function(){ URL.revokeObjectURL(url); reject(new Error("illisible par le navigateur : " + file.name)); };
     img.src = url;
   });
 }
@@ -249,17 +251,33 @@ function dataUrlToBase64(d){ return d.split(",")[1]; }
 $("pfiles").addEventListener("change", function(){
   var list = Array.prototype.slice.call(this.files);
   this.value = "";
+  if (!list.length) return;
+  var okCount = 0, fails = [];
+  log("Traitement de " + list.length + " photo(s)…");
   var chain = Promise.resolve();
-  list.forEach(function(f){
+  list.forEach(function(f, idx){
     chain = chain.then(function(){
+      if (f.type && f.type.indexOf("image/") !== 0){
+        fails.push(f.name + " (pas une image)");
+        return;
+      }
       return resize(f).then(function(d){
         CUR.blocks.push({ type:"img", data: d, src: null, caption: "" });
-        renderBlocks();
+        okCount++;
+        log("Photo " + okCount + "/" + list.length + " prête.", "ok");
+      }, function(e){
+        fails.push(f.name || ("photo " + (idx + 1)));
+        log("Photo ignorée : " + (e && e.message ? e.message : f.name), "err");
       });
     });
   });
-  chain.then(function(){ log(list.length + " photo(s) ajoutée(s) à la fin. Déplacez-les avec ↑ ↓.", "ok"); });
-  chain.catch(function(e){ log("ÉCHEC : " + e.message, "err"); });
+  chain.then(function(){
+    renderBlocks();
+    if (okCount) log(okCount + " photo(s) ajoutée(s) à la fin. Déplacez-les avec ↑ ↓.", "ok");
+    else log("Aucune photo n'a pu être ajoutée.", "err");
+    if (fails.length) log(fails.length + " fichier(s) IGNORÉ(S) : " + fails.join(", ") +
+      ". Astuce : ces fichiers ne sont pas lisibles par le navigateur (format HEIC non converti, vidéo…) : sélectionnez-les depuis la bibliothèque de photos, ou convertissez-les.", "err");
+  });
 });
 
 /* ---------- Blocs ---------- */
