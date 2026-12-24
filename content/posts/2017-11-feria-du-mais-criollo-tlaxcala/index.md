@@ -1,1 +1,38 @@
-LS0tCnRpdGxlOiAiRmVyaWEgZHUgbWHDr3MgXCJjcmlvbGxvXCIgVGxheGNhbGEiCmRhdGU6IDIwMTctMTEtMTcKdm95YWdlczoKICAtIE1leGlxdWUgMjAxNwpsaWV1eDoKICAtIFRsYXhjYWxhCi0tLQoKCkplIG1lIHNvdXZpZW5zIGR1IHRvbiBtb3F1ZXVyIGRlcyBjw6lyw6lhbGllcnMgZGUgUGljYXJkaWUgcXVhbmQgamUgbGV1ciBleHBsaXF1YWlzIHRvdXRlIGxhIGRpdmVyc2l0w6kgZGUgbWHDr3MsIGVuIGNvdWxldXJzLCBzYXZldXJzIGV0IHVzYWdlcyBhdSBNZXhpcXVlLgoKVGxheGNhbGEgZXN0IHVuIGRlcyDDqXRhdHMgZHUgTWV4aXF1ZSBxdWkgcydlc3Qgb3Bwb3PDqSBhdSBuaXZlYXUgcsOpZ2lvbmFsIGF1eCBPR00gZXQgcydlc3QgcHJvbm9uY8OpIGVuIGZhdmV1ciBkZSBsYSBwcm90ZWN0aW9uIGR1IG1hw69zIHBheXNhbiAoPGVtPmNyaW9sbG88L2VtPiksIMOgIGwnaW5zdGFyIGQnYXV0cmVzIMOpdGF0cyBtZXhpY2FpbnMuIEVuIDIwMTEsIFRsYXhjYWxhIGEgdm90w6kgbGEgbG9pIHN1aXZhbnRlLCBkb250IGxlIHRpdHJlIHBhcmxlIGRlIGx1aS1tw6ptZToKCjxibG9ja3F1b3RlPkxvaSBwb3VyIGxhIHByb21vdGlvbiBldCBwcm90ZWN0aW9uIGR1IG1hw69zICI8ZW0+Y3Jpb2xsbzwvZW0+IiAodHJhZGl0aW9ubmVsKSwgcGF0cmltb2luZSBvcmlnaW5lbCwgZW4gZGl2ZXJzaWZpY2F0aW9uIGNvbnN0YW50ZSwgZXQgYWxpbWVudGFpcmUgZGUgbCfDqXRhdCBkZSBUbGF4Y2FsYS48L2Jsb2NrcXVvdGU+CgpFdCBjZSBuJ2VzdCBwYXMgdW4gaGFzYXJkIHNpIFRsYXhjYWxhIGVzdCBzaSBvcmllbnTDqSBwb3VyIGxlIG1hw69zIGNyaW9sbG8gY2FyIGMnZXN0IGxlIGJlcmNlYXUgZGUgbGEgY3VsdHVyZSBkZSBjZXR0ZSBwbGFudGUuCgpMZSAxNyBub3ZlbWJyZSBub3VzIHNvbW1lcyBhbGzDqXMgw6AgdW5lIGZvaXJlIGF1IG1hw69zIHBheXNhbiwgYXZlYyB1bmUgYW1pZSBkdSBDb2xlZ2lvIGRlIFBvc3RncmFkdWFkb3MgZXQgc29uIGNvbXBhZ25vbi4gVW5lIGJlbGxlIG9jY2FzaW9uIGRlIHZvaXIgdG91dGVzIGNlcyBiZWxsZXMgc2VtZW5jZXMgZXQgc291dGVuaXIgY2V0dGUgaW5pdGlhdGl2ZS4gTGVzIHBheXNhbnMgZXV4IGVuIHByb2ZpdGVudCBwb3VyIMOpY2hhbmdlciBkZXMgdmFyacOpdMOpcyBkZSBtYcOvcy4gQ2Ugc29udCBsZXMgc2VtZW5jaWVycyBxdWkgbmUgc29udCBwYXMgY29udGVudHMuCgoKCk9uIHkgdHJvdXZlcmEgw6lnYWxlbWVudCBwbGVpbiBkJ2F1dHJlcyBwcm9kdWl0cyBsb2NhdXggY29tbWUgZHUgbWllbCBkw6lsaWNpZXV4LCBkZXMgZ8OidGVhdXggw6AgbCdhbWFyYW50ZS4uLgoKRW4gYWxsYW50IMOgIGwnw6l2w6huZW1lbnQgbGUgbWF0aW4sIGxlIFBvcG9jYXRlcGV0bCBhIGZhaXQgc29uIHBldGl0IHBldCBjb21tZSBkaXJhaXQgSXR6YXlhbmEuLi4gaW1wcmVzc2lvbm5hbnQgdG91dCBkZSBtw6ptZS4gU2Vsb24gbWVzIGNhbGN1bHMsIGxhIGNvbG9ubmUgZGUgY2VuZHJlIGZhaXQgMiDDoCAzIGttIGRlIGhhdXQuCgo8aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE3ODIiIHNyYz0iaW1ncDAwMjUuanBnIiBhbHQ9IklNR1AwMDI1IiB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI5MjciIC8+CgpMZSBjZW50cmUtdmlsbGUgZGUgVGxheGNhbGEgZXQgbGVzIHBlaW50dXJlcyBkdSBjb3VyYW50ICJtdXJhbGlzdGUiIG1leGljYWluIGRlIDxzcGFuIGNsYXNzPSJzdCI+RGllZ28gUml2ZXJhLCBEYXZpZCBBbGZhcm8gU2lxdWVpcm9zLCBKb3PDqSBDbGVtZW50ZSBPcm96Y28gZXQgRGVzaWRlcmlvIEhlcm7DoW5kZXouIEonZW4gYWkgY2hvaXNpIHVuZSBzdXIgbGUgdGjDqG1lIGR1IG1hw69zLgoKPC9zcGFuPgoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNzkyIiBzcmM9ImltZ3AwMDc2LmpwZyIgYWx0PSJJTUdQMDA3NiIgd2lkdGg9IjE0MDAiIGhlaWdodD0iOTI3IiAvPjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTc5MSIgc3JjPSJpbWdwMDA3NC5qcGciIGFsdD0iSU1HUDAwNzQiIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjkyNyIgLz48aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE3ODMiIHNyYz0iaW1ncDAwMzAuanBnIiBhbHQ9IklNR1AwMDMwIiB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI5MjciIC8+CgpFdCBwb3VyIEl0emF5YW5hLCBpbCB5IGF2YWl0IG3Dqm1lIHVuZSBleHBvc2l0aW9uIFBsYXltb2JpbCBhdmVjIGRlcyBzY8OobmVzIHByw6loaXNwYW5pcXVlcyBhdSBtdXPDqWUgbXVuaWNpcGFsIQoKPGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNzkwIiBzcmM9ImltZ3AwMDYxLmpwZyIgYWx0PSJJTUdQMDA2MSIgd2lkdGg9Ijc5NSIgaGVpZ2h0PSIxMjAwIiAvPgoK
+---
+title: "Feria du maïs \"criollo\" Tlaxcala"
+date: 2017-11-17
+voyages:
+  - Mexique 2017
+lieux:
+  - Tlaxcala
+---
+
+
+Je me souviens du ton moqueur des céréaliers de Picardie quand je leur expliquais toute la diversité de maïs, en couleurs, saveurs et usages au Mexique.
+
+Tlaxcala est un des états du Mexique qui s'est opposé au niveau régional aux OGM et s'est prononcé en faveur de la protection du maïs paysan (<em>criollo</em>), à l'instar d'autres états mexicains. En 2011, Tlaxcala a voté la loi suivante, dont le titre parle de lui-même:
+
+<blockquote>Loi pour la promotion et protection du maïs "<em>criollo</em>" (traditionnel), patrimoine originel, en diversification constante, et alimentaire de l'état de Tlaxcala.</blockquote>
+
+Et ce n'est pas un hasard si Tlaxcala est si orienté pour le maïs criollo car c'est le berceau de la culture de cette plante.
+
+Le 17 novembre nous sommes allés à une foire au maïs paysan, avec une amie du Colegio de Postgraduados et son compagnon. Une belle occasion de voir toutes ces belles semences et soutenir cette initiative. Les paysans eux en profitent pour échanger des variétés de maïs. Ce sont les semenciers qui ne sont pas contents.
+
+
+
+On y trouvera également plein d'autres produits locaux comme du miel délicieux, des gâteaux à l'amarante...
+
+En allant à l'évènement le matin, le Popocatepetl a fait son petit pet comme dirait Itzayana... impressionnant tout de même. Selon mes calculs, la colonne de cendre fait 2 à 3 km de haut.
+
+<img class="alignnone size-full wp-image-1782" src="imgp0025.jpg" alt="IMGP0025" width="1400" height="927" />
+
+Le centre-ville de Tlaxcala et les peintures du courant "muraliste" mexicain de <span class="st">Diego Rivera, David Alfaro Siqueiros, José Clemente Orozco et Desiderio Hernández. J'en ai choisi une sur le thème du maïs.
+
+</span>
+
+<img class="alignnone size-full wp-image-1792" src="imgp0076.jpg" alt="IMGP0076" width="1400" height="927" /><img class="alignnone size-full wp-image-1791" src="imgp0074.jpg" alt="IMGP0074" width="1400" height="927" /><img class="alignnone size-full wp-image-1783" src="imgp0030.jpg" alt="IMGP0030" width="1400" height="927" />
+
+Et pour Itzayana, il y avait même une exposition Playmobil avec des scènes préhispaniques au musée municipal!
+
+<img class="alignnone size-full wp-image-1790" src="imgp0061.jpg" alt="IMGP0061" width="795" height="1200" />
+
