@@ -1,15 +1,1 @@
----
-title: "Hasta luego Mexico"
-date: 2017-11-29
----
-
-
-C’est avec beaucoup d’émotions que nous laissons le Mexique après ces 3 mois passés dans ce magnifique pays. En ce qui me concerne, je m’y verrais bien vivre de nouveau. Je me sens extrêmement chez moi dans ce pays, en mettant de côté bien sur tout ce qui se passe en terme de corruption, violence… mais ce n’est heureusement pas représentatif de ce qu’est le Mexique. Ce qui je pense est problématique, c’est une identité que les Mexicains ont encore du mal à trouver, héritage de la colonisation, mêlé à d’énormes intérêts économiques, et une manne de ressources naturelles : pétrole, argent, or, eau, main d’œuvre bon marché…
-
-Je sens une vrai déchirement. Ce n’est pas facile de vivre entre deux pays si éloignés, je laisse ici une belle partie de ma vie et des personnes très chères, mais aussi une façon de vivre, au jour le jour, moins matérialiste, plus ensoleillée, contrastée, tolérante avec les erreurs, humaine….
-
-Mais Wendolin a les pieds sur terre et on est aussi très bien en France bien sûr, surtout pour la famille, les amis si chers que nous avons et aussi le fait qu’il n’y ai pas autant de violence.
-
-Au revoir les amis, au revoir la famille !!! A bientôt.
-
-
+LS0tCnRpdGxlOiAiSGFzdGEgbHVlZ28gTWV4aWNvIgpkYXRlOiAyMDE3LTExLTI5CnZveWFnZXM6CiAgLSBNZXhpcXVlIDIwMTcKLS0tCgoKQ+KAmWVzdCBhdmVjIGJlYXVjb3VwIGTigJnDqW1vdGlvbnMgcXVlIG5vdXMgbGFpc3NvbnMgbGUgTWV4aXF1ZSBhcHLDqHMgY2VzIDMgbW9pcyBwYXNzw6lzIGRhbnMgY2UgbWFnbmlmaXF1ZSBwYXlzLiBFbiBjZSBxdWkgbWUgY29uY2VybmUsIGplIG3igJl5IHZlcnJhaSBiaWVuIHZpdnJlIGRlIG5vdXZlYXUuIEplIG1lIHNlbnMgZXh0csOqbWVtZW50IGNoZXogbW9pIGRhbnMgY2UgcGF5cywgZW4gbWV0dGFudCBkZSBjw7R0w6kgYmllbiBzdXIgdG91dCBjZSBxdWkgc2UgcGFzc2UgZW4gdGVybWUgZGUgY29ycnVwdGlvbiwgdmlvbGVuY2XigKYgbWFpcyBjZSBu4oCZZXN0IGhldXJldXNlbWVudCBwYXMgcmVwcsOpc2VudGF0aWYgZGUgY2UgcXXigJllc3QgbGUgTWV4aXF1ZS4gQ2UgcXVpIGplIHBlbnNlIGVzdCBwcm9ibMOpbWF0aXF1ZSwgY+KAmWVzdCB1bmUgaWRlbnRpdMOpIHF1ZSBsZXMgTWV4aWNhaW5zIG9udCBlbmNvcmUgZHUgbWFsIMOgIHRyb3V2ZXIsIGjDqXJpdGFnZSBkZSBsYSBjb2xvbmlzYXRpb24sIG3DqmzDqSDDoCBk4oCZw6lub3JtZXMgaW50w6lyw6p0cyDDqWNvbm9taXF1ZXMsIGV0IHVuZSBtYW5uZSBkZSByZXNzb3VyY2VzIG5hdHVyZWxsZXPCoDogcMOpdHJvbGUsIGFyZ2VudCwgb3IsIGVhdSwgbWFpbiBk4oCZxZN1dnJlIGJvbiBtYXJjaMOp4oCmCgpKZSBzZW5zIHVuZSB2cmFpIGTDqWNoaXJlbWVudC4gQ2UgbuKAmWVzdCBwYXMgZmFjaWxlIGRlIHZpdnJlIGVudHJlIGRldXggcGF5cyBzaSDDqWxvaWduw6lzLCBqZSBsYWlzc2UgaWNpIHVuZSBiZWxsZSBwYXJ0aWUgZGUgbWEgdmllIGV0IGRlcyBwZXJzb25uZXMgdHLDqHMgY2jDqHJlcywgbWFpcyBhdXNzaSB1bmUgZmHDp29uIGRlIHZpdnJlLCBhdSBqb3VyIGxlIGpvdXIsIG1vaW5zIG1hdMOpcmlhbGlzdGUsIHBsdXMgZW5zb2xlaWxsw6llLCBjb250cmFzdMOpZSwgdG9sw6lyYW50ZSBhdmVjIGxlcyBlcnJldXJzLCBodW1haW5l4oCmLgoKTWFpcyBXZW5kb2xpbiBhIGxlcyBwaWVkcyBzdXIgdGVycmUgZXQgb24gZXN0IGF1c3NpIHRyw6hzIGJpZW4gZW4gRnJhbmNlIGJpZW4gc8O7ciwgc3VydG91dCBwb3VyIGxhIGZhbWlsbGUsIGxlcyBhbWlzIHNpIGNoZXJzIHF1ZSBub3VzIGF2b25zIGV0IGF1c3NpIGxlIGZhaXQgcXXigJlpbCBu4oCZeSBhaXQgcGFzIGF1dGFudCBkZSB2aW9sZW5jZS4KCkF1IHJldm9pciBsZXMgYW1pcywgYXUgcmV2b2lyIGxhIGZhbWlsbGXCoCEhISBBIGJpZW50w7R0LgoKCg==
