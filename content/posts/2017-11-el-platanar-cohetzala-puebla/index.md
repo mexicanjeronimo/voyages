@@ -1,1 +1,39 @@
-LS0tCnRpdGxlOiAiRWwgUGxhdGFuYXIsIENvaGV0emFsYSwgUHVlYmxhIgpkYXRlOiAyMDE3LTExLTExCnZveWFnZXM6CiAgLSBNZXhpcXVlIDIwMTcKbGlldXg6CiAgLSBFbCBQbGF0YW5hcgogIC0gQ29oZXR6YWxhCi0tLQoKClNpdHXDqSDDoCAzMCBrbSBkZSBsJ8OpcGljZW50cmUgZHUgc8OpaXNtZSBkdSAxOSBzZXB0ZW1icmUgcXVpIGEgZmFpdCBkJ8Opbm9ybWVzIGTDqWfDonRzIMOgIFB1ZWJsYSwgTW9yZWxvcyBldCBkYW5zIGxhIHZpbGxlIGRlIE1leGljbywgbGUgdmlsbGFnZSBFbCBQbGF0YW5hciBlc3QgZm9ydGVtZW50IGFmZmVjdMOpIDogc3VyIDEwMCBmYW1pbGxlcywgNDAgb250IHNvdWZmZXJ0IGRlIGxhIGRlc3RydWN0aW9uIHBhcnRpZWxsZSBvdSB0b3RhbGUgZGUgbGV1ciBtYWlzb24uCgpDJ2VzdCBsw6AgcXVlIGplIHNlcmFpIGludml0w6kgcGFyIHVuIGFtaSBkZSB0cmF2YWlsLCBBYmVsLCBwb3VyIHLDqWFsaXNlciB1biBkaWFnbm9zdGljIGF2ZWMgbGVzIMOpdHVkaWFudHMgZCd1bmUgdW5pdmVyc2l0w6kgZGUgUHVlYmxhLCBsJ0liZXJvLCBldCB1bmUgT05HLCBBeXVkYSBlbiBBY2Npw7NuLgoK8J+TjSA8YSBocmVmPSJodHRwczovL3d3dy5nb29nbGUuY29tL21hcHMvc2VhcmNoLz9hcGk9MSZxdWVyeT1JZ2xlc2lhJTIwZGUlMjBFbCUyMFBsYXRhbmFyJTIwKFNhbiUyMEpvcyVDMyVBOSUyMGVsJTIwUGxhdGFuYXIpJTJDJTIwVW5uYW1lZCUyMFJvYWQlMkMlMjBQdWVibGElMkMlMjBQdWUuJTJDJTIwTSVDMyVBOXhpY28iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj5Hb29nbGUgTWFwczwvYT4KCiZuYnNwOwoKU3VyIGxlcyA0MCBtYWlzb25zIGTDqXRydWl0ZXMsIGxlIGdvdXZlcm5lbWVudCBlbiByZWNvbnN0cnVpcmEgNCwgdW5lIGVudHJlcHJpc2UgZGUgTW9udGVycmV5IDIwIHBhciBwdXIgYWx0cnVpc21lIGV0IGwnaWTDqWUgYydlc3QgcXVlIGxlIHJlc3RlIGRlcyBtYWlzb25zIHNvaXQgcHJpcyBlbiBjaGFyZ2UgcGFyIGRpZmbDqXJlbnRlcyBPTkcgZG9udCBBeXVkYSBlbiBBY2Npw7NuLCBPeGZhbS4uLiBMZSB0cmF2YWlsIGQnQWJlbCBjb25zaXN0ZSDDoCB2b2lyIHBsdXMgbG9pbiBkYW5zIGxlIHRlbXBzLCBhdmVjIGxhIG1pc2UgZW4gcGxhY2UgZCdhY3Rpdml0w6lzIHByb2R1Y3RpdmVzLCDDqWNvbm9taXF1ZXMsIGVuIHByb2ZpdGFudCBkZSBsJ29yZ2FuaXNhdGlvbiBjb2xsZWN0aXZlIHF1ZSBsYSBzb2xpZGFyaXTDqSBhIGVuZ2VuZHLDqWUgc3VpdGUgYXUgc8OpaXNtZS4KCkxlcyBkw6lnw6J0cyBzb250IGVuIGVmZmV0IGltcG9ydGFudHMsIG1haXMgamUgdHJvdXZlIHF1ZSBsZXMgZ2VucyBzb250IHNvdWTDqXMgZGFucyBsYSByZWNvbnN0cnVjdGlvbiBkZSBsZXVyIHZpbGxhZ2UgZXQgZGUgZGV1eCB1bml0w6lzIGRlIHByb2R1Y3Rpb24gY29sbGVjdGl2ZXMgOiB1biBhdGVsaWVyIGRlIGNvdXR1cmUgZXQgdW5lIGJvdWxhbmdlcmllLgoKPGZpZ3VyZT48aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE3MjkiIHNyYz0iaW1nXzIwMTcxMTExXzEzMTcxODMwNC1sYXJnZS5qcGciIGFsdD0iSU1HXzIwMTcxMTExXzEzMTcxODMwNCAoTGFyZ2UpIiB3aWR0aD0iMTQ0MCIgaGVpZ2h0PSIxMDgwIiAvPjxmaWdjYXB0aW9uPkRlcyBtYWlzb25zIGTDqXZhc3TDqWVzLCBtYWlzIGhldXJldXNlbWVudCwgcGFzIGRlIHBlcnRlcyBodW1haW5lcyBkYW5zIGNlIHZpbGxhZ2U8L2ZpZ2NhcHRpb24+PC9maWd1cmU+Cgo8ZmlndXJlPjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTczMCIgc3JjPSJpbWdfMjAxNzExMTFfMTUyMzE5MjQxX2hkci1sYXJnZS5qcGciIGFsdD0iSU1HXzIwMTcxMTExXzE1MjMxOTI0MV9IRFIgKExhcmdlKSIgd2lkdGg9IjEwODAiIGhlaWdodD0iMTQ0MCIgLz48ZmlnY2FwdGlvbj5Tb2xpZGFyaXTDqSBldCBvcmdhbmlzYXRpb24gY29tbXVuYXV0YWlyZSBmb250IGJvbiBtw6luYWdlIGRhbnMgY2UgdmlsbGFnZTwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTczMiIgc3JjPSJpbWdwOTc1Ny1sYXJnZS5qcGciIGFsdD0iSU1HUDk3NTcgKExhcmdlKSIgd2lkdGg9IjEwODAiIGhlaWdodD0iMTYxNiIgLz4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTczNSIgc3JjPSJpbWdwOTc2Mi1sYXJnZS5qcGciIGFsdD0iSU1HUDk3NjIgKExhcmdlKSIgd2lkdGg9IjE2MzEiIGhlaWdodD0iMTA4MCIgLz4KCjxmaWd1cmU+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNzM0IiBzcmM9ImltZ18yMDE3MTExMV8xMjA0MzEyNDEtbGFyZ2UuanBnIiBhbHQ9IklNR18yMDE3MTExMV8xMjA0MzEyNDEgKExhcmdlKSIgd2lkdGg9IjE0NDAiIGhlaWdodD0iMTA4MCIgLz48ZmlnY2FwdGlvbj5Qb3VyIGNlcnRhaW5zIMOpdHVkaWFudHMgZGUgbGEgdmlsbGUsIGMnZXN0IHVuZSBwcmVtacOocmUgZGUgc2UgcmVuZHJlIGRhbnMgdW4gcGV0aXQgdmlsbGFnZSBhdXNzaSByZWN1bMOpLiBMZSBzw6lpc21lIGEgcGVybWlzIMOgIHVuZSBnw6luw6lyYXRpb24gZGUgamV1bmVzIGRlIGNvbm5hw650cmUgdW4gcGV1IG1pZXV4IGxldXIgcHJvcHJlIHBheXMuPC9maWdjYXB0aW9uPjwvZmlndXJlPgoKPGZpZ3VyZT48aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE3MzYiIHNyYz0iaW1ncDk3NzAtbGFyZ2UuanBnIiBhbHQ9IklNR1A5NzcwIChMYXJnZSkiIHdpZHRoPSIxNjMxIiBoZWlnaHQ9IjEwODAiIC8+PGZpZ2NhcHRpb24+TGUgcmV0b3VyIMOgIFB1ZWJsYTwvZmlnY2FwdGlvbj48L2ZpZ3VyZT4KCjxmaWd1cmU+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNzMxIiBzcmM9ImltZ18yMDE3MTExMV8xOTIyMTI1NzRfaGRyLWxhcmdlLmpwZyIgYWx0PSJJTUdfMjAxNzExMTFfMTkyMjEyNTc0X0hEUiAoTGFyZ2UpIiB3aWR0aD0iMTA4MCIgaGVpZ2h0PSIxNDQwIiAvPjxmaWdjYXB0aW9uPkzigJloaXZlciBhcnJpdmUgZXQgY2UgY2hpZW4gZXJyYW50IGEgdHJvdXbDqSB1bmUgc29sdXRpb24uPC9maWdjYXB0aW9uPjwvZmlndXJlPgoKJm5ic3A7Cgo=
+---
+title: "El Platanar, Cohetzala, Puebla"
+date: 2017-11-11
+voyages:
+  - Mexique 2017
+lieux:
+  - El Platanar
+  - Cohetzala
+---
+
+
+Situé à 30 km de l'épicentre du séisme du 19 septembre qui a fait d'énormes dégâts à Puebla, Morelos et dans la ville de Mexico, le village El Platanar est fortement affecté : sur 100 familles, 40 ont souffert de la destruction partielle ou totale de leur maison.
+
+C'est là que je serai invité par un ami de travail, Abel, pour réaliser un diagnostic avec les étudiants d'une université de Puebla, l'Ibero, et une ONG, Ayuda en Acción.
+
+📍 <a href="https://www.google.com/maps/search/?api=1&query=Iglesia%20de%20El%20Platanar%20(San%20Jos%C3%A9%20el%20Platanar)%2C%20Unnamed%20Road%2C%20Puebla%2C%20Pue.%2C%20M%C3%A9xico" target="_blank" rel="noopener">Google Maps</a>
+
+&nbsp;
+
+Sur les 40 maisons détruites, le gouvernement en reconstruira 4, une entreprise de Monterrey 20 par pur altruisme et l'idée c'est que le reste des maisons soit pris en charge par différentes ONG dont Ayuda en Acción, Oxfam... Le travail d'Abel consiste à voir plus loin dans le temps, avec la mise en place d'activités productives, économiques, en profitant de l'organisation collective que la solidarité a engendrée suite au séisme.
+
+Les dégâts sont en effet importants, mais je trouve que les gens sont soudés dans la reconstruction de leur village et de deux unités de production collectives : un atelier de couture et une boulangerie.
+
+<figure><img class="alignnone size-full wp-image-1729" src="img_20171111_131718304-large.jpg" alt="IMG_20171111_131718304 (Large)" width="1440" height="1080" /><figcaption>Des maisons dévastées, mais heureusement, pas de pertes humaines dans ce village</figcaption></figure>
+
+<figure><img class="alignnone size-full wp-image-1730" src="img_20171111_152319241_hdr-large.jpg" alt="IMG_20171111_152319241_HDR (Large)" width="1080" height="1440" /><figcaption>Solidarité et organisation communautaire font bon ménage dans ce village</figcaption></figure>
+
+<img class="alignnone size-full wp-image-1732" src="imgp9757-large.jpg" alt="IMGP9757 (Large)" width="1080" height="1616" />
+
+<img class="alignnone size-full wp-image-1735" src="imgp9762-large.jpg" alt="IMGP9762 (Large)" width="1631" height="1080" />
+
+<figure><img class="alignnone size-full wp-image-1734" src="img_20171111_120431241-large.jpg" alt="IMG_20171111_120431241 (Large)" width="1440" height="1080" /><figcaption>Pour certains étudiants de la ville, c'est une première de se rendre dans un petit village aussi reculé. Le séisme a permis à une génération de jeunes de connaître un peu mieux leur propre pays.</figcaption></figure>
+
+<figure><img class="alignnone size-full wp-image-1736" src="imgp9770-large.jpg" alt="IMGP9770 (Large)" width="1631" height="1080" /><figcaption>Le retour à Puebla</figcaption></figure>
+
+<figure><img class="alignnone size-full wp-image-1731" src="img_20171111_192212574_hdr-large.jpg" alt="IMG_20171111_192212574_HDR (Large)" width="1080" height="1440" /><figcaption>L’hiver arrive et ce chien errant a trouvé une solution.</figcaption></figure>
+
+&nbsp;
+
