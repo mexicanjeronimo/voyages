@@ -1,1 +1,27 @@
-LS0tCnRpdGxlOiAiQ2hvbHVsYSBldCBNb21veHBhbiwgUHVlYmxhIgpkYXRlOiAyMDE3LTExLTE2CnZveWFnZXM6CiAgLSBNZXhpcXVlIDIwMTcKbGlldXg6CiAgLSBDaG9sdWxhCiAgLSBNb21veHBhbgotLS0KCgpDaG9sdWxhIGVzdCB1bmUgdmlsbGUgZGUgMTMwIDAwMCBoYWJpdGFudHMgc2l0dcOpIMOgIDcga20gw6AgbCdvdWVzdCBkZSBQdWVibGEuIENldHRlIHZpbGxlIHByw6loaXNwYW5pcXVlIGltcG9ydGFudGUgYSDDqXTDqSBvY2N1cMOpZSBkZXB1aXMgdHLDqHMgbG9uZ3RlbXBzICgxMjAwIEF2LkpDKS4gQXVqb3VyZCdodWkgZWxsZSBlc3QgbGnDqWUgw6AgUHVlYmxhLgoKSidhaSB2w6ljdSAyIGFucyBldCBkZW1pcyDDoCBNb21veHBhbiwgdW4gcGV0aXQgdmlsbGFnZSBwcmlzIGVuIMOpdGF1eCBlbnRyZSBQdWVibGEgZXQgQ2hvbHVsYSwgZHVyYW50IG1lcyDDqXR1ZGVzIGVuIGTDqXZlbG9wcGVtZW50IGFncmljb2xlIGF1IENvbGVnaW8gZGUgUG9zdGdyYWR1YWRvcy4KCkNlIHZveWFnZSBtZXhpY2FpbiBtZSBwZXJtZXQgZGUgcmV2b2lyIGxlcyBhbWlzIGV0IG5vdGFtbWVudCB1biBjb3VwbGUgdHLDqHMgY2hlciBldCBsZXVycyBlbmZhbnRzIHF1ZSBqJ2FpIHZ1IGdyYW5kaXIgZGVwdWlzIDIwMDUuIE1vbiBhbWkgZXN0IGTDqWZlbnNldXIgZGVzIGRyb2l0cyBkZSBsJ2hvbW1lIGV0IHJlc3RhdXJhdGV1ciBk4oCZxZN1dnJlcyBkJ2FydCwgZWxsZSBlc3QgcmV0cmFpdMOpLCBhbmNpZW5uZSBjYWRyZSBkYW5zIHVuZSBncmFuZGUgZW50cmVwcmlzZSBhbGxlbWFuZGUgaW1wbGFudMOpIGRhbnMgbGEgem9uZS4gQ2UgZnV0IHVuIHZyYWkgcGxhaXNpciBkZSBsZXMgcmV2b2lyIGNhciwgcGVuZGFudCBtZXMgbW9tZW50cyBkZSBzb2xpdHVkZSBldCBkZSByw6lmbGV4aW9uLCBpbHMgb250IHRvdWpvdXJzIMOpdMOpIGzDoCBwb3VyIG1lIGNvbnNlaWxsZXIsIG0nw6lwYXVsZXIsIG0nb2ZmcmlyIHVuZSBwbGFjZSDDoCBsZXVyIHRhYmxlLi4uIExldXIgZmlsbGUgYWluw6llIGZhaXQgZGUgaGF1dGVzIMOpdHVkZXMgZW4gbGl0dMOpcmF0dXJlIMOgIE1hZHJpZCwgbGV1ciBjYWRldHRlIGVzdCB2aW9sb25pc3RlIHByb2Zlc3Npb25uZWxsZSBldCBsZSBwbHVzIGpldW5lIGZpbHMgZmFpdCBkZXMgw6l0dWRlcyBkZSBjaW7DqW1hLgoKQ2hvbHVsYSBlc3QgdW5lIHZpbGxlIHF1ZSBqJ2FmZmVjdGlvbm5lIGJlYXVjb3VwOiBzb24gY2xpbWF0IHNlYyBldCBkb3V4LCBsYSB2dWUgc3VyIGxlIFBvcG9jYXRlcGV0bCwgbGEgcHLDqXNlbmNlIGRlIHJpdHVlbHMgcG9wdWxhaXJlcyBwZXJtYW5lbnRzLCB1bmUgYWdyaWN1bHR1cmUgbWFyYWljaMOocmUgdHLDqHMgcmljaGUgYXV4IGFsZW50b3VycywgbGEgYmVhdXTDqSBkdSBtYXJjaMOpIHByaW5jaXBhbCBldCBsZSBkeW5hbWlzbWUgYXZlYyBsYSBwcsOpc2VuY2UgZGUgcGx1c2lldXJzIHVuaXZlcnNpdMOpcy4KCkRhbnMgbGVzIHBob3RvcyBjaS1kZXNzb3VzLCBvbiBhcGVyw6dvaXMgZGFucyBsZXMgZGVybmnDqHJlcywgbGVzIDxlbT5Wb2xhZG9yZXMgZGUgUGFwYW50bGE8L2VtPiBxdWkgZm9udCB1bmUgcmVwcsOpc2VudGF0aW9uIGRldmFudCBsYSBweXJhbWlkZSBkZSBDaG9sdWxhLgoKCgpFdCBsZSBwZXRpdCBleHRyYSBkZSBwaG90b3MgcG91ciBsYSBmaW4uLi4KCjxpbWcgY2xhc3M9ImFsaWdubm9uZSBzaXplLWZ1bGwgd3AtaW1hZ2UtMTc3NyIgc3JjPSJpbWdfMjAxNzExMTZfMDk0NzQ0OTA2X2hkci5qcGciIGFsdD0iSU1HXzIwMTcxMTE2XzA5NDc0NDkwNl9IRFIiIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjEwNTAiIC8+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNzc4IiBzcmM9ImltZ18yMDE3MTExNl8xNDUxMjcyOTYuanBnIiBhbHQ9IklNR18yMDE3MTExNl8xNDUxMjcyOTYiIHdpZHRoPSI5MDAiIGhlaWdodD0iMTIwMCIgLz48aW1nIGNsYXNzPSJhbGlnbm5vbmUgc2l6ZS1mdWxsIHdwLWltYWdlLTE3NzkiIHNyYz0iaW1ncDk4ODguanBnIiBhbHQ9IklNR1A5ODg4IiB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI5MjciIC8+PGltZyBjbGFzcz0iYWxpZ25ub25lIHNpemUtZnVsbCB3cC1pbWFnZS0xNzgwIiBzcmM9ImltZ3A5ODkwLmpwZyIgYWx0PSJJTUdQOTg5MCIgd2lkdGg9IjE0MDAiIGhlaWdodD0iOTI3IiAvPgoK
+---
+title: "Cholula et Momoxpan, Puebla"
+date: 2017-11-16
+voyages:
+  - Mexique 2017
+lieux:
+  - Cholula
+  - Momoxpan
+---
+
+
+Cholula est une ville de 130 000 habitants situé à 7 km à l'ouest de Puebla. Cette ville préhispanique importante a été occupée depuis très longtemps (1200 Av.JC). Aujourd'hui elle est liée à Puebla.
+
+J'ai vécu 2 ans et demis à Momoxpan, un petit village pris en étaux entre Puebla et Cholula, durant mes études en développement agricole au Colegio de Postgraduados.
+
+Ce voyage mexicain me permet de revoir les amis et notamment un couple très cher et leurs enfants que j'ai vu grandir depuis 2005. Mon ami est défenseur des droits de l'homme et restaurateur d’œuvres d'art, elle est retraité, ancienne cadre dans une grande entreprise allemande implanté dans la zone. Ce fut un vrai plaisir de les revoir car, pendant mes moments de solitude et de réflexion, ils ont toujours été là pour me conseiller, m'épauler, m'offrir une place à leur table... Leur fille ainée fait de hautes études en littérature à Madrid, leur cadette est violoniste professionnelle et le plus jeune fils fait des études de cinéma.
+
+Cholula est une ville que j'affectionne beaucoup: son climat sec et doux, la vue sur le Popocatepetl, la présence de rituels populaires permanents, une agriculture maraichère très riche aux alentours, la beauté du marché principal et le dynamisme avec la présence de plusieurs universités.
+
+Dans les photos ci-dessous, on aperçois dans les dernières, les <em>Voladores de Papantla</em> qui font une représentation devant la pyramide de Cholula.
+
+
+
+Et le petit extra de photos pour la fin...
+
+<img class="alignnone size-full wp-image-1777" src="img_20171116_094744906_hdr.jpg" alt="IMG_20171116_094744906_HDR" width="1400" height="1050" /><img class="alignnone size-full wp-image-1778" src="img_20171116_145127296.jpg" alt="IMG_20171116_145127296" width="900" height="1200" /><img class="alignnone size-full wp-image-1779" src="imgp9888.jpg" alt="IMGP9888" width="1400" height="927" /><img class="alignnone size-full wp-image-1780" src="imgp9890.jpg" alt="IMGP9890" width="1400" height="927" />
+
