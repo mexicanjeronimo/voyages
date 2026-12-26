@@ -20,6 +20,7 @@ Il a rapidement laissé les études pour être opérateur de téléphériques po
 <figure><img src="photo-4.jpg" alt="Le Popocatépetl"><figcaption>Le Popocatépetl</figcaption></figure>
 
 <figure><img src="photo-5.jpg" alt="Station de métro Zócalo et murs végétaux"><figcaption>Station de métro Zócalo et murs végétaux</figcaption></figure>
+
 Visite du musée d'art moderne :
 On aura la chance de voir différentes œuvres importantes comme les 2 Fridas, très connues, ou la galerie de Remedios Varo, Siqueiros, Orozco ou Diego Rivera entre autres. Le musée en lui-même est de forme organique et intégré à la nature environnante du parc de Chapultepec.
 
@@ -29,6 +30,7 @@ On aura la chance de voir différentes œuvres importantes comme les 2 Fridas, t
 ![](photo-7.jpg)
 
 <figure><img src="photo-8.jpg" alt="Les 2 Fridas"><figcaption>Les 2 Fridas</figcaption></figure>
+
 Visite du musée d'art populaire du centre historique :
 Un musée très complet où de nombreuses œuvres actuelles de l'art mexicain traditionnel et artisanal sont représentées avec plein de variations et d'œuvres assez singulières : árboles de vida, alebrijes, huipiles et autres textiles traditionnels...
 
@@ -44,11 +46,13 @@ Un musée très complet où de nombreuses œuvres actuelles de l'art mexicain tr
 <figure><img src="photo-13.jpg" alt="Sculpture en bois"><figcaption>Sculpture en bois</figcaption></figure>
 
 <figure><img src="photo-14.jpg" alt="Nopales"><figcaption>Nopales</figcaption></figure>
+
 La taqueria :
 Impossible de passer à côté des classiques tacos al pastor ou d'arrachera remplis de coriandre, oignons et sauces pimentées.
 
 
 ![](photo-15.jpg)
+
 Les rues de Coyoacán :
 C'est toujours un plaisir de marcher dans les rues colorées, avec un climat ensoleillé, une température parfaite (25 degrés). 
 Une peinture murale nous rappelle de grandes vérités de notre monde moderne et le cancer de la richesse et de l'avarice.
@@ -71,6 +75,7 @@ Une peinture murale nous rappelle de grandes vérités de notre monde moderne et
 ![](photo-23.jpg)
 
 ![](photo-24.jpg)
+
 Le restaurant Ecosentli :
 Daniel, anthropologue reconverti, s'est mis à mettre en avant le maïs dans une des rues de Coyoacán. La nourriture y est excellente, les tortillas de maïs criollo (paysans) parfaitement cuisinées et le café délicieux. La nourriture traditionnelle est mise en avant avec des qualités de chef. Excellent endroit qui nous change des puestos de tacos de rue, délicieux également mais souvent trop gras.
 
@@ -81,6 +86,7 @@ Calle Presidente Venustiano Carranza 138, Coyoacán, Mexico City
 ![](photo-25.jpg)
 
 ![](photo-26.jpg)
+
 Boutique de groupes d'artisans de Chiapas (Yolotl) et Tabasco :
 Une excellente rencontre avec les 2 filles qui tiennent ce magasin. 
 Yolotl propose les produits d'un groupe d'une cinquantaine de femmes qui tissent et brodent de magnifiques vêtements. Chouette de voir ce type d'initiative vivre en plein centre de la grande capitale.
@@ -105,6 +111,7 @@ L'espace peut accueillir 5000 personnes et est pensé comme un véritable lieu d
 ![](photo-31.jpg)
 
 <figure><img src="photo-32.jpg" alt="Vue depuis la Bibliothèque sur la rue"><figcaption>Vue depuis la Bibliothèque sur la rue</figcaption></figure>
+
 Et pour finir, une vue sur le Zócalo, immense place centrale de la ville de Mexico
 
 
