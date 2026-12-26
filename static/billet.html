@@ -244,23 +244,109 @@ function apiDelete(path, msg){
 }
 
 /* ---------- Photos ---------- */
+function jpegInfo(ab){
+  var b = new Uint8Array(ab);
+  var i = 2;
+  var dims = null, exif = -1;
+  while (i + 3 < b.length){
+    if (b[i] !== 0xFF){ i++; continue; }
+    var m = b[i + 1];
+    if (m === 0xD8 || m === 0x01 || m === 0xFF || (m >= 0xD0 && m <= 0xD7)){ i += 2; continue; }
+    if (i + 4 >= b.length) break;
+    var len = (b[i + 2] << 8) | b[i + 3];
+    if (m === 0xE1 && i + 10 < b.length &&
+        b[i + 4] === 0x45 && b[i + 5] === 0x78 && b[i + 6] === 0x69 && b[i + 7] === 0x66 &&
+        b[i + 8] === 0 && b[i + 9] === 0){
+      var tiff = i + 10;
+      if (tiff + 8 < b.length && ((b[tiff] === 0x49 && b[tiff + 1] === 0x49) || (b[tiff] === 0x4D && b[tiff + 1] === 0x4D))){
+        var little = b[tiff] === 0x49;
+        var rd16 = function(o){ return little ? (b[o] | (b[o + 1] << 8)) : ((b[o] << 8) | b[o + 1]); };
+        var rd32 = function(o){
+          return little ? (b[o] | (b[o + 1] << 8) | (b[o + 2] << 16) | (b[o + 3] << 24))
+                        : ((b[o] << 24) | (b[o + 1] << 16) | (b[o + 2] << 8) | b[o + 3]);
+        };
+        var ifd = tiff + rd32(tiff + 4);
+        if (ifd > tiff && ifd + 2 < b.length){
+          var cnt = rd16(ifd);
+          for (var k = 0; k < cnt && ifd + 2 + k * 12 + 12 <= b.length; k++){
+            var e = ifd + 2 + k * 12;
+            if (rd16(e) === 0x0112){ exif = rd16(e + 8); break; }
+          }
+        }
+      }
+    }
+    if (m >= 0xC0 && m <= 0xCF && m !== 0xC4 && m !== 0xC8 && m !== 0xCC){
+      dims = { w: (b[i + 7] << 8) | b[i + 8], h: (b[i + 5] << 8) | b[i + 6] };
+      break;
+    }
+    i += 2 + len;
+  }
+  if (!dims) return null;
+  if (exif >= 5 && exif <= 8){ var t = dims.w; dims.w = dims.h; dims.h = t; }
+  return dims;
+}
+function fmtSize(n){
+  if (n >= 1048576) return (Math.round(n / 104857.6) / 10) + " Mo";
+  if (n >= 1024) return Math.round(n / 1024) + " Ko";
+  return n + " o";
+}
+function drawToDataUrl(source, w, h, file){
+  var MAX = 1920, rw = w, rh = h;
+  if (w > MAX){ rh = Math.max(1, Math.round(h * MAX / w)); rw = MAX; }
+  var c = document.createElement("canvas");
+  c.width = rw; c.height = rh;
+  var ctx = c.getContext("2d");
+  ctx.imageSmoothingEnabled = true;
+  try { ctx.imageSmoothingQuality = "high"; } catch (e2) {}
+  ctx.drawImage(source, 0, 0, rw, rh);
+  var out = c.toDataURL("image/jpeg", 0.85);
+  c.width = 1; c.height = 1;
+  if (!out || out.length < 100) throw new Error("redimensionnement impossible : " + file.name);
+  return out;
+}
 function resize(file){
   return new Promise(function(resolve, reject){
-    var img = new Image();
-    var url = URL.createObjectURL(file);
-    img.onload = function(){
-      URL.revokeObjectURL(url);
-      var MAX = 1920, w = img.width, h = img.height;
-      if (w > MAX) { h = Math.round(h * MAX / w); w = MAX; }
-      var c = document.createElement("canvas");
-      c.width = w; c.height = h;
-      c.getContext("2d").drawImage(img, 0, 0, w, h);
-      var d = c.toDataURL("image/jpeg", 0.85);
-      if (!d || d.length < 100) { reject(new Error("redimensionnement impossible : " + file.name)); return; }
-      resolve(d);
-    };
-    img.onerror = function(){ URL.revokeObjectURL(url); reject(new Error("illisible par le navigateur : " + file.name)); };
-    img.src = url;
+    var done = false;
+    var timer = setTimeout(function(){
+      if (!done){ done = true; reject(new Error("photo trop lourde pour ce téléphone : " + file.name)); }
+    }, 30000);
+    function ok(d){ if (!done){ done = true; clearTimeout(timer); resolve(d); } }
+    function ko(e){ if (!done){ done = true; clearTimeout(timer); reject((e && e.message) ? e : new Error("illisible par le navigateur : " + file.name)); } }
+
+    if (typeof createImageBitmap === "function"){
+      var headP = (file.slice && file.slice(0, 131072).arrayBuffer)
+        ? file.slice(0, 131072).arrayBuffer().catch(function(){ return null; })
+        : Promise.resolve(null);
+      headP.then(function(ab){
+        var dims = ab ? jpegInfo(ab) : null;
+        if (dims && dims.w > 1920 && dims.h > 0){
+          /* Réduction demandée PENDANT le décodage : c'est ce qui permet
+             d'avaler les grosses photos de reflex sans saturer le téléphone. */
+          return createImageBitmap(file, {
+            resizeWidth: 1920,
+            resizeHeight: Math.max(1, Math.round(dims.h * 1920 / dims.w)),
+            resizeQuality: "high"
+          }).catch(function(){ return createImageBitmap(file); });
+        }
+        return createImageBitmap(file);
+      }).then(function(bmp){
+        try {
+          var d = drawToDataUrl(bmp, bmp.width, bmp.height, file);
+          if (bmp.close) bmp.close();
+          ok(d);
+        } catch (e) { try { if (bmp.close) bmp.close(); } catch (e3) {} ko(e); }
+      }, ko);
+    } else {
+      var img = new Image();
+      var url = URL.createObjectURL(file);
+      img.onload = function(){
+        URL.revokeObjectURL(url);
+        try { ok(drawToDataUrl(img, img.width, img.height, file)); }
+        catch (e) { ko(e); }
+      };
+      img.onerror = function(){ URL.revokeObjectURL(url); ko(new Error("illisible par le navigateur : " + file.name)); };
+      img.src = url;
+    }
   });
 }
 function dataUrlToBase64(d){ return d.split(",")[1]; }
@@ -281,7 +367,9 @@ $("pfiles").addEventListener("change", function(){
       return resize(f).then(function(d){
         CUR.blocks.push({ type:"img", data: d, src: null, caption: "" });
         okCount++;
-        log("Photo " + okCount + "/" + list.length + " prête.", "ok");
+        var kb = Math.round((d.length - d.indexOf(",") - 1) * 0.75 / 1024);
+        log("Photo " + okCount + "/" + list.length + " prête (" + fmtSize(f.size) + " → " + kb + " Ko).", "ok");
+        scheduleDraft();
       }, function(e){
         fails.push(f.name || ("photo " + (idx + 1)));
         log("Photo ignorée : " + (e && e.message ? e.message : f.name), "err");
