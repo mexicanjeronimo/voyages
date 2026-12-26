@@ -16,8 +16,6 @@ Nous flanerons dans quelques boutiques d'artisans, notamment pour les vêtements
 
 Nous finirons par un excellent café torefacteur local ce qui est rare dans ce pays producteur.
 
-De retour à Ometepec, c'est la fête de Noël avec la famille. Il ne peut pas manquer la piñata! C'est encore un moment familial d'apapachos (calins) et liens tissés inébranlables.
-
 
 <figure><img src="photo-1.jpg" alt="Vêtements traditionnels amuzgos"><figcaption>Vêtements traditionnels amuzgos</figcaption></figure>
 
@@ -44,6 +42,8 @@ De retour à Ometepec, c'est la fête de Noël avec la famille. Il ne peut pas m
 <figure><img src="photo-20.jpg" alt="Jardin de la place zocalo de Xochislahuaca"><figcaption>Jardin de la place zocalo de Xochislahuaca</figcaption></figure>
 
 ![](photo-21.jpg)
+De retour à Ometepec, c'est la fête de Noël avec la famille. Il ne peut pas manquer la piñata! C'est encore un moment familial d'apapachos (calins) et liens tissés inébranlables.
+
 
 <figure><img src="photo-11.jpg" alt="Le repas de Noël"><figcaption>Le repas de Noël</figcaption></figure>
 
