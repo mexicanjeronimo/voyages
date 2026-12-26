@@ -10,7 +10,7 @@ lieux:
 Après ce bon moment, nous irons visiter Xoxhislahuaca, un village de montagne a 1h de Ometepec, deculture et de langue Amuzga. 
 Nous visiterons la casa de la cultura, très belle avec sa bibliothèque et salons pour les ateliers culturels : danse, musique et arts plastiques.
 
-Les rues sont très belles et les maisons aux styles assez uniformes, sont colorées et ornée pour certaines de motifs traditionnels. 
+Les rues sont très belles et les maisons aux styles assez uniformes, sont colorées et ornée pour certaines de motifs traditionnels.
 
 Nous flanerons dans quelques boutiques d'artisans, notamment pour les vêtements tissés et brodés caracteristiques.
 
@@ -39,7 +39,13 @@ De retour à Ometepec, c'est la fête de Noël avec la famille. Il ne peut pas m
 
 ![](photo-10.jpg)
 
-![](photo-11.jpg)
+<figure><img src="photo-19.jpg" alt="Peinture de la casa de la cultura de Xochislahuaca"><figcaption>Peinture de la casa de la cultura de Xochislahuaca</figcaption></figure>
+
+<figure><img src="photo-20.jpg" alt="Jardin de la place zocalo de Xochislahuaca"><figcaption>Jardin de la place zocalo de Xochislahuaca</figcaption></figure>
+
+![](photo-21.jpg)
+
+<figure><img src="photo-11.jpg" alt="Le repas de Noël"><figcaption>Le repas de Noël</figcaption></figure>
 
 <figure><img src="photo-12.jpg" alt="Le karaoke nous a bien fait rigoler"><figcaption>Le karaoke nous a bien fait rigoler</figcaption></figure>
 
