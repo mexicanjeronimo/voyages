@@ -30,7 +30,13 @@ Sur le retour, notre guide attendra la nuit noire pour nous faire découvrir la 
 Le lendemain avant notre départ, nous nous lèveront à 6h du matin pour sortir en kayaks avec Itza et Gwen, on profitera d'un courant qui nous emmènera vers la lagune la première heure puis une inversion due à la marée qui nous ramènera vers l'embouchure où se trouve le village. On verra de beaux poissons dans l'eau transparente dont une raie manta d'un bin mètre d'envergure.
 
 
+![](photo-8.jpg)
+
+
 <figure><img src="photo-1.jpg" alt="Arrivée le 25/12 à 18h et traversée de la lagune vers Chacahua"><figcaption>Arrivée le 25/12 à 18h et traversée de la lagune vers Chacahua</figcaption></figure>
+
+
+![](photo-9.jpg)
 
 
 <figure><img src="photo-2.jpg" alt="Arrivée à Chacahua"><figcaption>Arrivée à Chacahua</figcaption></figure>
@@ -49,4 +55,13 @@ Le lendemain avant notre départ, nous nous lèveront à 6h du matin pour sortir
 
 
 <figure><img src="photo-7.jpg" alt="Même si ce sont les vacances, Itzayana profite d'un moment calme à la plage pour faire ses devoirs."><figcaption>Même si ce sont les vacances, Itzayana profite d'un moment calme à la plage pour faire ses devoirs.</figcaption></figure>
+
+
+![](photo-10.jpg)
+
+
+![](photo-11.jpg)
+
+
+![](photo-12.jpg)
 
