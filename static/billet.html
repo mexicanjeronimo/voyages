@@ -312,6 +312,25 @@ function resize(file){
     }, 30000);
     function ok(d){ if (!done){ done = true; clearTimeout(timer); resolve(d); } }
     function ko(e){ if (!done){ done = true; clearTimeout(timer); reject((e && e.message) ? e : new Error("illisible par le navigateur : " + file.name)); } }
+    var heic = false;
+    function viaImg(prevErr){
+      /* Dernier recours : decodage via <img>, certains navigateurs echouent
+         sur createImageBitmap alors que <img> sait lire la photo. */
+      var img = new Image();
+      var url = URL.createObjectURL(file);
+      img.onload = function(){
+        URL.revokeObjectURL(url);
+        try { ok(drawToDataUrl(img, img.width, img.height, file)); }
+        catch (e) { ko(e); }
+      };
+      img.onerror = function(){
+        URL.revokeObjectURL(url);
+        ko(heic
+          ? new Error("photo HEIC malgre l'extension .jpg : prenez-la depuis la bibliotheque de photos")
+          : (prevErr || new Error("illisible par le navigateur : " + file.name)));
+      };
+      img.src = url;
+    }
 
     if (typeof createImageBitmap === "function"){
       var headP = (file.slice && file.slice(0, 131072).arrayBuffer)
@@ -319,6 +338,10 @@ function resize(file){
         : Promise.resolve(null);
       headP.then(function(ab){
         var dims = ab ? jpegInfo(ab) : null;
+        if (!dims && ab){
+          var hb = new Uint8Array(ab, 0, Math.min(12, ab.byteLength));
+          if (hb.length > 8 && hb[4] === 0x66 && hb[5] === 0x74 && hb[6] === 0x79 && hb[7] === 0x70) heic = true;
+        }
         if (dims && dims.w > 1920 && dims.h > 0){
           /* Réduction demandée PENDANT le décodage : c'est ce qui permet
              d'avaler les grosses photos de reflex sans saturer le téléphone. */
@@ -334,18 +357,10 @@ function resize(file){
           var d = drawToDataUrl(bmp, bmp.width, bmp.height, file);
           if (bmp.close) bmp.close();
           ok(d);
-        } catch (e) { try { if (bmp.close) bmp.close(); } catch (e3) {} ko(e); }
-      }, ko);
+        } catch (e) { try { if (bmp.close) bmp.close(); } catch (e3) {} viaImg((e && e.message) ? e : null); }
+      }, function(e){ viaImg((e && e.message) ? e : null); });
     } else {
-      var img = new Image();
-      var url = URL.createObjectURL(file);
-      img.onload = function(){
-        URL.revokeObjectURL(url);
-        try { ok(drawToDataUrl(img, img.width, img.height, file)); }
-        catch (e) { ko(e); }
-      };
-      img.onerror = function(){ URL.revokeObjectURL(url); ko(new Error("illisible par le navigateur : " + file.name)); };
-      img.src = url;
+      viaImg(null);
     }
   });
 }
@@ -371,7 +386,7 @@ $("pfiles").addEventListener("change", function(){
         log("Photo " + okCount + "/" + list.length + " prête (" + fmtSize(f.size) + " → " + kb + " Ko).", "ok");
         scheduleDraft();
       }, function(e){
-        fails.push(f.name || ("photo " + (idx + 1)));
+        fails.push((f.name || ("photo " + (idx + 1))) + (e && e.message ? " — " + e.message : ""));
         log("Photo ignorée : " + (e && e.message ? e.message : f.name), "err");
       });
     });
