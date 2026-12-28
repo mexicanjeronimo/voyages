@@ -13,7 +13,7 @@ C'est le départ d'Ometepec, nous partons d'Ometepec un jour festif ce qui est p
 
 Nous retrouvons Jeanne à San José Manialtepec, une amie qui est arrivee une semaine après nous au Mexique et qui a visité avant San Luis Potosi.
 
-Ayant connu Chacahua il y a 21 ans, tout est beaucoup plus urbanisé et organisé pour recevoir des touristes. Nous rencontrons quelques "gueros" et "gringos", mais le cadre reste assez authentique et peu betonné même si on sent que le développement du village prends malheureusement ce chemin. 
+Ayant connu Chacahua il y a 21 ans, tout est beaucoup plus urbanisé et organisé pour recevoir des touristes. Nous rencontrons quelques "gueros" et "gringos", mais le cadre reste assez authentique et peu betonné même si on sent que le développement du village prends malheureusement ce chemin.
 
 Nous trouvons 2 chambres libres pour passer 2 nuits sur place. C'est austère mais suffisant.
 
@@ -25,7 +25,7 @@ Nous partons à 17h30 afin de faire le parcours à la tombée de la nuit. La ré
 
 Nous passerons entre les palétuviers pour passer d'une lagune à l'autre. Nous verrons quelques poissons sauter et pas mal d'oiseaux (pelicans, hérons, aigrettes, martins pêcheur,  garza blanca entre autres), mais pas de crocodiles ou de caimans qui sont présents surtour à l'intérieur de la mangrove, dans des zones moins accessibles. Les mangroves abritent également des boas et autres serpents (corail...).
 
-Sur le retour, notre guide attendra la nuit noire pour nous faire découvrir la bioluminessance en plein milieu d'une des deux lagunes. Nous nous baignerons dans cette soupe de plancton étonnamment lumineux lors des mouvements que nous ferons dans l'eau. Même si le guide nous assure que nous ne risquons rien, nous restons quand même avec l'idée qu'il y a des reptiles dans l'eau. 
+Sur le retour, notre guide attendra la nuit noire pour nous faire découvrir la bioluminessance en plein milieu d'une des deux lagunes. Nous nous baignerons dans cette soupe de plancton étonnamment lumineux lors des mouvements que nous ferons dans l'eau. Même si le guide nous assure que nous ne risquons rien, nous restons quand même avec l'idée qu'il y a des reptiles dans l'eau.
 
 Le lendemain avant notre départ, nous nous lèveront à 6h du matin pour sortir en kayaks avec Itza et Gwen, on profitera d'un courant qui nous emmènera vers la lagune la première heure puis une inversion due à la marée qui nous ramènera vers l'embouchure où se trouve le village. On verra de beaux poissons dans l'eau transparente dont une raie manta d'un bin mètre d'envergure.
 
@@ -63,5 +63,29 @@ Le lendemain avant notre départ, nous nous lèveront à 6h du matin pour sortir
 ![](photo-11.jpg)
 
 
-![](photo-12.jpg)
+![](photo-13.jpg)
+
+
+![](photo-14.jpg)
+
+
+![](photo-15.jpg)
+
+
+![](photo-16.jpg)
+
+
+![](photo-17.jpg)
+
+
+![](photo-18.jpg)
+
+
+![](photo-19.jpg)
+
+
+![](photo-20.jpg)
+
+
+![](photo-21.jpg)
 
