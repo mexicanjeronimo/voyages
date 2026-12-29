@@ -51,9 +51,6 @@ Le lendemain avant notre départ, nous nous lèverons à 6h du matin pour sortir
 ![](photo-11.jpg)
 
 
-![](photo-12.jpg)
-
-
 ![](photo-13.jpg)
 
 
