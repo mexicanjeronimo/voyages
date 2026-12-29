@@ -36,13 +36,7 @@ Le lendemain avant notre départ, nous nous lèverons à 6h du matin pour sortir
 <figure><img src="photo-1.jpg" alt="Arrivée le 25/12 à 18h et traversée de la lagune vers Chacahua"><figcaption>Arrivée le 25/12 à 18h et traversée de la lagune vers Chacahua</figcaption></figure>
 
 
-![](photo-9.jpg)
-
-
 <figure><img src="photo-2.jpg" alt="Arrivée à Chacahua"><figcaption>Arrivée à Chacahua</figcaption></figure>
-
-
-![](photo-3.jpg)
 
 
 <figure><img src="photo-4.jpg" alt="Petit déjeuner au bord de mer"><figcaption>Petit déjeuner au bord de mer</figcaption></figure>
@@ -51,13 +45,7 @@ Le lendemain avant notre départ, nous nous lèverons à 6h du matin pour sortir
 ![](photo-5.jpg)
 
 
-![](photo-6.jpg)
-
-
 <figure><img src="photo-7.jpg" alt="Même si ce sont les vacances, Itzayana profite d'un moment calme à la plage pour faire ses devoirs."><figcaption>Même si ce sont les vacances, Itzayana profite d'un moment calme à la plage pour faire ses devoirs.</figcaption></figure>
-
-
-![](photo-10.jpg)
 
 
 ![](photo-11.jpg)
@@ -67,12 +55,6 @@ Le lendemain avant notre départ, nous nous lèverons à 6h du matin pour sortir
 
 
 ![](photo-13.jpg)
-
-
-![](photo-14.jpg)
-
-
-![](photo-15.jpg)
 
 
 ![](photo-16.jpg)
@@ -91,4 +73,64 @@ Le lendemain avant notre départ, nous nous lèverons à 6h du matin pour sortir
 
 
 ![](photo-21.jpg)
+
+
+![](photo-22.jpg)
+
+
+![](photo-23.jpg)
+
+
+![](photo-24.jpg)
+
+
+![](photo-25.jpg)
+
+
+![](photo-26.jpg)
+
+
+![](photo-27.jpg)
+
+
+![](photo-28.jpg)
+
+
+![](photo-29.jpg)
+
+
+![](photo-30.jpg)
+
+
+![](photo-31.jpg)
+
+
+![](photo-32.jpg)
+
+
+![](photo-33.jpg)
+
+
+![](photo-34.jpg)
+
+
+![](photo-35.jpg)
+
+
+![](photo-36.jpg)
+
+
+![](photo-37.jpg)
+
+
+![](photo-38.jpg)
+
+
+![](photo-39.jpg)
+
+
+![](photo-40.jpg)
+
+
+![](photo-41.jpg)
 
