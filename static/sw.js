@@ -1,7 +1,7 @@
 "use strict";
 /* Service worker de l'outil billet — ne met en cache que l'outil lui-même.
    Le reste du blog passe toujours directement par le réseau. */
-var CACHE = "billet-v4";
+var CACHE = "billet-v5";
 var ROOT = "/voyages/";
 var ASSETS = [ROOT + "billet.html", ROOT + "manifest-billet.webmanifest", ROOT + "icon-billet.svg"];
 
@@ -66,7 +66,19 @@ self.addEventListener("fetch", function(e){
         return caches.match(ROOT + "billet.html");
       })
     );
-  } else if (p === ROOT + "icon-billet.svg" || p === ROOT + "manifest-billet.webmanifest"){
+  } else if (p === ROOT + "manifest-billet.webmanifest"){
+    /* Manifeste : toujours frais d'abord (c'est lui qui declare le partage de photos),
+       cache en secours hors ligne. */
+    e.respondWith(
+      fetch(e.request).then(function(r){
+        var cp = r.clone();
+        caches.open(CACHE).then(function(c){ c.put(e.request, cp); });
+        return r;
+      }).catch(function(){
+        return caches.match(e.request);
+      })
+    );
+  } else if (p === ROOT + "icon-billet.svg"){
     e.respondWith(
       caches.match(e.request).then(function(m){ return m || fetch(e.request); })
     );
