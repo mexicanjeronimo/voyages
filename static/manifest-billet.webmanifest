@@ -6,6 +6,12 @@
   "dir": "ltr",
   "start_url": "billet.html",
   "display": "standalone",
+  "share_target": {
+    "action": "billet.html",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "files": [{ "name": "photos", "accept": ["image/*"] }]
+  },
   "background_color": "#faf7f2",
   "theme_color": "#c2571a",
   "icons": [
