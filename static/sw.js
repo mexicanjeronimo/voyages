@@ -1,7 +1,7 @@
 "use strict";
 /* Service worker de l'outil billet — ne met en cache que l'outil lui-même.
    Le reste du blog passe toujours directement par le réseau. */
-var CACHE = "billet-v1";
+var CACHE = "billet-v2";
 var ROOT = "/voyages/";
 var ASSETS = [ROOT + "billet.html", ROOT + "manifest-billet.webmanifest", ROOT + "icon-billet.svg"];
 
