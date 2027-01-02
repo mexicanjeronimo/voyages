@@ -104,9 +104,10 @@
     <button class="secondary" onclick="addTextBlock()">+ Texte</button>
     <button class="secondary" onclick="document.getElementById('pfiles').click()">+ Photo</button>
     <input type="file" id="pfiles" accept="image/*" multiple hidden>
+    <button class="secondary" id="copybtn" onclick="copyMissing()" hidden>📥 Récupérer les photos manquantes</button>
   </div>
   <p class="hint">Utilisez ↑ ↓ pour déplacer un bloc, ✖ pour le supprimer.
-Les photos sont redimensionnées à 1920 px avant l'envoi.</p>
+Les photos sont redimensionnées à 1920 px avant l'envoi. Vous pouvez les ajouter en plusieurs fois (+ Photo entre chaque groupe) : tout est envoyé d'un coup à la publication.</p>
 
   <button id="save" onclick="save()">Publier</button>
   <button id="delpost" class="danger" onclick="delArticle()" hidden>🗑 Supprimer cet article</button>
@@ -546,6 +547,8 @@ function unescCap(c){
 }
 
 function renderBlocks(){
+  var cb = $("copybtn");
+  if (cb) cb.hidden = !(MODE === "edit" && CUR.folder && missingPhotos().length > 0);
   var c = $("blocks");
   c.innerHTML = "";
   if (!CUR.blocks.length){
@@ -741,6 +744,75 @@ function loadArticle(){
     renderBlocks();
     log("Article chargé : " + CUR.blocks.length + " bloc(s), " + CUR.files.length + " photo(s) dans le dossier.", "ok");
   }).catch(function(e){ log("ÉCHEC du chargement : " + e.message, "err"); });
+}
+
+/* ---------- Récupérer des photos manquantes depuis un autre article ---------- */
+function missingPhotos(){
+  var miss = [];
+  CUR.blocks.forEach(function(b){
+    if (b.type === "img" && b.src && b.src.indexOf("http") !== 0 && b.src.charAt(0) !== "/" &&
+        CUR.files.indexOf(b.src) < 0 && miss.indexOf(b.src) < 0) miss.push(b.src);
+  });
+  return miss;
+}
+function b64FromEntry(j){
+  if (j.content && j.encoding === "base64") return Promise.resolve(j.content.replace(/\s/g, ""));
+  if (!j.download_url) return Promise.reject(new Error("contenu indisponible"));
+  return fetch(j.download_url).then(function(r){ return r.blob(); }).then(function(blob){
+    return new Promise(function(res, rej){
+      var fr = new FileReader();
+      fr.onload = function(){ res(String(fr.result).split(",")[1]); };
+      fr.onerror = function(){ rej(new Error("lecture du fichier impossible")); };
+      fr.readAsDataURL(blob);
+    });
+  });
+}
+function copyMissing(){
+  var miss = missingPhotos();
+  if (!miss.length || !CUR.folder){ log("Aucune photo manquante détectée.", "err"); return; }
+  apiGet("content/posts").then(function(list){
+    var old = document.getElementById("copysel");
+    if (old && old.parentNode) old.parentNode.removeChild(old);
+    var sel = document.createElement("select");
+    sel.id = "copysel"; sel.className = "fix";
+    sel.appendChild(new Option("Depuis quel article récupérer les photos ?", ""));
+    list.map(function(e){ return e.name; }).filter(function(n){ return n !== CUR.folder; }).sort().reverse()
+      .forEach(function(n){ sel.appendChild(new Option(n, n)); });
+    sel.onchange = function(){
+      var f = sel.value;
+      if (!f) return;
+      if (sel.parentNode) sel.parentNode.removeChild(sel);
+      doCopyMissing(miss, f);
+    };
+    $("blocks").parentNode.insertBefore(sel, $("blocks"));
+    log("Photos manquantes : " + miss.join(", ") + ". Choisissez l'article où les récupérer.");
+  }).catch(function(e){ log("ÉCHEC : " + e.message, "err"); });
+}
+function doCopyMissing(miss, srcFolder){
+  log("Recherche dans « " + srcFolder + " »…");
+  apiGet("content/posts/" + srcFolder).then(function(fl){
+    var noms = fl.map(function(e){ return e.name; });
+    var found = miss.filter(function(n){ return noms.indexOf(n) >= 0; });
+    if (!found.length){ log("Ces photos ne sont pas dans cet article.", "err"); return; }
+    var chain = Promise.resolve();
+    var ok = 0;
+    found.forEach(function(n){
+      chain = chain.then(function(){
+        return apiGet("content/posts/" + srcFolder + "/" + n).then(function(j){
+          return b64FromEntry(j).then(function(b64){
+            return put("content/posts/" + CUR.folder + "/" + n, b64, "Photo " + n + " (récupérée depuis " + srcFolder + ")", true)
+              .then(function(){ ok++; CUR.files.push(n); log("Photo " + ok + "/" + found.length + " récupérée : " + n, "ok"); });
+          });
+        });
+      });
+    });
+    return chain.then(function(){
+      renderBlocks();
+      var rest = miss.filter(function(n){ return found.indexOf(n) < 0; });
+      if (rest.length) log("Introuvables dans cet article : " + rest.join(", "), "err");
+      log("Terminé : " + ok + " photo(s) récupérée(s). Le site affichera l'article complet dans 1 à 2 minutes.", "ok");
+    });
+  }).catch(function(e){ log("ÉCHEC : " + e.message, "err"); });
 }
 
 function bodyToBlocks(body){
