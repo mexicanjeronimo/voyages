@@ -10,7 +10,9 @@
     "action": "billet.html",
     "method": "POST",
     "enctype": "multipart/form-data",
-    "files": [{ "name": "photos", "accept": ["image/*"] }]
+    "params": {
+      "files": [{ "name": "photos", "accept": ["image/*"] }]
+    }
   },
   "background_color": "#faf7f2",
   "theme_color": "#c2571a",
