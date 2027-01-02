@@ -1,6 +1,6 @@
 ---
 title: "San Bartolo Coyotepec"
-date: 2026-12-29
+date: 2026-12-28
 voyages:
   - "Mexique 2026"
 lieux:
