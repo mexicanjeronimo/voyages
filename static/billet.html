@@ -80,6 +80,13 @@
   <button class="secondary" onclick="clearDraft()">Effacer</button>
 </div>
 
+<div id="sharebox" hidden>
+  <b>Photos reçues de la galerie</b>
+  <p id="shareinfo" class="hint"></p>
+  <button class="secondary" onclick="addSharedPhotos()">Ajouter ces photos</button>
+  <button class="secondary" onclick="ignoreShared()">Ignorer</button>
+</div>
+
 <section id="pick-row" hidden>
   <label>Article à modifier</label>
   <select id="article"><option value="">— choisissez un article —</option></select>
@@ -400,6 +407,71 @@ $("pfiles").addEventListener("change", function(){
       ". Astuce : ces fichiers ne sont pas lisibles par le navigateur (format HEIC non converti, vidéo…) : sélectionnez-les depuis la bibliothèque de photos, ou convertissez-les.", "err");
   });
 });
+
+/* ---------- Photos partagées depuis la galerie (Partager → Billet) ---------- */
+var PENDING_SHARE = null;
+function checkSharedPhotos(){
+  if (!("caches" in window)) return;
+  caches.has("billet-share").then(function(yes){
+    if (!yes) return;
+    return caches.open("billet-share").then(function(c){
+      var photos = [];
+      function next(i){
+        var key = "share-" + (i < 10 ? "0" : "") + i;
+        return c.match(key).then(function(r){
+          if (!r) return photos;
+          return r.blob().then(function(b){ photos.push(b); return next(i + 1); });
+        });
+      }
+      return next(0);
+    }).then(function(photos){
+      if (!photos || !photos.length) return;
+      PENDING_SHARE = photos;
+      $("shareinfo").textContent = photos.length + " photo(s) reçue(s) de la galerie, dans l'ordre où vous les avez sélectionnées. Elles seront ajoutées à la fin de l'article affiché.";
+      $("sharebox").hidden = false;
+      log(photos.length + " photo(s) reçue(s) de la galerie. Touchez « Ajouter ces photos » une fois sur le bon article.", "ok");
+    });
+  }).catch(function(){});
+}
+function ignoreShared(){
+  $("sharebox").hidden = true;
+  PENDING_SHARE = null;
+  caches.delete("billet-share").catch(function(){});
+}
+function addSharedPhotos(){
+  if (!PENDING_SHARE || !PENDING_SHARE.length){ $("sharebox").hidden = true; return; }
+  var list = PENDING_SHARE.map(function(b, i){
+    try { return new File([b], "photo-partagee-" + (i + 1) + ".jpg", { type: b.type || "image/jpeg" }); }
+    catch (e){ return b; }
+  });
+  PENDING_SHARE = null;
+  $("sharebox").hidden = true;
+  caches.delete("billet-share").catch(function(){});
+  var okCount = 0, fails = [];
+  log("Traitement de " + list.length + " photo(s) reçue(s)…");
+  var chain = Promise.resolve();
+  list.forEach(function(f, idx){
+    chain = chain.then(function(){
+      return resize(f).then(function(d){
+        CUR.blocks.push({ type: "img", data: d, src: null, caption: "" });
+        okCount++;
+        var kb = Math.round((d.length - d.indexOf(",") - 1) * 0.75 / 1024);
+        log("Photo " + okCount + "/" + list.length + " prête (" + kb + " Ko).", "ok");
+        scheduleDraft();
+      }, function(e){
+        fails.push("photo " + (idx + 1) + (e && e.message ? " — " + e.message : ""));
+        log("Photo ignorée : " + (e && e.message ? e.message : "photo " + (idx + 1)), "err");
+      });
+    });
+  });
+  chain.then(function(){
+    renderBlocks();
+    if (okCount) log(okCount + " photo(s) ajoutée(s) à la fin. Déplacez-les avec ↑ ↓.", "ok");
+    else log("Aucune photo n'a pu être ajoutée.", "err");
+    if (fails.length) log(fails.length + " photo(s) IGNORÉE(S) : " + fails.join(", ") +
+      ". Astuce : prenez-les depuis la bibliothèque de photos, ou convertissez-les.", "err");
+  });
+}
 
 /* ---------- Brouillon : sauvegarde automatique sur le téléphone ---------- */
 var draftPending = true, draftTimer = null, draftHold = 0;
@@ -950,6 +1022,7 @@ function saveRaw(){
 loadSettings();
 setMode("new");
 checkDraft();
+checkSharedPhotos();
 if ("serviceWorker" in navigator && location.protocol === "https:"){
   navigator.serviceWorker.register("sw.js").catch(function(){});
 }
