@@ -1,7 +1,7 @@
 "use strict";
 /* Service worker de l'outil billet — ne met en cache que l'outil lui-même.
    Le reste du blog passe toujours directement par le réseau. */
-var CACHE = "billet-v2";
+var CACHE = "billet-v3";
 var ROOT = "/voyages/";
 var ASSETS = [ROOT + "billet.html", ROOT + "manifest-billet.webmanifest", ROOT + "icon-billet.svg"];
 
@@ -17,13 +17,39 @@ self.addEventListener("activate", function(e){
   e.waitUntil(
     caches.keys()
       .then(function(ks){
-        return Promise.all(ks.filter(function(k){ return k !== CACHE; }).map(function(k){ return caches.delete(k); }));
+        return Promise.all(ks.filter(function(k){ return k !== CACHE && k !== "billet-share"; }).map(function(k){ return caches.delete(k); }));
       })
       .then(function(){ return self.clients.claim(); })
   );
 });
 
 self.addEventListener("fetch", function(e){
+  var url0 = new URL(e.request.url);
+  if (e.request.method === "POST" && url0.origin === self.location.origin && url0.pathname === ROOT + "billet.html"){
+    /* Photos partagées depuis la galerie Android (Partager → Billet). */
+    e.respondWith(
+      e.request.formData().then(function(fd){
+        var photos = fd.getAll("photos").filter(function(f){ return f && f.size > 0; });
+        return caches.delete("billet-share").then(function(){
+          return caches.open("billet-share").then(function(c){
+            var chain = Promise.resolve();
+            photos.forEach(function(f, i){
+              chain = chain.then(function(){
+                return c.put("share-" + (i < 10 ? "0" : "") + i,
+                  new Response(f, { headers: { "Content-Type": f.type || "image/jpeg" } }));
+              });
+            });
+            return chain.then(function(){ return photos.length; });
+          });
+        });
+      }).then(function(n){
+        return Response.redirect(self.registration.scope + "billet.html?share=" + n, 303);
+      }).catch(function(){
+        return Response.redirect(self.registration.scope + "billet.html", 303);
+      })
+    );
+    return;
+  }
   if (e.request.method !== "GET") return;
   var url = new URL(e.request.url);
   if (url.origin !== self.location.origin) return;
