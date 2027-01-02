@@ -1,5 +1,5 @@
 ---
-title: "Oaxaca jour 1"
+title: "Oaxaca première partie"
 date: 2026-12-29
 voyages:
   - "Mexique 2026"
